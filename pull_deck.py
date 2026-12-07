@@ -312,6 +312,8 @@ def auto_evo_hero(deck):
         for i in range(1, len(deck.deck), 1):
             if CARDS_STATIC.data[deck.deck[i].nom]["evolution"]:
                 deck.swap(0, i)
+                if CARDS_STATIC.data[deck.deck[i].nom]["champion"]:
+                    deck.wild_slot = False
                 break
     for i in range(len(deck.deck)):
         if CARDS_STATIC.data[deck.deck[i].nom]["champion"] and i not in (1, 2):
@@ -328,4 +330,6 @@ def auto_evo_hero(deck):
             for i in range(3, len(deck.deck), 1):
                 if CARDS_STATIC.data[deck.deck[i].nom]["heros"] or CARDS_STATIC.data[deck.deck[i].nom]["evolution"] or CARDS_STATIC.data[deck.deck[i].nom]["champion"]:
                     deck.swap(2, i)
+                    if CARDS_STATIC.data[deck.deck[i].nom]["champion"] and CARDS_STATIC.data[deck.deck[i].nom]["evolution"]:
+                        deck.evo_slot = False
                     break

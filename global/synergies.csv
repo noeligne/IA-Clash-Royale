@@ -40,18 +40,18 @@ cage gobeline,sorciere,10,7
 cage gobeline,golem de glace,1,5
 cage gobeline,chevaucheur de cochon,1,4
 cage gobeline,valkyrie,2,1
-esprit de glace,squelettes,25,9
-esprit de glace,sorciere,30,16
+esprit de glace,squelettes,25,10
+esprit de glace,sorciere,30,17
 esprit de glace,golem de glace,4,2
 esprit de glace,chevaucheur de cochon,7,6
 esprit de glace,valkyrie,6,7
-squelettes,sorciere,28,10
-squelettes,golem de glace,1,3
+squelettes,sorciere,31,11
+squelettes,golem de glace,1,4
 squelettes,chevaucheur de cochon,10,8
-squelettes,valkyrie,5,4
+squelettes,valkyrie,6,4
 sorciere,golem de glace,2,3
 sorciere,chevaucheur de cochon,11,8
-sorciere,valkyrie,5,7
+sorciere,valkyrie,6,7
 golem de glace,valkyrie,1,1
 chevaucheur de cochon,valkyrie,2,4
 valkyrie,fut a gobelin,0,1
@@ -61,10 +61,10 @@ valkyrie,gargouille,0,3
 valkyrie,gobelin a lance,0,2
 valkyrie,cabane de barbares,4,3
 fut a gobelin,golem de glace,1,2
-fut a gobelin,esprit de feu,0,3
+fut a gobelin,esprit de feu,1,3
 fut a gobelin,machine volante,1,3
 fut a gobelin,gargouille,2,3
-fut a gobelin,gobelin a lance,16,9
+fut a gobelin,gobelin a lance,17,9
 fut a gobelin,cabane de barbares,0,3
 golem de glace,esprit de feu,0,3
 golem de glace,machine volante,1,2
@@ -75,15 +75,15 @@ esprit de feu,gargouille,4,3
 esprit de feu,gobelin a lance,2,3
 esprit de feu,cabane de barbares,1,4
 machine volante,gargouille,1,3
-machine volante,gobelin a lance,4,3
+machine volante,gobelin a lance,5,3
 machine volante,cabane de barbares,1,4
-gargouille,gobelin a lance,4,6
+gargouille,gobelin a lance,5,6
 gargouille,cabane de barbares,1,4
 gobelin a lance,cabane de barbares,8,4
 prince tenebreux,electrocution,30,13
 prince tenebreux,dragon squelettes,57,29
 prince tenebreux,fut a gobelin,17,8
-prince tenebreux,mini p.e.k.k.a,96,40
+prince tenebreux,mini p.e.k.k.a,96,41
 prince tenebreux,pierre tombale,34,22
 prince tenebreux,tour a bombe,21,12
 prince tenebreux,gobelins,14,12
@@ -93,12 +93,12 @@ electrocution,mini p.e.k.k.a,21,9
 electrocution,pierre tombale,13,6
 electrocution,tour a bombe,2,3
 electrocution,gobelins,4,5
-dragon squelettes,fut a gobelin,6,4
-dragon squelettes,mini p.e.k.k.a,57,26
+dragon squelettes,fut a gobelin,8,4
+dragon squelettes,mini p.e.k.k.a,59,26
 dragon squelettes,pierre tombale,22,5
 dragon squelettes,tour a bombe,15,6
 dragon squelettes,gobelins,12,7
-fut a gobelin,mini p.e.k.k.a,9,7
+fut a gobelin,mini p.e.k.k.a,10,7
 fut a gobelin,pierre tombale,4,8
 fut a gobelin,tour a bombe,3,5
 fut a gobelin,gobelins,4,6
@@ -136,7 +136,7 @@ cabane de gobelin,chevaucheur de cochon,4,4
 cabane de gobelin,prince tenebreux,18,11
 chevaucheur de cochon,prince tenebreux,20,12
 prince,squelette geant,1,3
-prince,fleche,3,1
+prince,fleche,4,1
 prince,guerrisseuse armee,7,5
 prince,electrocution,2,2
 prince,mineur,1,2
@@ -145,9 +145,9 @@ fut a barbare,fleche,1,4
 fut a barbare,guerrisseuse armee,4,4
 fut a barbare,electrocution,2,2
 squelette geant,fleche,3,3
-squelette geant,guerrisseuse armee,4,5
+squelette geant,guerrisseuse armee,4,6
 squelette geant,electrocution,11,8
-fleche,guerrisseuse armee,8,5
+fleche,guerrisseuse armee,9,6
 fleche,electrocution,5,3
 fleche,mineur,6,5
 fleche,gobelins,2,4
@@ -162,7 +162,7 @@ mega gargouille,squelette geant,10,5
 gargouille,sorcier,2,1
 gargouille,chauves-souris,6,6
 gargouille,squelette geant,8,6
-gargouille,fut a barbare,4,4
+gargouille,fut a barbare,4,5
 gargouille,chevaucheur de cochon,5,7
 gargouille,archeres,12,7
 sorcier,chauves-souris,1,1
@@ -180,9 +180,9 @@ tour de l'enfer,foudre,4,1
 tour de l'enfer,cage gobeline,0,1
 tour de l'enfer,belier de combat,6,6
 tour de l'enfer,fleche,0,4
-tour de l'enfer,chauves-souris,2,2
+tour de l'enfer,chauves-souris,2,3
 golem de glace,foudre,0,1
-golem de glace,fleche,0,1
+golem de glace,fleche,1,1
 golem de glace,chauves-souris,0,2
 foudre,cage gobeline,3,3
 foudre,belier de combat,0,3
@@ -191,7 +191,7 @@ foudre,chevaucheur de cochon,3,7
 foudre,chauves-souris,1,3
 cage gobeline,fleche,1,3
 cage gobeline,chauves-souris,2,4
-belier de combat,fleche,12,3
+belier de combat,fleche,12,4
 belier de combat,chauves-souris,7,6
 fleche,chevaucheur de cochon,4,8
 fleche,chauves-souris,3,4
@@ -208,7 +208,7 @@ gobelin a sarbacane,sorcier,0,2
 gobelin a sarbacane,barbares,0,2
 gobelin a sarbacane,chauves-souris,4,4
 berserker,chevaucheur de cochon,0,1
-berserker,fut a gobelin,3,5
+berserker,fut a gobelin,4,5
 berserker,sorcier,1,2
 berserker,barbares,1,5
 berserker,chauves-souris,1,2
@@ -219,16 +219,16 @@ fut a gobelin,barbares,1,2
 fut a gobelin,chauves-souris,1,3
 sorcier,barbares,0,1
 barbares,chauves-souris,2,1
-mini p.e.k.k.a,esprit de glace,51,15
+mini p.e.k.k.a,esprit de glace,51,16
 mini p.e.k.k.a,geant royal,7,5
 mini p.e.k.k.a,cabane de gobelin,13,6
-mini p.e.k.k.a,geant,27,9
-mini p.e.k.k.a,archeres,22,13
+mini p.e.k.k.a,geant,28,10
+mini p.e.k.k.a,archeres,22,14
 esprit de glace,geant royal,8,6
 esprit de glace,cabane de gobelin,7,8
 esprit de glace,geant,20,7
 esprit de glace,archeres,14,7
-esprit de glace,prince tenebreux,37,21
+esprit de glace,prince tenebreux,38,22
 esprit de glace,fut a gobelin,6,4
 geant royal,cabane de gobelin,5,4
 geant royal,geant,5,2
@@ -237,7 +237,7 @@ geant royal,prince tenebreux,13,8
 geant royal,fut a gobelin,4,2
 cabane de gobelin,geant,7,2
 cabane de gobelin,fut a gobelin,5,6
-geant,archeres,11,5
+geant,archeres,11,6
 geant,prince tenebreux,27,13
 geant,fut a gobelin,5,5
 archeres,fut a gobelin,14,4
@@ -248,7 +248,7 @@ prince,tour a bombe,11,3
 prince,gobelin a sarbacane,9,9
 prince,mini p.e.k.k.a,21,6
 geant,armee de squelettes,9,5
-geant,dragon squelettes,14,7
+geant,dragon squelettes,16,7
 geant,tour a bombe,9,5
 geant,gobelin a sarbacane,7,5
 armee de squelettes,dragon squelettes,11,10
@@ -257,12 +257,12 @@ armee de squelettes,gobelin a sarbacane,18,9
 armee de squelettes,prince tenebreux,10,8
 armee de squelettes,mini p.e.k.k.a,19,12
 dragon squelettes,gobelin a sarbacane,17,17
-tour a bombe,gobelin a sarbacane,7,7
+tour a bombe,gobelin a sarbacane,8,7
 gobelin a sarbacane,prince tenebreux,30,20
-gobelin a sarbacane,mini p.e.k.k.a,37,18
+gobelin a sarbacane,mini p.e.k.k.a,38,18
 esprit de glace,prince,12,6
 esprit de glace,p.e.k.k.a,9,5
-esprit de glace,gobelins,5,6
+esprit de glace,gobelins,5,7
 esprit de glace,armee de squelettes,15,5
 prince,geant royal,3,1
 prince,p.e.k.k.a,1,1
@@ -284,20 +284,20 @@ tour de l'enfer,gobelin a sarbacane,6,9
 geant royal,dragon squelettes,5,5
 geant royal,gobelin a sarbacane,3,6
 mini p.e.k.k.a,gardes,16,11
-mini p.e.k.k.a,squelettes,47,10
-mini p.e.k.k.a,sorciere,45,16
-mini p.e.k.k.a,gobelin a lance,32,11
-mini p.e.k.k.a,mineur,31,14
+mini p.e.k.k.a,squelettes,48,10
+mini p.e.k.k.a,sorciere,46,16
+mini p.e.k.k.a,gobelin a lance,34,11
+mini p.e.k.k.a,mineur,31,15
 prince tenebreux,gardes,22,14
 prince tenebreux,squelettes,21,20
 prince tenebreux,sorciere,49,15
-prince tenebreux,gobelin a lance,43,21
+prince tenebreux,gobelin a lance,43,22
 prince tenebreux,mineur,33,18
-gardes,squelettes,7,4
-gardes,sorciere,9,6
-gardes,gobelin a lance,16,7
+gardes,squelettes,8,4
+gardes,sorciere,10,6
+gardes,gobelin a lance,17,7
 gardes,mineur,16,9
-gardes,esprit de glace,8,7
+gardes,esprit de glace,9,7
 squelettes,gobelin a lance,16,8
 squelettes,mineur,16,10
 sorciere,gobelin a lance,20,8
@@ -305,25 +305,25 @@ sorciere,mineur,17,10
 gobelin a lance,mineur,13,7
 gobelin a lance,esprit de glace,10,10
 mineur,esprit de glace,17,11
-fut a squelettes,guerrisseuse armee,15,11
+fut a squelettes,guerrisseuse armee,15,12
 fut a squelettes,chevalier,18,14
 fut a squelettes,mega gargouille,14,6
-fut a squelettes,mini p.e.k.k.a,45,16
+fut a squelettes,mini p.e.k.k.a,45,17
 fut a squelettes,esprit de feu,10,9
 fut a squelettes,gobelin a sarbacane,16,14
-fut a squelettes,bebe dragon,15,13
+fut a squelettes,bebe dragon,15,14
 guerrisseuse armee,chevalier,17,10
 guerrisseuse armee,mega gargouille,2,5
 guerrisseuse armee,mini p.e.k.k.a,25,16
 guerrisseuse armee,esprit de feu,4,3
-guerrisseuse armee,bebe dragon,7,6
+guerrisseuse armee,bebe dragon,7,7
 chevalier,mega gargouille,6,10
-chevalier,mini p.e.k.k.a,42,22
+chevalier,mini p.e.k.k.a,42,23
 chevalier,esprit de feu,3,6
 chevalier,gobelin a sarbacane,12,11
 chevalier,bebe dragon,14,11
 mega gargouille,mini p.e.k.k.a,24,16
-mega gargouille,esprit de feu,5,5
+mega gargouille,esprit de feu,6,5
 mega gargouille,gobelin a sarbacane,11,6
 mega gargouille,bebe dragon,8,8
 mini p.e.k.k.a,esprit de feu,16,12
@@ -363,10 +363,10 @@ squelette geant,esprit de feu,4,4
 squelette geant,armee de squelettes,7,5
 squelette geant,fut a squelettes,17,7
 squelette geant,mini p.e.k.k.a,26,6
-belier de combat,gobelin a sarbacane,14,7
+belier de combat,gobelin a sarbacane,15,7
 belier de combat,esprit de feu,9,6
 belier de combat,armee de squelettes,6,9
-belier de combat,fut a squelettes,30,8
+belier de combat,fut a squelettes,30,9
 belier de combat,mini p.e.k.k.a,38,13
 esprit de feu,armee de squelettes,7,6
 armee de squelettes,fut a squelettes,11,7
@@ -378,8 +378,8 @@ ballon,gardes,4,5
 ballon,mini p.e.k.k.a,10,7
 ballon,prince tenebreux,13,5
 dragon squelettes,barbares,2,2
-dragon squelettes,gobelin a lance,24,11
-dragon squelettes,gardes,15,3
+dragon squelettes,gobelin a lance,25,11
+dragon squelettes,gardes,17,3
 electrocution,barbares,1,3
 electrocution,gobelin a lance,11,3
 electrocution,gardes,7,4
@@ -388,8 +388,8 @@ barbares,gardes,2,3
 barbares,mini p.e.k.k.a,3,2
 barbares,prince tenebreux,3,6
 esprit de glace,tour a bombe,12,7
-esprit de glace,pierre tombale,17,8
-esprit de glace,tour de l'enfer,9,5
+esprit de glace,pierre tombale,17,9
+esprit de glace,tour de l'enfer,9,6
 geant royal,tour a bombe,5,6
 geant royal,pierre tombale,5,6
 tour a bombe,tour de l'enfer,3,5
@@ -417,10 +417,10 @@ prince,sorciere,5,4
 prince,gardes,0,3
 prince,fut a squelettes,6,7
 prince,esprit de feu,0,3
-sorciere,fut a gobelin,1,2
+sorciere,fut a gobelin,2,2
 sorciere,squelette geant,9,7
 sorciere,fut a squelettes,12,9
-sorciere,esprit de feu,1,5
+sorciere,esprit de feu,2,5
 fut a gobelin,gardes,2,5
 fut a gobelin,squelette geant,2,3
 fut a gobelin,fut a squelettes,1,3
@@ -428,7 +428,7 @@ gardes,squelette geant,1,2
 gardes,fut a squelettes,9,8
 gardes,esprit de feu,0,2
 bebe dragon,mortier,3,7
-bebe dragon,prince tenebreux,31,20
+bebe dragon,prince tenebreux,31,21
 bebe dragon,tour a bombe,12,4
 bebe dragon,squelettes,13,9
 bebe dragon,pierre tombale,9,7
@@ -466,11 +466,11 @@ armee de squelettes,golem de glace,0,2
 armee de squelettes,squelettes,12,7
 archeres,golem de glace,1,1
 archeres,squelettes,22,7
-golem de glace,prince,5,3
+golem de glace,prince,6,3
 squelettes,prince,0,4
 gobelin a sarbacane,gargouille,11,11
 gobelins,gargouille,1,3
-gobelins,chauves-souris,5,3
+gobelins,chauves-souris,5,4
 gobelins,bebe dragon,3,3
 gargouille,mini p.e.k.k.a,14,11
 gargouille,dragon squelettes,3,5
@@ -497,35 +497,35 @@ chevaucheur de cochon,mini p.e.k.k.a,21,11
 chevaucheur de cochon,gobelin a lance,1,4
 gobelin a lance,pierre tombale,3,5
 gobelin a lance,tour a bombe,2,3
-gobelin a lance,gobelin a sarbacane,10,9
+gobelin a lance,gobelin a sarbacane,11,9
 gobelin a lance,fut a barbare,2,2
 gobelin a lance,prince,7,6
 esprit de glace,gobelin a sarbacane,18,15
-esprit de glace,fut a barbare,5,5
+esprit de glace,fut a barbare,5,6
 pierre tombale,gobelin a sarbacane,10,9
-pierre tombale,fut a barbare,2,4
+pierre tombale,fut a barbare,2,5
 pierre tombale,prince,6,5
 bebe dragon,horde de gargouille,9,5
 bebe dragon,squelette geant,1,4
 bebe dragon,sorciere,11,10
-bebe dragon,fleche,10,4
+bebe dragon,fleche,10,5
 horde de gargouille,mega gargouille,5,5
 horde de gargouille,squelette geant,9,3
 horde de gargouille,gobelin a sarbacane,4,7
 horde de gargouille,sorciere,10,8
 horde de gargouille,fleche,2,5
 horde de gargouille,prince tenebreux,16,6
-mega gargouille,sorciere,15,5
+mega gargouille,sorciere,16,5
 mega gargouille,fleche,3,8
 squelette geant,prince tenebreux,18,7
 gobelin a sarbacane,sorciere,15,11
-gobelin a sarbacane,fleche,3,7
+gobelin a sarbacane,fleche,4,7
 sorciere,fleche,5,7
-fleche,prince tenebreux,22,14
+fleche,prince tenebreux,22,15
 prince,boule de feu,8,6
 prince,cabane de barbares,7,3
 gobelins,boule de feu,1,7
-gobelins,tour de l'enfer,9,8
+gobelins,tour de l'enfer,9,9
 gobelins,cabane de gobelin,4,9
 fut a barbare,boule de feu,5,7
 boule de feu,cabane de barbares,9,5
@@ -548,16 +548,16 @@ cabane de gobelin,squelette geant,1,2
 tour a bombe,gardes,4,8
 tour a bombe,sorciere,3,4
 tour a bombe,chevalier,3,7
-tour a bombe,belier de combat,10,5
+tour a bombe,belier de combat,11,5
 gardes,chevalier,8,7
 gardes,belier de combat,7,5
-gardes,geant,3,3
+gardes,geant,4,3
 sorciere,chevalier,14,6
-sorciere,geant,17,5
+sorciere,geant,19,5
 chevalier,belier de combat,11,10
 chevalier,prince tenebreux,33,23
-chevalier,geant,7,6
-belier de combat,prince tenebreux,33,12
+chevalier,geant,7,7
+belier de combat,prince tenebreux,33,13
 belier de combat,geant,12,5
 electrocution,geant,2,3
 electrocution,horde de gargouille,9,9
@@ -606,7 +606,7 @@ mineur,barbares,0,1
 mineur,belier de combat,3,3
 mineur,armee de squelettes,6,6
 mineur,ballon,4,8
-gobelin a lance,belier de combat,12,4
+gobelin a lance,belier de combat,12,5
 gobelin a lance,armee de squelettes,1,4
 barbares,belier de combat,0,1
 barbares,armee de squelettes,0,1
@@ -618,34 +618,34 @@ gobelin a lance,geant,9,4
 dragon squelettes,cabane de gobelin,5,9
 tour de l'enfer,geant,6,5
 gang de gobelin,gobelins,12,12
-gang de gobelin,gobelin a lance,35,11
-gang de gobelin,geant,20,9
+gang de gobelin,gobelin a lance,38,11
+gang de gobelin,geant,21,9
 gang de gobelin,tour de l'enfer,10,9
-gang de gobelin,dragon squelettes,42,23
-gang de gobelin,sorciere,26,16
+gang de gobelin,dragon squelettes,45,23
+gang de gobelin,sorciere,27,16
 gang de gobelin,prince tenebreux,62,26
 gobelins,gobelin a lance,4,2
 gobelins,geant,3,4
-gobelins,sorciere,6,4
-tour de l'enfer,sorciere,12,3
-dragon squelettes,sorciere,22,10
+gobelins,sorciere,6,5
+tour de l'enfer,sorciere,12,4
+dragon squelettes,sorciere,25,10
 sorciere,electro-esprit,18,10
-sorciere,ballon,7,6
+sorciere,ballon,7,7
 fleche,electro-esprit,3,3
-fleche,gang de gobelin,12,9
-fleche,esprit de glace,14,4
+fleche,gang de gobelin,17,9
+fleche,esprit de glace,15,4
 fleche,ballon,8,3
 electro-esprit,horde de gargouille,8,5
-electro-esprit,gang de gobelin,21,11
-electro-esprit,prince tenebreux,29,15
-electro-esprit,esprit de glace,9,8
+electro-esprit,gang de gobelin,21,12
+electro-esprit,prince tenebreux,30,15
+electro-esprit,esprit de glace,10,8
 electro-esprit,ballon,1,3
 horde de gargouille,gang de gobelin,13,10
 horde de gargouille,esprit de glace,15,7
 horde de gargouille,ballon,3,4
-gang de gobelin,esprit de glace,34,19
+gang de gobelin,esprit de glace,35,19
 gang de gobelin,ballon,11,9
-esprit de glace,ballon,8,8
+esprit de glace,ballon,8,9
 mortier,gobelins,3,3
 mortier,roquette,3,2
 mortier,cabane de gobelin,1,1
@@ -658,7 +658,7 @@ roquette,cabane de gobelin,4,2
 roquette,p.e.k.k.a,5,3
 roquette,guerrisseuse armee,2,5
 roquette,fut a gobelin,2,2
-prince tenebreux,guerrisseuse armee,36,15
+prince tenebreux,guerrisseuse armee,36,16
 cabane de gobelin,p.e.k.k.a,4,4
 cabane de gobelin,guerrisseuse armee,5,5
 p.e.k.k.a,guerrisseuse armee,1,0
@@ -679,7 +679,7 @@ sorciere,trois mousquettaires,3,6
 fournaise,trois mousquettaires,0,2
 fournaise,gobelin a lance,5,7
 fournaise,gardes,2,3
-fournaise,chevalier,7,5
+fournaise,chevalier,7,6
 trois mousquettaires,gobelin a lance,0,1
 trois mousquettaires,gardes,2,2
 trois mousquettaires,chevalier,0,4
@@ -698,8 +698,8 @@ geant,mineur,10,6
 geant,mortier,1,2
 mineur,dragon squelettes,19,15
 mineur,mortier,4,4
-mineur,gang de gobelin,29,22
-esprit de glace,dragon squelettes,25,13
+mineur,gang de gobelin,29,23
+esprit de glace,dragon squelettes,26,13
 esprit de glace,mortier,5,5
 dragon squelettes,mortier,6,4
 mortier,sorciere,1,5
@@ -709,7 +709,7 @@ cage gobeline,guerrisseuse armee,5,2
 cage gobeline,mega gargouille,6,3
 cage gobeline,tour a bombe,3,3
 belier de combat,mortier,1,2
-belier de combat,guerrisseuse armee,17,9
+belier de combat,guerrisseuse armee,17,10
 mortier,mega gargouille,1,2
 mortier,valkyrie,1,3
 guerrisseuse armee,sorciere,5,1
@@ -742,10 +742,10 @@ cabane de gobelin,squelettes,6,6
 cabane de gobelin,belier de combat,8,6
 cabane de gobelin,gargouille,5,7
 cabane de gobelin,chauves-souris,4,3
-squelettes,mega gargouille,8,5
+squelettes,mega gargouille,9,5
 squelettes,gargouille,10,7
-squelettes,chauves-souris,9,6
-squelettes,esprit de feu,4,5
+squelettes,chauves-souris,9,7
+squelettes,esprit de feu,5,5
 belier de combat,gargouille,12,6
 chauves-souris,esprit de feu,4,5
 belier de combat,dragon squelettes,13,8
@@ -753,10 +753,10 @@ dragon squelettes,chevalier,20,11
 geant royal,gardes,2,1
 geant royal,fleche,1,3
 gardes,p.e.k.k.a,3,3
-gardes,fleche,5,4
+gardes,fleche,7,4
 gardes,archeres,9,8
 p.e.k.k.a,fleche,3,4
-fleche,fut a gobelin,9,3
+fleche,fut a gobelin,10,3
 fleche,archeres,13,8
 electrocution,cabane de gobelin,4,5
 electrocution,archeres,1,3
@@ -769,10 +769,10 @@ gargouille,horde de gargouille,7,7
 gargouille,electrocution,11,5
 gargouille,tour de l'enfer,2,7
 horde de gargouille,tour de l'enfer,1,5
-esprit de glace,guerrisseuse armee,7,5
+esprit de glace,guerrisseuse armee,8,5
 esprit de glace,roquette,2,5
 cabane de gobelin,mineur,0,1
-guerrisseuse armee,dragon squelettes,14,6
+guerrisseuse armee,dragon squelettes,15,6
 roquette,mineur,5,4
 roquette,dragon squelettes,4,4
 bebe dragon,prince,11,3
@@ -782,23 +782,23 @@ esprit de feu,berserker,2,6
 esprit de feu,barbares,0,1
 esprit de feu,roquette,0,2
 chevalier,prince,5,4
-chevalier,berserker,8,6
+chevalier,berserker,8,7
 chevalier,barbares,0,1
 chevalier,roquette,4,4
 prince,berserker,1,1
 prince,barbares,0,1
 prince,roquette,2,2
-geant,berserker,4,3
+geant,berserker,4,4
 geant,barbares,0,2
 berserker,roquette,0,3
 barbares,roquette,1,2
 archeres,gang de gobelin,24,11
 archeres,sorciere,12,6
 gang de gobelin,fut a barbare,12,8
-gang de gobelin,squelettes,28,14
-gang de gobelin,mini p.e.k.k.a,59,31
+gang de gobelin,squelettes,29,14
+gang de gobelin,mini p.e.k.k.a,61,32
 gang de gobelin,chevaucheur de cochon,12,16
-geant,squelettes,17,2
+geant,squelettes,19,2
 sorciere,fut a barbare,16,7
 fut a barbare,squelettes,5,5
 fut a barbare,mini p.e.k.k.a,23,9
@@ -812,11 +812,11 @@ geant,ballon,1,3
 horde de gargouille,tour a bombe,2,3
 gang de gobelin,tour a bombe,13,9
 fut a squelettes,electrocution,13,10
-fut a squelettes,prince tenebreux,35,19
+fut a squelettes,prince tenebreux,35,20
 esprit de feu,electrocution,6,4
 chauves-souris,mortier,0,2
 chauves-souris,geant,0,2
-chauves-souris,sorciere,7,5
+chauves-souris,sorciere,7,6
 chauves-souris,prince tenebreux,7,10
 chauves-souris,electrocution,5,5
 chauves-souris,poison,0,2
@@ -828,34 +828,34 @@ prince tenebreux,poison,1,3
 electrocution,poison,1,1
 poison,esprit de feu,0,1
 fleche,cabane de barbares,1,2
-fleche,mini p.e.k.k.a,15,12
+fleche,mini p.e.k.k.a,17,12
 bebe dragon,cabane de barbares,4,6
 bebe dragon,esprit de glace,18,13
 cabane de barbares,mini p.e.k.k.a,21,7
 cabane de barbares,prince tenebreux,15,11
-gang de gobelin,gobelin a sarbacane,14,15
+gang de gobelin,gobelin a sarbacane,15,15
 ballon,gobelin a sarbacane,2,5
 belier de combat,prince,8,2
 belier de combat,gang de gobelin,26,14
 belier de combat,roquette,2,2
 belier de combat,machine volante,3,2
 belier de combat,gobelins,3,3
-prince,gang de gobelin,16,9
+prince,gang de gobelin,17,9
 prince,ballon,1,3
 gang de gobelin,roquette,10,9
-gang de gobelin,machine volante,6,3
+gang de gobelin,machine volante,7,3
 roquette,machine volante,0,2
 roquette,ballon,0,3
 roquette,sorciere,0,3
 machine volante,ballon,2,3
 machine volante,sorciere,6,4
 machine volante,gobelins,0,3
-ballon,gobelins,3,5
+ballon,gobelins,3,6
 mega gargouille,gardes,0,3
 mega gargouille,pierre tombale,8,6
 horde de gargouille,gardes,0,3
 horde de gargouille,guerrisseuse armee,2,2
-gardes,guerrisseuse armee,3,3
+gardes,guerrisseuse armee,4,3
 gardes,pierre tombale,2,1
 belier de combat,pierre tombale,4,4
 guerrisseuse armee,machine volante,5,5
@@ -868,27 +868,27 @@ machine volante,boule de neige,3,6
 machine volante,mega gargouille,2,3
 squelette geant,boule de neige,10,11
 dragon squelettes,boule de neige,11,9
-dragon squelettes,mega gargouille,10,7
-boule de neige,mini p.e.k.k.a,37,15
+dragon squelettes,mega gargouille,11,7
+boule de neige,mini p.e.k.k.a,37,16
 boule de neige,mega gargouille,11,9
 boule de feu,horde de gargouille,2,5
 boule de feu,dragon squelettes,30,15
 boule de feu,tour a bombe,6,7
 boule de feu,mega gargouille,10,9
-boule de feu,gargouille,7,5
+boule de feu,gargouille,8,5
 prince,horde de gargouille,1,2
 prince,gargouille,3,2
 tour a bombe,gargouille,2,4
 mega gargouille,golem de glace,1,3
 mega gargouille,gang de gobelin,11,7
 mega gargouille,mineur,6,6
-golem de glace,gang de gobelin,6,4
+golem de glace,gang de gobelin,7,4
 golem de glace,chevalier,2,5
 gang de gobelin,chevalier,29,19
 chevalier,mineur,25,13
 gargouille,fut a squelettes,10,10
 gargouille,prince tenebreux,23,16
-esprit de feu,dragon squelettes,8,7
+esprit de feu,dragon squelettes,9,7
 ballon,chevalier,7,7
 ballon,bebe dragon,5,3
 roquette,mini p.e.k.k.a,16,8
@@ -925,7 +925,7 @@ tour de l'enfer,roquette,3,2
 esprit de feu,fut a barbare,2,3
 squelettes,geant royal,2,4
 squelettes,squelette geant,7,6
-squelettes,dragon squelettes,12,8
+squelettes,dragon squelettes,15,8
 geant royal,squelette geant,0,2
 geant royal,chauves-souris,1,4
 squelettes,chevalier,18,8
@@ -937,7 +937,7 @@ gobelin a sarbacane,trois mousquettaires,5,4
 fut a squelettes,trois mousquettaires,12,4
 mini p.e.k.k.a,trois mousquettaires,15,3
 belier de combat,trois mousquettaires,7,3
-belier de combat,bebe dragon,15,7
+belier de combat,bebe dragon,15,8
 trois mousquettaires,prince tenebreux,8,4
 trois mousquettaires,bebe dragon,3,3
 esprit de feu,sorcier,0,1
@@ -952,8 +952,8 @@ electrocuteur,esprit de glace,9,10
 boule de feu,chauves-souris,7,7
 boule de feu,mini p.e.k.k.a,41,21
 boule de feu,bebe dragon,8,8
-chauves-souris,esprit de glace,1,4
-gargouille,esprit de glace,11,8
+chauves-souris,esprit de glace,1,5
+gargouille,esprit de glace,11,9
 mineur,machine volante,6,6
 machine volante,electrocution,2,4
 machine volante,chevalier,6,3
@@ -979,7 +979,7 @@ tour de l'enfer,valkyrie,0,1
 cabane de gobelin,valkyrie,1,1
 armee de squelettes,gang de gobelin,19,9
 gang de gobelin,p.e.k.k.a,5,3
-gang de gobelin,fut a squelettes,43,19
+gang de gobelin,fut a squelettes,43,20
 gang de gobelin,squelette geant,15,10
 p.e.k.k.a,fut a squelettes,9,6
 p.e.k.k.a,pierre tombale,1,2
@@ -990,7 +990,7 @@ gardes,cabane de barbares,0,4
 gardes,berserker,0,1
 gardes,gobelins,0,3
 mega gargouille,berserker,6,4
-mini p.e.k.k.a,berserker,10,8
+mini p.e.k.k.a,berserker,11,9
 p.e.k.k.a,berserker,2,3
 cabane de barbares,berserker,2,1
 berserker,gobelins,1,3
@@ -1001,7 +1001,7 @@ fut a squelettes,horde de gargouille,11,10
 p.e.k.k.a,belier de combat,5,1
 recrues royales,fut a barbare,0,2
 recrues royales,chauves-souris,3,3
-recrues royales,boule de feu,0,2
+recrues royales,boule de feu,1,2
 recrues royales,chevaucheur de cochon,0,2
 recrues royales,machine volante,0,1
 recrues royales,mini p.e.k.k.a,4,7
@@ -1010,9 +1010,9 @@ boule de feu,archeres,2,7
 gobelins,electrocuteur,3,3
 ballon,electrocuteur,1,5
 ballon,berserker,3,5
-ballon,tour de l'enfer,1,3
+ballon,tour de l'enfer,1,4
 gang de gobelin,electrocuteur,13,7
-gang de gobelin,berserker,16,11
+gang de gobelin,berserker,17,11
 electrocuteur,berserker,5,8
 electrocuteur,tour de l'enfer,4,3
 electrocuteur,tour a bombe,3,4
@@ -1038,8 +1038,8 @@ squelettes,boule de neige,6,8
 squelettes,gobelin a sarbacane,9,7
 cabane de barbares,boule de neige,12,9
 boule de neige,sorciere,18,9
-boule de neige,esprit de glace,27,10
-squelettes,gobelins,3,5
+boule de neige,esprit de glace,27,11
+squelettes,gobelins,3,6
 squelettes,p.e.k.k.a,2,5
 squelettes,canon,0,1
 fut a barbare,canon,0,2
@@ -1055,7 +1055,7 @@ canon,boule de neige,5,4
 esprit de glace,trois mousquettaires,9,5
 boule de neige,trois mousquettaires,8,3
 boule de neige,ballon,11,10
-boule de neige,prince tenebreux,38,19
+boule de neige,prince tenebreux,38,20
 boule de neige,fut a squelettes,30,15
 trois mousquettaires,dragon squelettes,6,4
 ballon,fut a squelettes,6,7
@@ -1098,7 +1098,7 @@ boule de feu,fut a gobelin,0,2
 mineur,fut a gobelin,4,2
 mineur,p.e.k.k.a,5,4
 fut a gobelin,fut a barbare,0,1
-chevalier,archeres,9,6
+chevalier,archeres,9,7
 chevalier,chauves-souris,0,2
 chevalier,horde de gargouille,4,6
 chevalier,fut a barbare,3,4
@@ -1106,7 +1106,7 @@ archeres,belier de combat,20,10
 belier de combat,fut a barbare,2,6
 boule de feu,valkyrie,3,4
 valkyrie,prince tenebreux,5,5
-valkyrie,mini p.e.k.k.a,4,4
+valkyrie,mini p.e.k.k.a,5,4
 valkyrie,gobelin a sarbacane,2,4
 valkyrie,p.e.k.k.a,3,1
 cochon royaux,cabane de barbares,0,1
@@ -1122,10 +1122,10 @@ gobelin geant,pierre tombale,0,1
 gobelin geant,chevalier,1,1
 gobelin geant,ballon,1,2
 p.e.k.k.a,ballon,0,3
-fut a squelettes,fleche,15,6
+fut a squelettes,fleche,15,7
 esprit de feu,fleche,2,0
-ballon,chauves-souris,4,4
-fleche,dragon squelettes,16,6
+ballon,chauves-souris,4,5
+fleche,dragon squelettes,18,6
 bebe dragon,chevaucheur de cochon,1,3
 bebe dragon,sorcier,0,1
 sorciere,sorcier,0,1
@@ -1135,12 +1135,12 @@ electrocuteur,chevaucheur de cochon,0,3
 electrocuteur,squelette geant,1,1
 electrocuteur,sorcier,0,1
 boule de neige,gang de gobelin,22,17
-gargouille,boule de neige,11,5
-gargouille,pierre tombale,8,6
+gargouille,boule de neige,12,5
+gargouille,pierre tombale,8,7
 armee de squelettes,boule de neige,8,7
 chevaucheur de cochon,dragon squelettes,6,8
 tour a bombe,chauves-souris,3,3
-mega gargouille,fut a gobelin,5,3
+mega gargouille,fut a gobelin,6,3
 fut a gobelin,ballon,3,2
 armee de squelettes,electrocuteur,6,6
 armee de squelettes,tour de l'enfer,2,4
@@ -1162,7 +1162,7 @@ gang de gobelin,bebe dragon,29,15
 electrocution,gang de gobelin,16,7
 fournaise,armee de squelettes,11,4
 fournaise,gobelin a sarbacane,7,7
-fournaise,esprit de glace,13,5
+fournaise,esprit de glace,14,5
 fournaise,p.e.k.k.a,1,3
 fournaise,squelettes,11,4
 fournaise,chevaucheur de cochon,2,5
@@ -1190,7 +1190,7 @@ golem de glace,fut a squelettes,1,2
 golem de glace,electrocution,0,1
 electrocution,boule de neige,9,8
 mineur,boule de neige,14,7
-mineur,fut a squelettes,19,12
+mineur,fut a squelettes,19,13
 cabane de barbares,recrues royales,2,2
 cabane de barbares,fut a squelettes,8,3
 belier de combat,recrues royales,3,2
@@ -1204,13 +1204,13 @@ gang de gobelin,trois mousquettaires,4,4
 chauves-souris,boule de neige,10,3
 chauves-souris,pierre tombale,11,4
 boule de feu,ballon,6,6
-mineur,electro-esprit,11,5
+mineur,electro-esprit,11,6
 mineur,fournaise,8,10
 mortier,electro-esprit,4,2
 mortier,fournaise,3,3
 electro-esprit,dragon squelettes,13,8
-electro-esprit,gobelin a sarbacane,7,7
-electro-esprit,fournaise,14,6
+electro-esprit,gobelin a sarbacane,8,7
+electro-esprit,fournaise,15,6
 dragon squelettes,fournaise,10,7
 fournaise,gang de gobelin,24,15
 sorciere,geante runique,6,7
@@ -1229,9 +1229,9 @@ canon,gang de gobelin,0,3
 canon,gargouille,0,3
 tour de l'enfer,mortier,3,1
 horde de gargouille,mortier,0,2
-mortier,gargouille,3,3
+mortier,gargouille,4,3
 horde de gargouille,gobelin a lance,6,4
-fleche,gobelin a lance,7,2
+fleche,gobelin a lance,10,3
 fleche,cabane de gobelin,0,2
 electrocuteur,trois mousquettaires,2,3
 boule de neige,chevaucheur de cochon,3,5
@@ -1248,7 +1248,7 @@ prince,boule de neige,10,9
 boule de feu,geant,6,11
 trois mousquettaires,cabane de barbares,1,1
 trois mousquettaires,valkyrie,1,2
-valkyrie,dragon squelettes,4,2
+valkyrie,dragon squelettes,5,2
 cage gobeline,prince,2,1
 cage gobeline,fournaise,3,5
 cage gobeline,armee de squelettes,4,3
@@ -1259,8 +1259,8 @@ cabane de barbares,armee de squelettes,4,2
 mega gargouille,electro-esprit,2,3
 squelette geant,electro-esprit,9,5
 fut a barbare,electro-esprit,11,4
-electro-esprit,mini p.e.k.k.a,18,15
-dragon squelettes,berserker,14,11
+electro-esprit,mini p.e.k.k.a,18,16
+dragon squelettes,berserker,15,11
 berserker,armee de squelettes,4,6
 berserker,boule de feu,12,6
 boule de feu,esprit de feu,7,8
@@ -1272,19 +1272,19 @@ mineur,bebe dragon,21,10
 bebe dragon,fournaise,15,11
 machine volante,fut a squelettes,4,3
 mineur,esprit de feu,2,3
-gobelin a lance,fut a squelettes,15,7
-gobelin a lance,boule de feu,10,7
+gobelin a lance,fut a squelettes,15,8
+gobelin a lance,boule de feu,11,7
 gobelin a lance,boule de neige,18,10
 fut a squelettes,boule de feu,17,13
 belier de combat,boule de neige,13,8
 belier de combat,boule de feu,12,6
 boule de neige,gardes,4,4
 esprit de feu,p.e.k.k.a,0,1
-gang de gobelin,fut a gobelin,4,3
+gang de gobelin,fut a gobelin,5,3
 gardes,cabane de gobelin,0,2
 archeres,gobelin a sarbacane,0,4
 fut a squelettes,mortier,3,4
-boule de neige,mortier,5,5
+boule de neige,mortier,6,5
 boule de neige,fleche,7,6
 mortier,fleche,3,2
 trois mousquettaires,mineur,5,2
@@ -1303,9 +1303,9 @@ boule de neige,valkyrie,2,2
 valkyrie,mineur,4,6
 valkyrie,fut a squelettes,5,3
 horde de gargouille,boule de neige,4,9
-fournaise,mini p.e.k.k.a,25,10
+fournaise,mini p.e.k.k.a,25,11
 fournaise,esprit de feu,3,4
-fournaise,geant,8,1
+fournaise,geant,8,2
 fut a squelettes,geant,5,3
 ballon,gargouille,5,3
 recrues royales,gobelins,0,1
@@ -1314,11 +1314,11 @@ recrues royales,gardes,0,3
 fut a barbare,fournaise,4,3
 fut a barbare,gardes,3,5
 gobelins,fournaise,4,2
-fournaise,prince tenebreux,6,9
+fournaise,prince tenebreux,7,9
 fournaise,boule de feu,4,4
 pierre tombale,fleche,16,6
 pierre tombale,electro-esprit,2,2
-machine volante,fleche,4,4
+machine volante,fleche,5,4
 machine volante,electro-esprit,1,3
 machine volante,geant royal,0,1
 fleche,geant,0,3
@@ -1374,10 +1374,10 @@ berserker,mineur,4,6
 electrocution,mousquetaire,3,3
 horde de gargouille,mousquetaire,2,4
 horde de gargouille,roquette,1,4
-mini p.e.k.k.a,mousquetaire,16,5
-mousquetaire,boule de neige,4,3
+mini p.e.k.k.a,mousquetaire,16,6
+mousquetaire,boule de neige,4,4
 mousquetaire,roquette,2,1
-mousquetaire,prince tenebreux,7,5
+mousquetaire,prince tenebreux,7,6
 mousquetaire,squelette geant,3,1
 geante runique,geant,1,3
 geante runique,cabane de gobelin,2,3
@@ -1405,7 +1405,7 @@ esprit de feu,trois mousquettaires,4,4
 fut a barbare,fut a squelettes,6,4
 mineur,mega chevalier,8,4
 mega chevalier,p.e.k.k.a,1,1
-mega chevalier,valkyrie,2,0
+mega chevalier,valkyrie,3,0
 mega chevalier,fut a squelettes,7,4
 mega chevalier,electrocution,5,0
 mega chevalier,horde de gargouille,3,1
@@ -1430,7 +1430,7 @@ bombardier,gang de gobelin,0,2
 bombardier,fleche,4,3
 recrues royales,gang de gobelin,8,7
 recrues royales,fleche,0,1
-tour de l'enfer,squelettes,5,5
+tour de l'enfer,squelettes,5,6
 berserker,squelettes,6,6
 berserker,valkyrie,1,1
 berserker,foudre,10,1
@@ -1444,13 +1444,13 @@ tour a bombe,sapeurs,4,4
 tour a bombe,bouliste,1,2
 fournaise,geant royal,3,3
 fournaise,sapeurs,4,4
-fournaise,bouliste,2,1
+fournaise,bouliste,3,1
 fournaise,horde de gargouille,5,4
 geant royal,sapeurs,3,2
 geant royal,bouliste,1,2
 geant royal,horde de gargouille,3,1
 esprit de glace,sapeurs,3,3
-esprit de glace,bouliste,4,4
+esprit de glace,bouliste,6,4
 sapeurs,bouliste,1,1
 sapeurs,horde de gargouille,5,5
 bouliste,horde de gargouille,2,1
@@ -1480,22 +1480,22 @@ squelette geant,geante runique,0,1
 gang de gobelin,cimetiere,0,2
 gang de gobelin,geante runique,8,8
 cimetiere,gobelin a sarbacane,0,4
-cimetiere,electro-esprit,0,2
+cimetiere,electro-esprit,1,2
 cimetiere,geante runique,0,2
-cimetiere,esprit de glace,1,2
+cimetiere,esprit de glace,2,2
 gobelin a sarbacane,geante runique,2,5
 electro-esprit,geante runique,8,6
 armee de squelettes,ronces,2,1
-squelettes,ronces,4,4
+squelettes,ronces,4,5
 mini p.e.k.k.a,ronces,4,3
 esprit de feu,ronces,1,2
 bebe dragon,ronces,1,2
 belier de combat,ronces,1,3
 ronces,fournaise,2,1
-imperatrice spirituelle,gobelin a sarbacane,1,0
+imperatrice spirituelle,gobelin a sarbacane,2,0
 imperatrice spirituelle,trois mousquettaires,1,1
-imperatrice spirituelle,tour a bombe,1,0
-imperatrice spirituelle,belier de combat,1,2
+imperatrice spirituelle,tour a bombe,2,0
+imperatrice spirituelle,belier de combat,2,2
 imperatrice spirituelle,squelette geant,1,0
 imperatrice spirituelle,fantome royal,1,1
 imperatrice spirituelle,mini p.e.k.k.a,1,0
@@ -1505,7 +1505,7 @@ trois mousquettaires,fantome royal,2,1
 tour a bombe,fantome royal,9,6
 belier de combat,fantome royal,12,3
 squelette geant,fantome royal,6,4
-fantome royal,mini p.e.k.k.a,22,16
+fantome royal,mini p.e.k.k.a,22,17
 squelettes,fut a squelettes,12,7
 mousquetaire,fournaise,0,2
 mousquetaire,mega gargouille,0,2
@@ -1516,7 +1516,7 @@ p.e.k.k.a,foudre,2,2
 gang de gobelin,foudre,11,2
 berserker,cage gobeline,12,4
 berserker,boule de neige,9,9
-berserker,gobelin a lance,16,7
+berserker,gobelin a lance,17,7
 cage gobeline,gobelin a lance,10,6
 gobelin a sarbacane,foudre,4,4
 mega gargouille,gobelin a lance,7,4
@@ -1526,7 +1526,7 @@ ballon,foudre,2,1
 chevaucheur de cochon,fut a squelettes,8,5
 archeres,fut a squelettes,2,3
 squelette geant,foudre,4,3
-gang de gobelin,guerrisseuse armee,30,13
+gang de gobelin,guerrisseuse armee,31,13
 pierre tombale,recrues royales,5,5
 recrues royales,foudre,1,1
 recrues royales,guerrisseuse armee,3,4
@@ -1543,7 +1543,7 @@ cabane de gobelin,mousquetaire,0,2
 mousquetaire,pierre tombale,0,3
 mousquetaire,ballon,0,3
 mousquetaire,prince,4,1
-mousquetaire,esprit de glace,4,4
+mousquetaire,esprit de glace,4,5
 boule de feu,ronces,0,1
 ronces,p.e.k.k.a,0,2
 ronces,valkyrie,0,1
@@ -1552,13 +1552,13 @@ ronces,boule de neige,1,2
 recrues royales,squelettes,5,3
 recrues royales,bebe dragon,3,4
 squelette geant,gobelin a lance,5,3
-gobelin a lance,electro-esprit,16,11
+gobelin a lance,electro-esprit,17,11
 roquette,electro-esprit,4,3
 roquette,fut a squelettes,2,3
-electro-esprit,fut a squelettes,11,7
+electro-esprit,fut a squelettes,11,8
 tour de l'enfer,recrues royales,5,2
 gargouille,geant royal,1,1
-gargouille,recrues royales,1,2
+gargouille,recrues royales,2,2
 geant royal,recrues royales,1,2
 geant royal,fut a squelettes,1,3
 foudre,dragon squelettes,4,4
@@ -1573,7 +1573,7 @@ electro-dragon,cage gobeline,2,0
 electro-dragon,bebe dragon,2,3
 electro-dragon,esprit de glace,4,2
 prince tenebreux,cage gobeline,9,10
-gobelin a lance,bebe dragon,14,6
+gobelin a lance,bebe dragon,14,7
 cage gobeline,bebe dragon,6,5
 electro-esprit,valkyrie,0,3
 electro-esprit,chevaucheur de cochon,2,3
@@ -1594,7 +1594,7 @@ mortier,berserker,3,3
 mortier,recrues royales,1,1
 berserker,recrues royales,4,3
 fut a gobelin,recrues royales,2,3
-gobelin a lance,recrues royales,3,5
+gobelin a lance,recrues royales,4,5
 electrocuteur,foudre,1,3
 electrocuteur,pierre tombale,10,10
 cabane de barbares,mortier,0,1
@@ -1609,7 +1609,7 @@ sapeurs,electrocuteur,9,8
 sapeurs,boule de feu,6,2
 sapeurs,esprit de feu,2,1
 sapeurs,fut a squelettes,7,5
-electro-esprit,recrues royales,0,2
+electro-esprit,recrues royales,1,2
 electro-esprit,chevalier,11,6
 electro-esprit,squelettes,0,3
 recrues royales,chevalier,1,1
@@ -1622,11 +1622,11 @@ sapeurs,berserker,1,2
 sapeurs,armee de squelettes,3,3
 sapeurs,cage gobeline,3,4
 gobelins,electro-esprit,0,4
-electro-esprit,gargouille,4,4
+electro-esprit,gargouille,5,4
 geante runique,esprit de feu,0,3
 geante runique,tour de l'enfer,4,2
 esprit de feu,tour de l'enfer,1,4
-guerrisseuse armee,gobelin a lance,7,4
+guerrisseuse armee,gobelin a lance,7,5
 berserker,fut a squelettes,2,6
 gargouille,guerrisseuse armee,13,10
 guerrisseuse armee,archeres,15,4
@@ -1669,13 +1669,13 @@ cabane de barbares,mega chevalier,0,1
 archeres,mega chevalier,0,1
 fut a barbare,mega chevalier,1,1
 prince tenebreux,mega chevalier,4,1
-mega chevalier,gobelin a sarbacane,1,2
+mega chevalier,gobelin a sarbacane,2,2
 mega chevalier,tour de l'enfer,1,2
-fleche,berserker,2,3
+fleche,berserker,3,3
 barbares,boule de feu,1,2
 barbares,foudre,1,0
 boule de neige,electro-esprit,2,7
-belier de combat,electro-esprit,12,6
+belier de combat,electro-esprit,13,6
 electrocuteur,geant royal,1,3
 electrocuteur,buche,4,5
 geant royal,mineur,3,2
@@ -1686,12 +1686,12 @@ buche,horde de gargouille,1,3
 buche,pierre tombale,9,10
 buche,sapeurs,5,6
 prince,golem,2,2
-mini p.e.k.k.a,golem,5,0
-mousquetaire,golem,2,1
+mini p.e.k.k.a,golem,5,1
+mousquetaire,golem,2,2
 mousquetaire,sorciere,2,2
 mousquetaire,fut a barbare,5,2
-prince tenebreux,golem,2,1
-boule de neige,golem,4,3
+prince tenebreux,golem,2,2
+boule de neige,golem,4,4
 golem,sorciere,3,0
 golem,fut a barbare,5,0
 mortier,mousquetaire,0,1
@@ -1716,7 +1716,7 @@ geante runique,mortier,0,1
 geante runique,fournaise,0,2
 mineur,ronces,1,3
 ronces,mortier,0,1
-fleche,buche,11,7
+fleche,buche,12,7
 roquette,buche,0,2
 boule de neige,buche,3,6
 buche,mega gargouille,3,4
@@ -1755,15 +1755,15 @@ geant royal,petit prince,1,0
 geant royal,ronces,2,0
 geant royal,electro-sorcier,4,0
 fripons,petit prince,1,0
-fripons,ronces,1,0
-fripons,electro-sorcier,1,0
-fripons,gobelin a lance,4,3
+fripons,ronces,1,1
+fripons,electro-sorcier,2,0
+fripons,gobelin a lance,5,3
 petit prince,ronces,1,1
 petit prince,electro-sorcier,1,1
 petit prince,gobelin a lance,3,1
 ronces,electro-sorcier,2,2
 ronces,gobelin a lance,6,2
-electro-sorcier,gobelin a lance,6,3
+electro-sorcier,gobelin a lance,7,3
 cage gobeline,electrocution,0,2
 cage gobeline,bouliste,1,1
 mineur,bouliste,1,2
@@ -1796,28 +1796,28 @@ bucheron,artificiere,6,3
 bucheron,fantome royal,14,6
 bucheron,mortier,3,3
 bucheron,chevalier,17,4
-bucheron,electro-esprit,14,10
+bucheron,electro-esprit,15,10
 barbares d'elite,mineur,6,3
 barbares d'elite,artificiere,4,1
 barbares d'elite,fantome royal,5,2
 barbares d'elite,chevalier,4,2
 barbares d'elite,electro-esprit,1,4
-mineur,artificiere,8,7
-mineur,fantome royal,13,9
-artificiere,fantome royal,9,7
+mineur,artificiere,8,8
+mineur,fantome royal,13,10
+artificiere,fantome royal,9,8
 artificiere,mortier,1,3
 artificiere,chevalier,5,6
-artificiere,electro-esprit,4,3
+artificiere,electro-esprit,4,4
 fantome royal,mortier,5,5
 fantome royal,chevalier,17,10
-fantome royal,electro-esprit,7,6
+fantome royal,electro-esprit,7,7
 chauves-souris,prince,6,3
 chauves-souris,artificiere,3,3
 gobelins,artificiere,2,4
 prince,artificiere,7,2
 pierre tombale,artificiere,1,5
-artificiere,mini p.e.k.k.a,15,7
-artificiere,gang de gobelin,10,9
+artificiere,mini p.e.k.k.a,15,8
+artificiere,gang de gobelin,11,10
 artificiere,bebe dragon,8,3
 gobelins,foudre,1,1
 gobelins,fantome royal,3,4
@@ -1833,8 +1833,8 @@ fantome royal,squelettes,6,3
 pierre tombale,pecheur,2,0
 pecheur,squelettes,3,1
 electro-dragon,chasseur,2,2
-electro-dragon,pecheur,2,0
-electro-dragon,miroir,2,0
+electro-dragon,pecheur,2,1
+electro-dragon,miroir,2,1
 electro-dragon,mineur,2,4
 electro-dragon,fantome royal,3,5
 electro-dragon,bombardier,1,2
@@ -1842,7 +1842,7 @@ chasseur,pecheur,1,1
 chasseur,miroir,1,2
 chasseur,fantome royal,11,7
 chasseur,bombardier,1,1
-pecheur,miroir,2,0
+pecheur,miroir,2,1
 pecheur,chevalier,4,1
 pecheur,mineur,1,1
 pecheur,bombardier,1,2
@@ -1856,7 +1856,7 @@ petit prince,fantome royal,0,1
 petit prince,pierre tombale,0,2
 petit prince,gobelin a sarbacane,0,2
 petit prince,esprit de glace,1,1
-fantome royal,electro-sorcier,3,2
+fantome royal,electro-sorcier,4,2
 fantome royal,cimetiere,1,1
 fantome royal,esprit de glace,7,5
 electro-sorcier,pierre tombale,6,1
@@ -1877,9 +1877,9 @@ dragon de l'enfer,pecheur,0,1
 dragon de l'enfer,mineur,1,3
 dragon de l'enfer,sorcier de glace,1,1
 gobelin a sarbacane,pecheur,0,2
-gobelin a sarbacane,sorcier de glace,0,2
+gobelin a sarbacane,sorcier de glace,1,2
 gang de gobelin,pecheur,1,2
-gang de gobelin,sorcier de glace,3,1
+gang de gobelin,sorcier de glace,4,1
 pecheur,sorcier de glace,1,2
 mineur,sorcier de glace,0,1
 canon,electrocuteur,1,2
@@ -1889,7 +1889,7 @@ canon,archeres,1,3
 canon,geant,0,2
 canon,fournaise,1,2
 electrocuteur,fournaise,1,3
-archeres,fournaise,5,2
+archeres,fournaise,5,3
 bouliste,bombardier,0,1
 bouliste,tour de l'enfer,1,1
 bouliste,chevalier,1,3
@@ -1945,7 +1945,7 @@ poison,mega gargouille,0,1
 poison,mini p.e.k.k.a,2,5
 poison,squelette geant,1,1
 boule de feu,artificiere,2,5
-sorciere,artificiere,8,3
+sorciere,artificiere,9,3
 prince tenebreux,artificiere,1,4
 berserker,belier de combat,6,4
 berserker,gargouille,10,3
@@ -2029,7 +2029,7 @@ chevalier,phenix,0,2
 mega gargouille,phenix,0,1
 chevaucheur de cochon,fantome royal,6,6
 dragon squelettes,fantome royal,24,9
-gang de gobelin,fantome royal,24,14
+gang de gobelin,fantome royal,25,15
 armee de squelettes,fantome royal,7,6
 electro-esprit,fut a gobelin,0,4
 boule de feu,guerrisseuse armee,17,6
@@ -2041,7 +2041,7 @@ geant royal,boule de feu,1,2
 artificiere,esprit de feu,1,0
 roquette,pierre tombale,2,1
 roquette,artificiere,2,1
-geant,artificiere,1,1
+geant,artificiere,2,1
 berserker,artificiere,0,2
 boule de neige,artificiere,2,2
 boule de neige,fut a gobelin,5,4
@@ -2051,17 +2051,17 @@ armee de squelettes,chasseur,1,2
 artificiere,machine volante,3,1
 artificiere,fleche,2,3
 artificiere,dragon de l'enfer,1,0
-artificiere,gardes,4,3
+artificiere,gardes,5,3
 machine volante,dragon de l'enfer,1,1
-machine volante,gardes,6,3
-machine volante,fantome royal,3,2
+machine volante,gardes,7,3
+machine volante,fantome royal,4,2
 fleche,dragon de l'enfer,1,2
-fleche,fantome royal,11,4
+fleche,fantome royal,12,4
 dragon de l'enfer,fut a gobelin,1,1
 dragon de l'enfer,gardes,6,1
 dragon de l'enfer,fantome royal,2,3
 fut a gobelin,fantome royal,5,7
-gardes,fantome royal,19,9
+gardes,fantome royal,20,9
 cage gobeline,gargouille,4,5
 cage gobeline,fantome royal,1,2
 prince tenebreux,fantome royal,17,14
@@ -2089,27 +2089,27 @@ squelette geant,artificiere,3,2
 bebe dragon,canon,0,2
 canon,chasseur,0,2
 canon,artificiere,1,3
-fut a squelettes,artificiere,4,6
+fut a squelettes,artificiere,4,7
 chasseur,artificiere,1,2
 chasseur,dragon squelettes,3,3
-artificiere,dragon squelettes,6,3
+artificiere,dragon squelettes,7,3
 ronin,esprit de feu,2,2
 ronin,sapeurs,3,2
 ronin,fournaise,2,2
 ronin,tour a bombe,2,1
-ronin,gang de gobelin,7,5
+ronin,gang de gobelin,8,5
 ronin,cage gobeline,3,2
 ronin,boule de feu,5,1
 gang de gobelin,cage gobeline,9,5
 cage gobeline,boule de feu,4,3
 fournaise,artificiere,3,5
-electro-esprit,boule de feu,1,3
+electro-esprit,boule de feu,2,3
 tour de l'enfer,sapeurs,0,1
 gobelins,sapeurs,2,1
 fut a gobelin,sapeurs,2,3
 cage gobeline,archeres,10,2
 foudre,archeres,1,1
-archeres,berserker,12,2
+archeres,berserker,12,3
 valkyrie,artificiere,2,2
 zappy,prince tenebreux,0,1
 zappy,electrocution,0,2
@@ -2128,20 +2128,20 @@ horde de gargouille,fripons,2,0
 fripons,prince tenebreux,9,5
 fripons,fut a squelettes,2,3
 berserker,ronin,2,4
-gargouille,ronin,6,4
+gargouille,ronin,7,5
 gargouille,geante runique,5,4
 ronin,geante runique,2,0
 ronin,prince tenebreux,14,7
-ronin,boule de neige,3,2
+ronin,boule de neige,4,2
 ronin,guerrisseuse armee,6,2
 geante runique,guerrisseuse armee,11,5
-fut a barbare,ronin,1,2
+fut a barbare,ronin,1,3
 fut a barbare,fripons,1,3
 guerrisseuse armee,fripons,1,2
 electro-esprit,ronin,3,2
-electro-esprit,fripons,3,1
+electro-esprit,fripons,4,1
 ronin,archeres,5,4
-ronin,fripons,2,0
+ronin,fripons,3,0
 ronin,belier de combat,4,2
 archeres,fripons,3,1
 fripons,belier de combat,5,2
@@ -2158,8 +2158,8 @@ buisson suspicieux,gobelin a lance,4,4
 buisson suspicieux,sapeurs,2,2
 archeres,sapeurs,1,2
 recrues royales,fantome royal,4,5
-fantome royal,fut a squelettes,5,8
-berserker,fournaise,2,2
+fantome royal,fut a squelettes,5,9
+berserker,fournaise,2,3
 squelettes,chasseur,3,3
 gang de gobelin,chasseur,3,6
 geant,chasseur,3,2
@@ -2190,28 +2190,28 @@ gardes,sapeurs,2,3
 electrocuteur,fantome royal,1,5
 fripons,fantome royal,4,3
 fantome royal,sapeurs,1,3
-fantome royal,gobelin a lance,13,6
+fantome royal,gobelin a lance,14,6
 buche,cage gobeline,3,5
-buche,ronin,5,4
+buche,ronin,6,4
 buche,guerrisseuse armee,12,5
 buche,gargouille,8,9
 buche,boule de feu,13,6
-buche,gang de gobelin,23,15
+buche,gang de gobelin,24,15
 geante runique,fripons,4,1
 geante runique,geant royal,1,1
 geante runique,belier de combat,8,6
 fripons,esprit de glace,2,3
 ronin,sorciere,2,2
-ronin,fleche,6,4
+ronin,fleche,7,4
 sapeurs,fleche,3,3
 sorciere,fantome royal,6,3
 boule de feu,fantome royal,12,9
-gang de gobelin,gardes,17,7
+gang de gobelin,gardes,20,7
 ronin,mega gargouille,1,1
 ronin,mini p.e.k.k.a,5,3
 ronin,dragon squelettes,0,3
 electrocuteur,cabane de gobelin,2,1
-miroir,sapeurs,0,1
+miroir,sapeurs,0,2
 miroir,boule de feu,0,1
 miroir,cage gobeline,0,1
 miroir,tour a bombe,0,3
@@ -2246,7 +2246,7 @@ princesse,archeres,0,1
 princesse,fut a squelettes,0,3
 princesse,artificiere,0,2
 princesse,electro-dragon,0,2
-cochon royaux,fantome royal,2,1
+cochon royaux,fantome royal,3,1
 cochon royaux,archeres,5,1
 cochon royaux,artificiere,1,2
 archeres,electro-dragon,2,1
@@ -2291,9 +2291,9 @@ gel,gobelin a lance,4,2
 gel,golem d'elixir,0,2
 electrocuteur,golem d'elixir,1,1
 gobelin a sarbacane,golem d'elixir,1,1
-gobelin a lance,golem d'elixir,4,2
+gobelin a lance,golem d'elixir,5,2
 squelettes,zappy,0,1
-squelettes,ballon,7,5
+squelettes,ballon,7,6
 zappy,ballon,0,1
 zappy,gobelins,0,1
 zappy,fut a squelettes,0,1
@@ -2304,7 +2304,7 @@ mortier,sorcier de glace,0,1
 sapeurs,bucheron,1,2
 sapeurs,sorcier de glace,1,2
 sapeurs,boule de neige,4,4
-bucheron,esprit de glace,3,5
+bucheron,esprit de glace,4,5
 bucheron,electrocuteur,0,1
 bucheron,sorcier de glace,0,2
 bucheron,boule de neige,4,4
@@ -2349,7 +2349,7 @@ electro-sorcier,bombardier,2,1
 chauves-souris,bombardier,1,2
 fripons,sorciere,4,0
 fripons,gobelin a sarbacane,2,2
-fripons,boule de feu,2,3
+fripons,boule de feu,3,3
 sapeurs,geante runique,3,2
 electrocuteur,geante runique,2,1
 chevaucheur de cochon,gardes,2,2
@@ -2362,20 +2362,20 @@ gobelin explosif,esprit de feu,1,2
 gobelin explosif,electrocuteur,1,1
 gobelin explosif,armee de squelettes,2,2
 imperatrice spirituelle,arc-x,0,1
-imperatrice spirituelle,electro-esprit,0,2
+imperatrice spirituelle,electro-esprit,1,2
 imperatrice spirituelle,prince tenebreux,0,1
 imperatrice spirituelle,malediction gobeline,0,1
 imperatrice spirituelle,esprit de feu,0,1
 imperatrice spirituelle,esprit de glace,0,1
 arc-x,trois mousquettaires,0,1
-arc-x,malediction gobeline,1,1
+arc-x,malediction gobeline,2,1
 arc-x,esprit de feu,0,1
 trois mousquettaires,electro-esprit,0,1
 trois mousquettaires,malediction gobeline,0,3
 electro-esprit,malediction gobeline,6,4
 prince tenebreux,malediction gobeline,10,7
 malediction gobeline,esprit de feu,0,1
-malediction gobeline,esprit de glace,7,5
+malediction gobeline,esprit de glace,7,6
 fleche,imperatrice spirituelle,0,1
 fleche,foreuse gobeline,3,1
 fantome royal,mega gargouille,3,3
@@ -2391,12 +2391,12 @@ foreuse gobeline,chauves-souris,0,1
 foreuse gobeline,boule de feu,3,3
 valkyrie,roi squelette,1,1
 valkyrie,foreuse gobeline,1,1
-roi squelette,boule de neige,3,1
+roi squelette,boule de neige,3,2
 roi squelette,cabane de gobelin,2,1
 roi squelette,sorciere,1,1
 roi squelette,foreuse gobeline,3,0
 roi squelette,fut a squelettes,8,1
-roi squelette,esprit de glace,11,3
+roi squelette,esprit de glace,11,4
 boule de neige,foreuse gobeline,4,3
 cabane de gobelin,foreuse gobeline,1,1
 sorciere,foreuse gobeline,2,1
@@ -2414,11 +2414,11 @@ roi squelette,ronces,0,1
 roi squelette,ronin,0,2
 roi squelette,gang de gobelin,4,1
 roi squelette,gobelins,1,1
-fut a barbare,malediction gobeline,2,1
+fut a barbare,malediction gobeline,2,2
 fut a barbare,ronces,0,1
 malediction gobeline,ronces,1,1
-malediction gobeline,ronin,4,1
-malediction gobeline,gang de gobelin,6,9
+malediction gobeline,ronin,6,2
+malediction gobeline,gang de gobelin,7,9
 malediction gobeline,gobelins,0,4
 ronces,ronin,2,3
 ronces,gobelins,1,2
@@ -2459,7 +2459,7 @@ archer magique,cabane de barbares,0,2
 archer magique,boule de neige,0,1
 archer magique,miroir,1,1
 archer magique,squelettes,0,1
-archer magique,electro-esprit,2,3
+archer magique,electro-esprit,2,4
 cabane de barbares,miroir,0,1
 cabane de barbares,electro-esprit,4,2
 boule de neige,miroir,1,6
@@ -2495,10 +2495,10 @@ gel,bebe dragon,6,6
 gel,gang de gobelin,8,6
 golem de glace,tour a bombe,2,0
 golem de glace,poison,1,1
-tour a bombe,poison,4,0
+tour a bombe,poison,5,0
 poison,prince,2,2
 poison,gang de gobelin,6,4
-poison,gobelin a sarbacane,2,3
+poison,gobelin a sarbacane,3,3
 geante runique,dragon de l'enfer,1,2
 geante runique,fantome royal,1,4
 fut a squelettes,dragon de l'enfer,0,3
@@ -2517,10 +2517,10 @@ chasseur,mega chevalier,2,0
 chasseur,buche,5,5
 mega chevalier,bebe dragon,3,0
 mega chevalier,buche,7,2
-mega chevalier,squelettes,3,2
+mega chevalier,squelettes,4,2
 mega chevalier,gardes,3,2
 bebe dragon,gardes,7,5
-buche,squelettes,14,7
+buche,squelettes,14,8
 buche,esprit de glace,8,6
 buche,gardes,11,7
 gardes,gel,4,3
@@ -2546,7 +2546,7 @@ gel,tour de l'enfer,1,2
 gel,buche,5,4
 buche,tour a bombe,2,3
 electrocution,fripons,2,0
-squelettes,fripons,4,1
+squelettes,fripons,4,2
 bebe dragon,fripons,3,4
 recrues royales,horde de gargouille,1,2
 berserker,dragon de l'enfer,0,3
@@ -2561,9 +2561,9 @@ cage gobeline,chasseur,0,2
 buche,gobelin explosif,0,2
 electrocuteur,chasseur,0,2
 mega chevalier,geante runique,2,1
-mega chevalier,sorciere,1,1
+mega chevalier,sorciere,2,1
 mega chevalier,foreuse gobeline,2,2
-mega chevalier,electro-esprit,4,3
+mega chevalier,electro-esprit,5,3
 geante runique,foreuse gobeline,2,3
 horde de gargouille,barbares,2,2
 horde de gargouille,foreuse gobeline,1,1
@@ -2588,7 +2588,7 @@ electro-esprit,cabane de gobelin,0,2
 geante runique,archeres,9,5
 ronin,cavabeliere,1,0
 ronin,mineur,5,3
-ronin,pierre tombale,2,1
+ronin,pierre tombale,2,2
 ronin,chevalier,5,5
 cavabeliere,esprit de feu,2,0
 cavabeliere,prince tenebreux,4,5
@@ -2597,7 +2597,7 @@ cavabeliere,boule de neige,3,1
 cavabeliere,pierre tombale,1,1
 cavabeliere,chevalier,3,3
 geant,fripons,1,2
-squelettes,fut a gobelin,10,3
+squelettes,fut a gobelin,11,3
 fripons,foudre,1,0
 fripons,mega gargouille,2,2
 fripons,mini p.e.k.k.a,3,4
@@ -2615,7 +2615,7 @@ fut a barbare,electrocuteur,0,3
 fantome royal,tour de l'enfer,0,2
 tour de l'enfer,fripons,0,1
 fripons,chevalier,0,2
-belier de combat,mega chevalier,0,1
+belier de combat,mega chevalier,1,1
 mega chevalier,boule de feu,0,1
 mega chevalier,chauves-souris,1,2
 mega chevalier,esprit de feu,0,1
@@ -2632,10 +2632,10 @@ ronin,gobelin a sarbacane,1,2
 buche,ballon,8,4
 mega chevalier,pierre tombale,5,3
 mega chevalier,ballon,2,0
-electro-esprit,poison,6,4
-electro-esprit,tour a bombe,6,3
+electro-esprit,poison,7,4
+electro-esprit,tour a bombe,7,3
 poison,fut a squelettes,6,3
-poison,belier de combat,4,1
+poison,belier de combat,5,1
 sorciere,gobelin explosif,0,1
 bombardier,gobelin explosif,0,1
 bombardier,prince tenebreux,3,6
@@ -2644,7 +2644,7 @@ gobelin explosif,fleche,0,2
 chevaucheur de cochon,dragon de l'enfer,0,2
 bouliste,squelette geant,0,2
 bouliste,dragon de l'enfer,0,2
-bouliste,gang de gobelin,3,3
+bouliste,gang de gobelin,4,3
 bouliste,archeres,0,1
 bouliste,boule de neige,4,3
 bouliste,fut a barbare,0,1
@@ -2654,7 +2654,7 @@ dragon de l'enfer,fut a barbare,1,2
 archeres,boule de neige,0,5
 fantome royal,arc-x,4,4
 fantome royal,valkyrie,2,4
-fleche,arc-x,1,1
+fleche,arc-x,2,1
 fleche,valkyrie,3,5
 arc-x,chevalier,2,4
 arc-x,mineur,1,0
@@ -2713,11 +2713,11 @@ colis royal,bebe dragon,1,1
 colis royal,buche,1,2
 colis royal,fantome royal,5,2
 fripons,dragon squelettes,1,3
-fripons,buche,3,1
+fripons,buche,3,2
 gobelin a lance,chauves-souris,3,1
 chasseur,geant royal,0,1
 mega chevalier,squelette geant,1,1
-mega chevalier,mini p.e.k.k.a,5,2
+mega chevalier,mini p.e.k.k.a,6,2
 foreuse gobeline,squelette geant,2,0
 foreuse gobeline,squelettes,3,4
 foreuse gobeline,mini p.e.k.k.a,7,6
@@ -2726,7 +2726,7 @@ prince,foreuse gobeline,2,0
 prince,electrocuteur,1,1
 foreuse gobeline,guerrisseuse armee,4,3
 foreuse gobeline,sapeurs,2,1
-guerrisseuse armee,sapeurs,5,3
+guerrisseuse armee,sapeurs,5,4
 electrocution,machine gobeline,1,3
 machine gobeline,electrocuteur,1,3
 machine gobeline,esprit de glace,1,3
@@ -2798,7 +2798,7 @@ poison,ronin,0,1
 poison,colis royal,0,2
 poison,machine gobeline,0,1
 ronin,fut a gobelin,2,2
-ronin,mortier,1,3
+ronin,mortier,2,3
 ronin,colis royal,0,1
 fut a gobelin,colis royal,0,1
 mortier,colis royal,0,1
@@ -2834,7 +2834,7 @@ sorciere de la nuit,gargouille,3,1
 sorciere de la nuit,bebe dragon,2,1
 sorciere de la nuit,chauves-souris,2,1
 sorciere de la nuit,fantome royal,2,3
-fournaise,bucheron,11,3
+fournaise,bucheron,12,3
 bucheron,dragon squelettes,22,4
 bucheron,guerrisseuse armee,12,7
 bucheron,bebe dragon,6,6
@@ -2850,16 +2850,16 @@ cabane de barbares,sapeurs,0,3
 barbares,dragon de l'enfer,0,1
 sorciere,dragon de l'enfer,1,3
 dragon de l'enfer,sapeurs,0,1
-malediction gobeline,sapeurs,1,0
-malediction gobeline,fleche,13,2
+malediction gobeline,sapeurs,1,1
+malediction gobeline,fleche,14,2
 malediction gobeline,mini p.e.k.k.a,6,7
 malediction gobeline,chevalier,9,4
-malediction gobeline,guerrisseuse armee,1,2
+malediction gobeline,guerrisseuse armee,1,3
 malediction gobeline,boule de feu,3,3
 ronin,armee de squelettes,0,2
-ronin,arc-x,0,1
+ronin,arc-x,1,1
 armee de squelettes,arc-x,0,1
-gang de gobelin,arc-x,3,3
+gang de gobelin,arc-x,4,3
 arc-x,sorciere,0,1
 gardes,sorciere de la nuit,0,2
 sorciere de la nuit,sorciere,0,1
@@ -2884,7 +2884,7 @@ esprit de guerison,cavabeliere,0,1
 esprit de guerison,horde de gargouille,0,1
 esprit de guerison,pierre tombale,0,1
 esprit de guerison,armee de squelettes,0,2
-esprit de guerison,dragon squelettes,1,1
+esprit de guerison,dragon squelettes,2,1
 cavabeliere,horde de gargouille,0,1
 cavabeliere,armee de squelettes,0,1
 cavabeliere,dragon squelettes,3,4
@@ -2903,7 +2903,7 @@ sorciere de la nuit,gobelin a sarbacane,0,2
 berserker,bucheron,3,2
 archeres,bucheron,8,4
 belier de combat,bucheron,7,4
-prince tenebreux,bucheron,22,13
+prince tenebreux,bucheron,23,13
 cavabeliere,chevaucheur de cochon,1,3
 cavabeliere,mini p.e.k.k.a,7,5
 cavabeliere,squelettes,6,1
@@ -2945,19 +2945,19 @@ arc-x,boule de neige,0,2
 roi squelette,arc-x,0,1
 roi squelette,ballon,0,1
 roi squelette,clonage,0,1
-roi squelette,prince tenebreux,3,1
+roi squelette,prince tenebreux,3,2
 roi squelette,chevalier,0,2
 roi squelette,buche,1,3
 arc-x,ballon,0,1
 arc-x,clonage,0,1
-arc-x,buche,2,3
+arc-x,buche,3,3
 ballon,clonage,1,1
 clonage,prince tenebreux,0,5
 clonage,chevalier,0,2
 clonage,buche,1,3
 clonage,esprit de glace,1,3
 squelette geant,machine gobeline,0,1
-squelette geant,sapeurs,1,2
+squelette geant,sapeurs,1,3
 machine gobeline,gardes,2,3
 machine gobeline,gang de gobelin,1,2
 cavabeliere,valkyrie,0,2
@@ -2965,7 +2965,7 @@ cavabeliere,tour a bombe,0,2
 cavabeliere,machine volante,1,1
 cavabeliere,fleche,0,2
 cavabeliere,geant,1,1
-valkyrie,geant,0,1
+valkyrie,geant,1,1
 electro-sorcier,barbares,0,1
 electro-sorcier,canon,1,2
 electro-sorcier,cage gobeline,0,2
@@ -3005,8 +3005,8 @@ chevalier d'or,foreuse gobeline,1,2
 chevalier d'or,esprit de glace,10,8
 chevalier d'or,cabane de barbares,1,2
 chevalier d'or,bebe dragon,7,3
-chevalier d'or,squelettes,4,7
-chevalier d'or,mega gargouille,1,3
+chevalier d'or,squelettes,6,7
+chevalier d'or,mega gargouille,2,3
 recrues royales,voleuse,0,1
 electrocuteur,voleuse,0,1
 voleuse,fut a gobelin,0,1
@@ -3040,7 +3040,7 @@ machine gobeline,boule de feu,0,2
 machine gobeline,belier de combat,4,3
 machine gobeline,guerrisseuse armee,0,1
 guerrisseuse armee,mega chevalier,1,1
-mega chevalier,dragon squelettes,2,1
+mega chevalier,dragon squelettes,3,1
 mega chevalier,berserker,1,1
 colis royal,esprit de feu,0,1
 colis royal,boule de neige,1,1
@@ -3059,7 +3059,7 @@ mega gargouille,canon,1,1
 mega gargouille,dragon de l'enfer,0,2
 golem d'elixir,ballon,0,2
 golem d'elixir,canon,0,1
-golem d'elixir,gargouille,0,1
+golem d'elixir,gargouille,1,1
 golem d'elixir,chauves-souris,1,3
 golem d'elixir,dragon de l'enfer,0,1
 golem d'elixir,bebe dragon,0,2
@@ -3073,7 +3073,7 @@ barbares,bucheron,2,2
 electro-esprit,cochon royaux,8,3
 cochon royaux,bucheron,1,2
 cochon royaux,guerrisseuse armee,2,1
-cochon royaux,gang de gobelin,4,2
+cochon royaux,gang de gobelin,5,2
 cochon royaux,prince tenebreux,7,2
 pierre tombale,bucheron,6,3
 esprit de feu,foudre,0,1
@@ -3094,7 +3094,7 @@ gobelins,bucheron,3,3
 fut a barbare,bucheron,8,3
 prince,bucheron,4,2
 chevaucheur de cochon,ronin,3,3
-esprit de glace,ronin,5,1
+esprit de glace,ronin,5,2
 gobelin explosif,mini p.e.k.k.a,0,2
 geant,foreuse gobeline,1,1
 mousquetaire,foudre,0,1
@@ -3107,8 +3107,8 @@ charrette a canon,pierre tombale,2,1
 charrette a canon,electrocution,1,1
 artificiere,golem de glace,3,0
 artificiere,tour a bombe,2,0
-golem de glace,buche,2,2
-buche,prince,5,2
+golem de glace,buche,3,3
+buche,prince,6,2
 ballon,neant,3,0
 ballon,gel,5,0
 gardes,neant,2,0
@@ -3149,7 +3149,7 @@ cavabeliere,guerrisseuse armee,1,0
 roquette,foreuse gobeline,1,0
 foreuse gobeline,artificiere,1,1
 foreuse gobeline,fournaise,3,2
-artificiere,squelettes,7,2
+artificiere,squelettes,8,2
 chevaucheur de cochon,fripons,0,1
 fripons,fleche,1,1
 electrocution,electro-dragon,0,2
@@ -3163,11 +3163,11 @@ ballon,foreuse gobeline,1,1
 pierre tombale,gel,3,2
 mega chevalier,fripons,2,0
 mega chevalier,malediction gobeline,4,2
-fripons,malediction gobeline,3,0
-fripons,boule de neige,1,1
+fripons,malediction gobeline,4,0
+fripons,boule de neige,2,1
 bebe dragon,malediction gobeline,6,4
-buche,malediction gobeline,9,8
-malediction gobeline,boule de neige,2,4
+buche,malediction gobeline,10,8
+malediction gobeline,boule de neige,3,4
 prince,cochon royaux,0,1
 cochon royaux,boule de neige,1,4
 cochon royaux,mineur,0,2
@@ -3219,7 +3219,7 @@ geant,buche,6,6
 boule de feu,electro-sorcier,2,1
 electro-sorcier,dragon squelettes,9,3
 electro-sorcier,prince tenebreux,6,3
-electro-sorcier,gang de gobelin,14,10
+electro-sorcier,gang de gobelin,15,10
 gobelins,dragon de l'enfer,1,1
 gobelins,gel,1,1
 bucheron,tour a bombe,3,1
@@ -3235,9 +3235,9 @@ golem de glace,bucheron,2,2
 golem de glace,boule de feu,1,2
 bourreau,fournaise,3,0
 bourreau,tour de l'enfer,3,2
-bourreau,prince tenebreux,4,3
-bourreau,boule de neige,4,4
-bourreau,mini p.e.k.k.a,4,2
+bourreau,prince tenebreux,4,4
+bourreau,boule de neige,4,5
+bourreau,mini p.e.k.k.a,4,3
 bourreau,dragon squelettes,4,2
 bourreau,gobelin a lance,3,2
 fournaise,tour de l'enfer,2,2
@@ -3247,14 +3247,14 @@ gobelins,barbares,3,3
 foreuse gobeline,cage gobeline,0,2
 cage gobeline,bucheron,0,2
 bouliste,gobelin a lance,3,1
-bouliste,guerrisseuse armee,2,2
+bouliste,guerrisseuse armee,3,2
 bouliste,prince,1,0
-bouliste,prince tenebreux,1,1
-gobelin a lance,chevalier d'or,16,4
+bouliste,prince tenebreux,2,1
+gobelin a lance,chevalier d'or,17,4
 chevalier d'or,guerrisseuse armee,12,2
 chevalier d'or,prince,5,1
 chevalier d'or,prince tenebreux,15,7
-chevalier d'or,gang de gobelin,19,7
+chevalier d'or,gang de gobelin,21,7
 chevalier d'or,boule de neige,7,2
 tour de l'enfer,imperatrice spirituelle,0,1
 imperatrice spirituelle,geant,0,1
@@ -3285,10 +3285,10 @@ chevalier d'or,roquette,1,1
 chevalier d'or,archeres,17,5
 electro-dragon,tour a bombe,1,1
 electro-dragon,tour de l'enfer,0,1
-fleche,electro-sorcier,6,4
+fleche,electro-sorcier,7,4
 electro-sorcier,chevalier,9,3
 electro-sorcier,fut a squelettes,5,3
-electro-sorcier,boule de neige,2,2
+electro-sorcier,boule de neige,3,2
 poison,mousquetaire,1,0
 poison,geante runique,2,1
 charrette a canon,cochon royaux,0,1
@@ -3307,9 +3307,9 @@ golem de glace,buisson suspicieux,2,0
 bucheron,buisson suspicieux,2,1
 buisson suspicieux,mineur,2,1
 buisson suspicieux,gel,2,0
-buisson suspicieux,gang de gobelin,3,1
+buisson suspicieux,gang de gobelin,4,1
 buisson suspicieux,prince tenebreux,2,3
-buisson suspicieux,dragon squelettes,1,0
+buisson suspicieux,dragon squelettes,2,0
 bucheron,mousquetaire,1,2
 gel,mousquetaire,0,1
 mousquetaire,foreuse gobeline,1,1
@@ -3347,7 +3347,7 @@ bouliste,fantome royal,0,0
 cochon royaux,malediction gobeline,2,0
 cochon royaux,ronces,3,0
 cochon royaux,ronin,3,0
-cochon royaux,fleche,3,0
+cochon royaux,fleche,4,0
 malediction gobeline,ballon,1,5
 ronces,ballon,3,0
 ronces,fleche,2,2
@@ -3367,14 +3367,14 @@ mousquetaire,gardes,1,1
 malediction gobeline,chevalier d'or,5,3
 malediction gobeline,archeres,11,5
 chevalier d'or,mineur,4,4
-chevalier d'or,mini p.e.k.k.a,16,7
+chevalier d'or,mini p.e.k.k.a,17,7
 chevalier d'or,buche,10,6
 archeres,buche,17,6
-berserker,chevalier d'or,5,2
+berserker,chevalier d'or,6,2
 cage gobeline,cochon royaux,2,1
 cage gobeline,chevalier d'or,7,4
 cochon royaux,sorciere,4,0
-chevalier d'or,sorciere,11,2
+chevalier d'or,sorciere,13,2
 fournaise,electro-sorcier,3,3
 electro-sorcier,bucheron,6,2
 electro-sorcier,squelettes,4,4
@@ -3388,7 +3388,7 @@ tornade,sorciere,1,1
 tornade,foudre,0,2
 electro-sorcier,rage,2,1
 electro-sorcier,valkyrie,3,1
-electro-sorcier,seisme,3,2
+electro-sorcier,seisme,4,2
 rage,valkyrie,1,3
 rage,seisme,1,1
 rage,prince tenebreux,2,3
@@ -3432,17 +3432,17 @@ tesla,esprit de glace,0,1
 archeres,barbares d'elite,4,1
 malediction gobeline,barbares d'elite,4,2
 barbares d'elite,bebe dragon,1,1
-bucheron,bouliste,1,0
-electro-esprit,bouliste,2,1
+bucheron,bouliste,2,0
+electro-esprit,bouliste,3,1
 geant royal,bucheron,2,2
 ronces,bucheron,1,1
-ronces,buche,4,0
+ronces,buche,4,1
 ronces,geant,2,0
 cavabeliere,bouliste,1,2
 cavabeliere,gardes,1,1
 cavabeliere,chasseur,1,0
 cavabeliere,esprit de glace,1,1
-bouliste,gardes,1,2
+bouliste,gardes,2,2
 bouliste,chasseur,1,0
 gardes,electro-esprit,14,6
 electrocution,bucheron,0,3
@@ -3474,7 +3474,7 @@ neant,electro-esprit,0,1
 neant,guerrisseuse armee,1,1
 phenix,dragon de l'enfer,0,1
 phenix,geant royal,0,1
-phenix,gobelins,0,1
+phenix,gobelins,0,2
 phenix,prince tenebreux,0,1
 phenix,gel,0,1
 phenix,bucheron,0,1
@@ -3483,7 +3483,7 @@ dragon de l'enfer,geant royal,0,1
 canon,machine volante,1,1
 canon,fleche,9,0
 gobelin a sarbacane,chevalier d'or,3,3
-chevalier d'or,geant,1,0
+chevalier d'or,geant,2,0
 gobelins,electro-sorcier,4,1
 tour de l'enfer,electro-sorcier,2,0
 esprit de glace,canon,8,2
@@ -3497,8 +3497,8 @@ fut a gobelin,geante runique,5,2
 poison,gobelins,0,1
 bourreau,tornade,1,1
 bourreau,barbares d'elite,1,0
-bourreau,guerrisseuse armee,3,0
-bourreau,esprit de glace,4,3
+bourreau,guerrisseuse armee,3,1
+bourreau,esprit de glace,4,4
 bourreau,chevaucheur de cochon,1,0
 tornade,barbares d'elite,2,1
 tornade,geante runique,2,1
@@ -3516,7 +3516,7 @@ foreuse gobeline,tour a bombe,0,1
 gobelin a sarbacane,arc-x,0,2
 arc-x,gardes,0,1
 arc-x,cage gobeline,0,1
-cochon royaux,gobelin a lance,3,3
+cochon royaux,gobelin a lance,4,3
 horde de gargouille,rage,2,0
 gargouille,rage,2,2
 rage,gel,1,2
@@ -3529,15 +3529,15 @@ mousquetaire,gargouille,0,1
 archer magique,mega chevalier,0,1
 archer magique,gargouille,0,1
 archer magique,buche,2,2
-archer magique,mineur,0,1
+archer magique,mineur,0,2
 mega chevalier,gargouille,0,1
 foreuse gobeline,electro-dragon,0,2
 foreuse gobeline,chasseur,0,1
 mortier,electro-dragon,0,2
 mortier,chasseur,0,2
-electro-dragon,sapeurs,0,1
+electro-dragon,sapeurs,0,2
 sapeurs,chasseur,0,2
-mortier,electro-sorcier,1,1
+mortier,electro-sorcier,2,1
 golem de glace,electro-sorcier,0,2
 chevalier,chevalier d'or,0,2
 geante runique,chevalier d'or,9,1
@@ -3550,15 +3550,15 @@ sorciere de la nuit,prince tenebreux,3,3
 sorciere de la nuit,electrocution,2,2
 sorciere de la nuit,electro-sorcier,1,2
 sorciere de la nuit,gang de gobelin,7,4
-golem de glace,malediction gobeline,1,2
-golem de glace,ronin,1,0
-malediction gobeline,prince,6,0
-prince,ronin,2,0
+golem de glace,malediction gobeline,2,2
+golem de glace,ronin,2,0
+malediction gobeline,prince,7,0
+prince,ronin,3,0
 bombardier,bucheron,1,2
 bombardier,gardes,1,2
-pierre tombale,malediction gobeline,4,4
+pierre tombale,malediction gobeline,4,5
 bebe dragon,electro-sorcier,1,2
-malediction gobeline,electro-sorcier,2,2
+malediction gobeline,electro-sorcier,3,2
 electro-sorcier,mineur,3,3
 sorciere,malediction gobeline,3,3
 horde de gargouille,electro-sorcier,2,2
@@ -3567,7 +3567,7 @@ horde de gargouille,buisson suspicieux,2,2
 bouliste,fut a squelettes,1,0
 bouliste,electro-sorcier,1,0
 bouliste,golem d'elixir,1,2
-bouliste,buisson suspicieux,1,1
+bouliste,buisson suspicieux,2,1
 fut a squelettes,golem d'elixir,4,1
 fut a squelettes,buisson suspicieux,1,2
 electro-sorcier,buisson suspicieux,2,1
@@ -3619,16 +3619,16 @@ zappy,electro-sorcier,2,1
 zappy,gobelin a lance,2,0
 mousquetaire,chevalier d'or,2,0
 squelette geant,chevalier d'or,5,2
-artificiere,chevalier d'or,6,2
+artificiere,chevalier d'or,7,2
 chauves-souris,cimetiere,0,1
 mega gargouille,cimetiere,0,2
 bebe dragon,cimetiere,0,1
-cimetiere,fournaise,0,1
+cimetiere,fournaise,1,1
 cimetiere,electrocution,0,1
 mousquetaire,canon,1,1
 esprit de glace,esprit de guerison,0,1
 bouliste,esprit de guerison,0,1
-bouliste,fleche,0,2
+bouliste,fleche,1,2
 ballon,esprit de guerison,0,1
 esprit de guerison,gardes,0,1
 esprit de guerison,electro-esprit,0,1
@@ -3647,19 +3647,19 @@ bourreau,gargouille,1,0
 bourreau,cabane de gobelin,1,0
 bourreau,mega gargouille,2,2
 bourreau,gang de gobelin,5,1
-mortier,malediction gobeline,1,1
+mortier,malediction gobeline,2,1
 geant,miroir,0,2
 geant,malediction gobeline,0,1
 tour a bombe,malediction gobeline,0,1
 miroir,gargouille,4,2
 miroir,malediction gobeline,1,3
-gargouille,malediction gobeline,2,2
+gargouille,malediction gobeline,3,3
 boule de feu,gel,0,1
 cochon royaux,gargouille,1,1
 cochon royaux,gel,0,1
 cage gobeline,recrues royales,0,1
 barbares,chevalier d'or,1,1
-chevalier d'or,dragon squelettes,9,3
+chevalier d'or,dragon squelettes,12,3
 geant,barbares d'elite,2,0
 barbares d'elite,gang de gobelin,7,1
 barbares d'elite,cavabeliere,1,2
@@ -3700,13 +3700,13 @@ pierre tombale,golem,1,1
 barbares,chasseur,0,1
 barbares,machine gobeline,0,1
 barbares,golem,1,1
-esprit de glace,golem,2,2
+esprit de glace,golem,2,3
 chasseur,machine gobeline,0,1
 chasseur,golem,0,1
 machine gobeline,golem,0,1
 boule de feu,golem,0,3
 electro-sorcier,tour a bombe,2,1
-gargouille,electro-sorcier,1,1
+gargouille,electro-sorcier,2,1
 bourreau,pierre tombale,2,1
 bourreau,gel,1,0
 bourreau,roquette,1,1
@@ -3742,7 +3742,7 @@ gobelin geant,mineur,0,2
 gobelin geant,squelettes,0,2
 chevalier d'or,ballon,1,1
 malediction gobeline,squelettes,0,3
-barbares d'elite,chevalier d'or,5,1
+barbares d'elite,chevalier d'or,5,2
 barbares d'elite,fut a barbare,1,1
 cavabeliere,buche,1,1
 pierre tombale,arc-x,0,2
@@ -3750,7 +3750,7 @@ canon,arc-x,0,1
 canon,barbares d'elite,2,1
 chevaucheur de cochon,arc-x,0,1
 arc-x,barbares d'elite,1,1
-electro-sorcier,gardes,2,1
+electro-sorcier,gardes,3,1
 belier de combat,electro-sorcier,5,2
 esprit de feu,electro-sorcier,2,2
 valkyrie,geante runique,0,1
@@ -3779,7 +3779,7 @@ p.e.k.k.a,ronin,1,0
 ronin,squelettes,2,2
 bucheron,ronin,0,1
 berserker,electro-sorcier,0,1
-ronin,electro-sorcier,0,2
+ronin,electro-sorcier,1,2
 miroir,buche,7,1
 miroir,squelette geant,1,1
 miroir,dragon squelettes,4,4
@@ -3816,8 +3816,8 @@ chevalier d'or,tornade,2,1
 fut a barbare,tornade,0,2
 gargouille,tornade,1,1
 esprit de glace,cochon royaux,1,0
-chevalier d'or,gardes,8,2
-cochon royaux,gardes,2,2
+chevalier d'or,gardes,9,2
+cochon royaux,gardes,3,2
 geant royal,berserker,0,3
 berserker,sorciere de la nuit,0,2
 berserker,rage,0,1
@@ -3837,12 +3837,12 @@ canon,gobelin explosif,0,1
 canon,gardes,0,2
 miroir,fut a squelettes,5,2
 miroir,fleche,3,2
-fut a gobelin,chevalier d'or,5,2
+fut a gobelin,chevalier d'or,7,2
 artificiere,charrette a canon,0,2
 artificiere,malediction gobeline,0,1
 ballon,charrette a canon,0,1
 squelette geant,charrette a canon,0,1
-squelette geant,malediction gobeline,0,1
+squelette geant,malediction gobeline,0,2
 charrette a canon,chevalier,0,1
 belier de combat,sorciere de la nuit,2,2
 bucheron,sorciere de la nuit,1,2
@@ -3932,7 +3932,7 @@ gobelin explosif,malediction gobeline,2,1
 colis royal,malediction gobeline,1,1
 colis royal,archeres,1,3
 chevalier d'or,armee de squelettes,5,0
-chevalier d'or,miroir,4,2
+chevalier d'or,miroir,4,3
 artificiere,miroir,1,1
 armee de squelettes,miroir,1,0
 chauves-souris,electro-dragon,1,2
@@ -3944,7 +3944,7 @@ electro-dragon,clonage,1,1
 fantome royal,clonage,2,1
 squelettes,clonage,2,1
 prince,clonage,0,1
-boule de neige,seisme,2,1
+boule de neige,seisme,3,1
 roi squelette,chevalier d'or,1,0
 roi squelette,seisme,1,0
 roi squelette,bucheron,1,0
@@ -3955,7 +3955,7 @@ chevalier d'or,seisme,4,2
 chevalier d'or,mortier,2,1
 chevalier d'or,electro-sorcier,3,2
 seisme,bucheron,1,1
-seisme,mortier,1,2
+seisme,mortier,2,2
 seisme,gobelin a lance,1,1
 sorciere,neant,2,2
 gobelin a sarbacane,neant,0,1
@@ -3975,22 +3975,22 @@ valkyrie,sorcier de glace,1,1
 pierre tombale,golem d'elixir,1,0
 pierre tombale,sorcier de glace,2,0
 golem d'elixir,tour a bombe,1,1
-golem d'elixir,sorcier de glace,3,0
+golem d'elixir,sorcier de glace,4,0
 tour a bombe,sorcier de glace,1,1
-fleche,sorcier de glace,2,2
-mini p.e.k.k.a,sorcier de glace,2,1
+fleche,sorcier de glace,3,2
+mini p.e.k.k.a,sorcier de glace,3,2
 recrues royales,chevalier d'or,1,0
 recrues royales,archer magique,1,2
 recrues royales,esprit de guerison,1,2
 recrues royales,miroir,1,1
 recrues royales,buche,3,0
 chevalier d'or,archer magique,3,2
-chevalier d'or,esprit de guerison,2,3
-mini p.e.k.k.a,archer magique,2,0
-mini p.e.k.k.a,esprit de guerison,2,2
+chevalier d'or,esprit de guerison,2,4
+mini p.e.k.k.a,archer magique,2,1
+mini p.e.k.k.a,esprit de guerison,3,2
 archer magique,esprit de guerison,1,1
-archer magique,gang de gobelin,3,1
-esprit de guerison,miroir,2,0
+archer magique,gang de gobelin,3,2
+esprit de guerison,miroir,2,1
 esprit de guerison,gang de gobelin,3,2
 esprit de guerison,buche,1,2
 mega chevalier,fournaise,2,0
@@ -4007,7 +4007,7 @@ p.e.k.k.a,malediction gobeline,0,1
 malediction gobeline,electrocution,0,3
 cochon royaux,golem de glace,0,1
 cochon royaux,golem,0,1
-cochon royaux,electro-sorcier,1,1
+cochon royaux,electro-sorcier,2,1
 cochon royaux,esprit de feu,0,1
 golem de glace,princesse,0,1
 golem de glace,golem,0,1
@@ -4024,7 +4024,7 @@ gobelins,cavabeliere,1,1
 barbares d'elite,cimetiere,0,2
 barbares d'elite,electro-geant,1,1
 barbares d'elite,poison,0,1
-cimetiere,bucheron,2,1
+cimetiere,bucheron,3,1
 cimetiere,malediction gobeline,0,2
 cimetiere,electro-geant,0,1
 cimetiere,poison,0,1
@@ -4047,7 +4047,7 @@ bombardier,malediction gobeline,1,1
 molosse de lave,trois mousquettaires,0,1
 molosse de lave,miroir,0,1
 molosse de lave,buche,0,2
-molosse de lave,malediction gobeline,1,2
+molosse de lave,malediction gobeline,1,3
 bucheron,esprit de guerison,0,2
 fut a barbare,molosse de lave,1,1
 fut a barbare,esprit de guerison,0,1
@@ -4063,10 +4063,10 @@ sorciere,sorcier de glace,0,1
 seisme,fleche,0,2
 seisme,sorcier de glace,0,1
 electro-sorcier,sorcier de glace,1,1
-sorcier de glace,buche,1,1
+sorcier de glace,buche,1,2
 archeres,cimetiere,1,0
 chevalier d'or,cimetiere,3,0
-prince tenebreux,cimetiere,2,2
+prince tenebreux,cimetiere,3,2
 gardes,cimetiere,1,0
 cimetiere,chasseur,1,1
 barbares,imperatrice spirituelle,1,0
@@ -4087,7 +4087,7 @@ electro-sorcier,poison,2,2
 mega gargouille,roi squelette,1,0
 roi squelette,belier de combat,3,2
 roi squelette,squelettes,7,0
-roi squelette,mini p.e.k.k.a,7,0
+roi squelette,mini p.e.k.k.a,7,1
 fut a gobelin,esprit de guerison,0,2
 berserker,esprit de guerison,0,1
 tour de l'enfer,esprit de guerison,0,1
@@ -4176,7 +4176,7 @@ seisme,tour a bombe,0,1
 seisme,berserker,0,1
 seisme,golem d'elixir,0,1
 berserker,golem d'elixir,0,1
-squelettes,sorcier de glace,3,2
+squelettes,sorcier de glace,3,3
 sorcier de glace,ballon,1,1
 sorcier de glace,cavabeliere,1,0
 sorcier de glace,gel,2,0
@@ -4214,7 +4214,7 @@ electro-sorcier,gobelin explosif,2,1
 seisme,gobelin explosif,0,2
 neant,fut a squelettes,2,0
 barbares d'elite,gargouille,1,0
-barbares d'elite,miroir,1,0
+barbares d'elite,miroir,1,1
 chevalier d'or,neant,1,0
 esprit de glace,miroir,2,2
 gargouille,neant,3,1
@@ -4223,14 +4223,14 @@ reine des archers,fut a squelettes,0,1
 reine des archers,tour a bombe,0,2
 reine des archers,gardes,0,1
 reine des archers,ronin,0,1
-reine des archers,mini p.e.k.k.a,2,1
+reine des archers,mini p.e.k.k.a,3,1
 reine des archers,esprit de feu,0,1
 boule de neige,reine des archers,0,1
 boule de neige,golem d'elixir,0,1
 reine des archers,prince tenebreux,1,1
 reine des archers,chevaucheur de cochon,0,1
-reine des archers,gang de gobelin,2,2
-reine des archers,fleche,2,1
+reine des archers,gang de gobelin,3,2
+reine des archers,fleche,3,1
 reine des archers,golem d'elixir,0,1
 reine des archers,archeres,0,1
 chevaucheur de cochon,golem d'elixir,1,1
@@ -4241,10 +4241,10 @@ roi squelette,tour a bombe,0,1
 roi squelette,sorcier de glace,2,1
 roi squelette,guerrisseuse armee,0,2
 roi squelette,gobelin a sarbacane,0,2
-reine des archers,sorcier de glace,1,1
+reine des archers,sorcier de glace,2,2
 reine des archers,guerrisseuse armee,1,1
 reine des archers,belier de combat,1,1
-reine des archers,gobelin a sarbacane,0,1
+reine des archers,gobelin a sarbacane,1,1
 sorcier de glace,guerrisseuse armee,0,1
 sorcier de glace,belier de combat,0,1
 recrues royales,reine des archers,1,0
@@ -4254,7 +4254,7 @@ reine des archers,fut a gobelin,2,0
 reine des archers,tour de l'enfer,1,0
 reine des archers,clonage,1,0
 reine des archers,geant,1,0
-reine des archers,squelettes,1,0
+reine des archers,squelettes,1,1
 fut a gobelin,clonage,1,0
 tour de l'enfer,clonage,1,0
 clonage,geant,3,0
@@ -4285,7 +4285,7 @@ pierre tombale,molosse de lave,0,1
 geante runique,molosse de lave,0,2
 tour de l'enfer,molosse de lave,0,1
 electrocution,molosse de lave,1,0
-molosse de lave,squelette geant,1,0
+molosse de lave,squelette geant,1,1
 molosse de lave,boule de neige,1,1
 molosse de lave,belier de combat,1,0
 fantome royal,golem,1,1
@@ -4309,7 +4309,7 @@ chevalier d'or,golem,4,0
 seisme,prince,2,1
 seisme,belier de combat,2,0
 sorciere,reine des archers,1,0
-reine des archers,chevalier d'or,1,1
+reine des archers,chevalier d'or,1,2
 reine des archers,bucheron,1,0
 reine des archers,golem,1,0
 chevalier d'or,fournaise,1,3
@@ -4339,7 +4339,7 @@ recrues royales,electro-geant,0,1
 archer magique,chasseur,0,1
 archer magique,electro-geant,0,1
 archer magique,chevaucheur de cochon,0,2
-archer magique,fantome royal,1,1
+archer magique,fantome royal,1,2
 chasseur,electro-geant,0,1
 chasseur,cabane de barbares,0,1
 electro-geant,chevaucheur de cochon,0,1
@@ -4359,9 +4359,9 @@ sorciere,electro-geant,5,0
 electro-geant,seisme,1,0
 seisme,electro-esprit,1,2
 seisme,guerrisseuse armee,1,0
-seisme,ronin,2,0
+seisme,ronin,3,1
 squelettes,electro-geant,7,0
-chevalier d'or,fleche,4,0
+chevalier d'or,fleche,5,0
 fut a gobelin,electro-geant,4,0
 electro-geant,ballon,2,0
 electro-geant,buche,2,0
@@ -4376,28 +4376,28 @@ cheffe des voleuses,buche,0,1
 bourreau,chevalier d'or,2,1
 bourreau,cheffe des voleuses,2,0
 bourreau,esprit de guerison,1,1
-chevalier d'or,cheffe des voleuses,2,1
-cheffe des voleuses,dragon squelettes,1,0
+chevalier d'or,cheffe des voleuses,3,1
+cheffe des voleuses,dragon squelettes,2,0
 cheffe des voleuses,gang de gobelin,5,2
 cheffe des voleuses,miroir,1,0
 cheffe des voleuses,esprit de guerison,1,1
 cheffe des voleuses,mini p.e.k.k.a,1,1
 bourreau,maitre mineur,4,0
 bourreau,archer magique,1,0
-bourreau,squelette geant,1,1
+bourreau,squelette geant,1,2
 bourreau,fut a squelettes,2,0
 maitre mineur,cheffe des voleuses,1,1
-maitre mineur,electro-esprit,8,0
+maitre mineur,electro-esprit,10,0
 maitre mineur,archer magique,1,0
 maitre mineur,squelette geant,1,1
-maitre mineur,gang de gobelin,6,0
-maitre mineur,fut a squelettes,5,3
+maitre mineur,gang de gobelin,7,0
+maitre mineur,fut a squelettes,5,4
 cheffe des voleuses,electro-esprit,3,3
 cheffe des voleuses,archer magique,1,0
 cheffe des voleuses,squelette geant,1,1
 cheffe des voleuses,fut a squelettes,1,1
 archer magique,squelette geant,1,0
-archer magique,fut a squelettes,2,1
+archer magique,fut a squelettes,2,2
 valkyrie,chevalier d'or,0,2
 valkyrie,archer magique,0,1
 valkyrie,extracteur d elixir,0,1
@@ -4439,7 +4439,7 @@ cheffe des voleuses,electro-geant,0,1
 cheffe des voleuses,bouliste,0,1
 maitre mineur,extracteur d elixir,0,1
 maitre mineur,electro-geant,0,1
-maitre mineur,bouliste,1,1
+maitre mineur,bouliste,2,1
 extracteur d elixir,electro-geant,1,1
 extracteur d elixir,pierre tombale,0,2
 extracteur d elixir,squelette geant,0,2
@@ -4484,7 +4484,7 @@ cheffe des voleuses,golem d'elixir,0,1
 cheffe des voleuses,electro-sorcier,0,1
 tesla,golem d'elixir,0,1
 tesla,electro-sorcier,0,1
-golem d'elixir,electro-esprit,1,2
+golem d'elixir,electro-esprit,2,2
 sorcier,pecheur,0,1
 sorcier,arc-x,0,1
 sorcier,bombardier,0,1
@@ -4503,7 +4503,7 @@ berserker,ronces,3,1
 gargouille,ronces,2,1
 chasseur,buisson suspicieux,1,1
 machine volante,buisson suspicieux,2,1
-buisson suspicieux,gardes,2,0
+buisson suspicieux,gardes,3,0
 buisson suspicieux,buche,1,0
 chauves-souris,buche,2,3
 ronin,trois mousquettaires,1,0
@@ -4512,12 +4512,12 @@ trois mousquettaires,sorciere de la nuit,1,0
 chevalier d'or,golem d'elixir,0,1
 chevalier d'or,buisson suspicieux,0,1
 golem d'elixir,cabane de barbares,1,1
-golem d'elixir,boule de feu,1,1
+golem d'elixir,boule de feu,2,1
 cabane de barbares,buisson suspicieux,0,1
-bourreau,sapeurs,2,0
+bourreau,sapeurs,2,1
 bourreau,mega chevalier,1,0
 chevalier,cheffe des voleuses,1,0
-cheffe des voleuses,squelettes,1,1
+cheffe des voleuses,squelettes,2,1
 cheffe des voleuses,neant,1,1
 cheffe des voleuses,sorciere de la nuit,1,2
 cheffe des voleuses,mineur,3,1
@@ -4544,7 +4544,7 @@ gargouille,buisson suspicieux,1,1
 machine gobeline,buisson suspicieux,0,1
 machine gobeline,cabane de gobelin,0,2
 buisson suspicieux,cabane de gobelin,0,1
-buisson suspicieux,fleche,1,1
+buisson suspicieux,fleche,2,1
 sorcier,sorciere de la nuit,1,1
 sorcier,neant,0,2
 sorcier,mineur,1,1
@@ -4559,21 +4559,21 @@ archer magique,fut a barbare,1,0
 archer magique,voleuse,2,0
 archer magique,fournaise,2,0
 fut a barbare,voleuse,1,1
-voleuse,fournaise,3,0
+voleuse,fournaise,3,1
 voleuse,gang de gobelin,5,2
 voleuse,fut a squelettes,3,1
-voleuse,mini p.e.k.k.a,4,0
+voleuse,mini p.e.k.k.a,4,1
 gobelins,molosse de lave,0,1
 gobelin explosif,molosse de lave,0,1
 molosse de lave,chasseur,0,1
 cochon royaux,sorcier de glace,0,1
 cochon royaux,machine gobeline,0,1
-cochon royaux,machine volante,1,1
+cochon royaux,machine volante,2,1
 ballon,machine gobeline,0,1
 sorcier de glace,machine gobeline,1,1
 sorcier de glace,machine volante,1,1
 sorcier de glace,gardes,2,2
-sorcier de glace,gobelin a lance,4,2
+sorcier de glace,gobelin a lance,6,2
 machine gobeline,machine volante,1,1
 armee de squelettes,gel,2,1
 electro-geant,chevalier,2,0
@@ -4587,7 +4587,7 @@ foreuse gobeline,voleuse,1,2
 voleuse,esprit de glace,3,1
 fut a squelettes,mamie sorciere,3,0
 chevalier d'or,mamie sorciere,1,1
-chevalier d'or,sapeurs,3,2
+chevalier d'or,sapeurs,3,3
 chauves-souris,mamie sorciere,1,2
 mamie sorciere,tour a bombe,1,0
 mamie sorciere,sapeurs,1,0
@@ -4619,7 +4619,7 @@ roi squelette,gargouille,1,1
 roi squelette,sorciere de la nuit,1,0
 sorcier de glace,geante runique,1,0
 sorcier de glace,tornade,1,0
-sorcier de glace,gargouille,1,2
+sorcier de glace,gargouille,2,2
 sorcier de glace,sorciere de la nuit,1,0
 gel,tornade,1,1
 gel,sorciere de la nuit,1,0
@@ -4637,7 +4637,7 @@ golem,ronin,0,1
 ronces,cabane de gobelin,0,1
 cabane de gobelin,ronin,0,1
 cage gobeline,malediction gobeline,1,1
-bourreau,malediction gobeline,1,1
+bourreau,malediction gobeline,1,2
 geante runique,malediction gobeline,2,1
 fantome royal,cheffe des voleuses,2,0
 cheffe des voleuses,belier de combat,2,0
@@ -4651,10 +4651,10 @@ bucheron,cheffe des voleuses,1,2
 cheffe des voleuses,barbares d'elite,1,0
 cheffe des voleuses,artificiere,1,0
 buche,machine gobeline,2,3
-belier de combat,maitre mineur,4,0
+belier de combat,maitre mineur,5,1
 maitre mineur,dragon de l'enfer,3,0
 maitre mineur,gardes,7,0
-maitre mineur,guerrisseuse armee,3,1
+maitre mineur,guerrisseuse armee,3,2
 dragon de l'enfer,armee de squelettes,2,0
 dragon de l'enfer,bourreau,1,0
 armee de squelettes,bourreau,4,1
@@ -4666,7 +4666,7 @@ bourreau,gobelin explosif,1,1
 bourreau,bucheron,1,0
 maitre mineur,chevalier d'or,4,1
 maitre mineur,gobelin explosif,2,0
-maitre mineur,bucheron,4,1
+maitre mineur,bucheron,5,1
 gobelin explosif,electro-esprit,2,1
 mortier,cheffe des voleuses,0,1
 cheffe des voleuses,poison,0,1
@@ -4706,12 +4706,12 @@ roi squelette,machine volante,0,1
 roi squelette,buisson suspicieux,0,1
 roi squelette,mineur,0,1
 berserker,machine volante,0,1
-berserker,voleuse,0,1
+berserker,voleuse,0,2
 machine volante,voleuse,0,1
 voleuse,buisson suspicieux,1,1
 voleuse,mineur,0,2
 archeres,miroir,2,2
-electro-dragon,chevalier d'or,1,2
+electro-dragon,chevalier d'or,1,3
 electro-dragon,belier de combat,4,0
 electro-dragon,buche,2,2
 electro-dragon,machine gobeline,1,3
@@ -4744,7 +4744,7 @@ princesse,armee de squelettes,1,1
 princesse,gardes,1,0
 princesse,gargouille geante,1,0
 princesse,fournaise,1,1
-princesse,guerrisseuse armee,1,1
+princesse,guerrisseuse armee,1,2
 princesse,electro-esprit,1,1
 petit prince,armee de squelettes,1,0
 petit prince,gardes,1,0
@@ -4758,23 +4758,23 @@ gargouille geante,fournaise,1,0
 gargouille geante,guerrisseuse armee,1,0
 gargouille geante,electro-esprit,1,0
 chauves-souris,maitre mineur,5,2
-chauves-souris,phenix,1,0
+chauves-souris,phenix,1,1
 maitre mineur,fut a barbare,3,0
 maitre mineur,phenix,2,0
 maitre mineur,machine volante,3,2
 maitre mineur,artificiere,1,1
 maitre mineur,seisme,1,0
 maitre mineur,sorciere,2,0
-fut a barbare,phenix,1,0
-fut a barbare,seisme,1,1
+fut a barbare,phenix,1,1
+fut a barbare,seisme,1,2
 phenix,machine volante,2,0
 phenix,artificiere,1,0
-phenix,seisme,1,0
-phenix,sorciere,1,0
+phenix,seisme,1,1
+phenix,sorciere,1,1
 machine volante,seisme,1,0
 artificiere,seisme,3,3
 bucheron,armee de squelettes,1,2
-maitre mineur,poison,2,0
+maitre mineur,poison,3,0
 poison,armee de squelettes,1,0
 belier de combat,clonage,1,1
 bouliste,artificiere,1,1
@@ -4792,11 +4792,11 @@ armee de squelettes,golem d'elixir,1,0
 golem d'elixir,roquette,1,2
 golem d'elixir,voleuse,1,0
 roquette,voleuse,1,0
-maitre mineur,gobelin a lance,8,1
+maitre mineur,gobelin a lance,9,2
 maitre mineur,geante runique,1,0
 bucheron,voleuse,1,1
 mega gargouille,molosse de lave,0,1
-voleuse,molosse de lave,0,1
+voleuse,molosse de lave,0,2
 voleuse,seisme,0,1
 voleuse,electro-esprit,1,1
 molosse de lave,seisme,0,1
@@ -4829,7 +4829,7 @@ miroir,sorciere,1,0
 miroir,electro-geant,1,0
 barbares,artificiere,1,1
 mortier,archer magique,0,1
-mortier,fripons,0,1
+mortier,fripons,1,1
 archer magique,bebe dragon,0,1
 archer magique,machine gobeline,0,2
 archer magique,roquette,0,1
@@ -4838,7 +4838,7 @@ archer magique,electro-dragon,0,2
 roquette,fripons,0,1
 fripons,electro-dragon,0,1
 fut a barbare,arc-x,1,0
-arc-x,prince,1,0
+arc-x,prince,2,0
 horde de gargouille,miroir,0,2
 mousquetaire,malediction gobeline,1,2
 mousquetaire,miroir,0,1
@@ -4867,12 +4867,12 @@ gargouille geante,fantome royal,1,0
 belier de combat,mamie sorciere,1,1
 mamie sorciere,machine volante,1,1
 mamie sorciere,fleche,1,0
-maitre mineur,sorcier de glace,4,0
+maitre mineur,sorcier de glace,5,0
 maitre mineur,tour de l'enfer,3,0
 maitre mineur,golem,2,0
-maitre mineur,prince tenebreux,5,0
+maitre mineur,prince tenebreux,6,1
 sorcier de glace,tour de l'enfer,1,0
-sorcier de glace,electro-esprit,3,1
+sorcier de glace,electro-esprit,4,1
 sorcier de glace,golem,1,0
 sorcier de glace,prince tenebreux,3,1
 tour de l'enfer,golem,1,0
@@ -4892,7 +4892,7 @@ petit prince,buche,1,0
 maitre mineur,gobelin geant,1,0
 maitre mineur,buche,2,1
 maitre mineur,miroir,2,0
-maitre mineur,fournaise,1,0
+maitre mineur,fournaise,2,0
 gobelin geant,bucheron,1,0
 gobelin geant,miroir,1,0
 gobelin geant,fournaise,3,0
@@ -4905,9 +4905,9 @@ p.e.k.k.a,bucheron,0,1
 electro-dragon,chevaucheur de cochon,1,0
 electro-dragon,fleche,2,0
 mousquetaire,chevaucheur de cochon,1,0
-maitre mineur,esprit de glace,4,1
+maitre mineur,esprit de glace,5,1
 maitre mineur,boule de neige,3,0
-maitre mineur,mini p.e.k.k.a,5,0
+maitre mineur,mini p.e.k.k.a,6,0
 maitre mineur,cabane de barbares,2,0
 archer magique,esprit de glace,0,1
 clonage,armee de squelettes,1,1
@@ -4926,7 +4926,7 @@ gobelin geant,fut a gobelin,0,1
 canon,cimetiere,1,1
 canon,fut a gobelin,0,2
 malediction gobeline,fut a gobelin,0,1
-chevalier d'or,esprit de feu,2,0
+chevalier d'or,esprit de feu,3,0
 archeres,golem,0,1
 golem,molosse de lave,0,1
 molosse de lave,prince,0,1
@@ -4941,7 +4941,7 @@ roi squelette,fleche,0,1
 prince,geante runique,2,0
 golem d'elixir,maitre mineur,2,0
 maitre mineur,boule de feu,2,1
-sorcier de glace,boule de feu,1,0
+sorcier de glace,boule de feu,2,0
 sorcier de glace,cabane de barbares,2,0
 archeres,clonage,2,1
 clonage,ronces,1,0
@@ -4957,7 +4957,7 @@ cheffe des voleuses,cochon royaux,1,0
 cheffe des voleuses,mega chevalier,1,0
 barbares,zappy,1,0
 tour a bombe,cochon royaux,1,0
-tour a bombe,mega chevalier,1,0
+tour a bombe,mega chevalier,2,0
 zappy,cochon royaux,1,0
 zappy,mega chevalier,2,0
 gobelin geant,berserker,1,0
@@ -5036,7 +5036,7 @@ gardes,voleuse,2,0
 boule de feu,voleuse,1,0
 sapeurs,maitre mineur,1,1
 armee de squelettes,golem,1,0
-bourreau,golem,1,0
+bourreau,golem,1,1
 berserker,clonage,1,0
 cage gobeline,clonage,1,0
 canon,sapeurs,0,1
@@ -5049,20 +5049,20 @@ electro-esprit,buisson suspicieux,0,0
 buisson suspicieux,geante runique,0,1
 imperatrice spirituelle,geante runique,0,0
 molosse de lave,chevaucheur de cochon,0,0
-molosse de lave,bourreau,0,0
+molosse de lave,bourreau,0,1
 archeres,maitre mineur,2,0
 maitre mineur,fantome royal,3,1
 sorcier,pierre tombale,1,0
 fripons,tour a bombe,0,1
-fripons,gargouille,0,1
+fripons,gargouille,2,1
 esprit de glace,gobelin explosif,0,1
 cavabeliere,gobelin explosif,0,1
 cavabeliere,tour de l'enfer,0,1
 gobelin explosif,tour de l'enfer,1,1
 fut a squelettes,phenix,1,1
 maitre mineur,ronin,1,1
-esprit de glace,phenix,1,0
-ronin,phenix,1,0
+esprit de glace,phenix,1,2
+ronin,phenix,1,1
 gardes,phenix,1,0
 phenix,miroir,1,0
 gobelin a sarbacane,voleuse,0,1
@@ -5075,10 +5075,10 @@ canon,bucheron,1,0
 cimetiere,prince,1,0
 cimetiere,guerrisseuse armee,1,0
 cimetiere,fut a squelettes,1,1
-squelettes,gargouille geante,0,1
+squelettes,gargouille geante,0,2
 gargouille geante,archeres,1,1
 gargouille geante,gobelin a lance,0,1
-gargouille geante,ronces,0,1
+gargouille geante,ronces,0,2
 gargouille geante,cage gobeline,0,1
 colis royal,gel,0,1
 colis royal,ronces,0,1
@@ -5094,8 +5094,8 @@ roquette,mamie sorciere,0,1
 roquette,poison,0,1
 golem d'elixir,poison,0,1
 mamie sorciere,poison,0,1
-bebe dragon,maitre mineur,1,0
-maitre mineur,gobelin a sarbacane,3,1
+bebe dragon,maitre mineur,1,1
+maitre mineur,gobelin a sarbacane,5,1
 barbares,rage,1,0
 rage,roquette,1,0
 berserker,golem de glace,1,0
@@ -5106,7 +5106,7 @@ colis royal,neant,1,0
 colis royal,prince,1,0
 geante runique,neant,1,0
 barbares d'elite,petit prince,2,0
-barbares d'elite,esprit de guerison,1,0
+barbares d'elite,esprit de guerison,1,1
 barbares d'elite,gargouille geante,2,0
 petit prince,electro-geant,1,0
 petit prince,esprit de guerison,1,0
@@ -5197,13 +5197,13 @@ bombardier,poison,0,1
 bombardier,cabane de gobelin,0,1
 esprit de guerison,poison,0,2
 esprit de guerison,cabane de gobelin,0,1
-esprit de guerison,sapeurs,0,1
+esprit de guerison,sapeurs,0,2
 dragon de l'enfer,trois mousquettaires,0,1
 barbares d'elite,sorcier de glace,1,0
 sorcier de glace,dragon squelettes,2,0
 sorcier de glace,clonage,1,1
-sorcier de glace,geant,2,0
-sorcier de glace,gargouille geante,1,0
+sorcier de glace,geant,2,1
+sorcier de glace,gargouille geante,1,1
 sorcier de glace,artificiere,2,1
 clonage,gargouille geante,1,0
 gargouille geante,artificiere,1,0
@@ -5214,7 +5214,7 @@ cheffe des voleuses,rage,0,1
 bombardier,sorcier de glace,2,2
 bombardier,valkyrie,0,1
 esprit de guerison,sorcier de glace,0,1
-esprit de guerison,valkyrie,0,1
+esprit de guerison,valkyrie,1,1
 esprit de guerison,rage,0,3
 sorcier de glace,rage,1,1
 gobelin a sarbacane,ronces,1,0
@@ -5228,7 +5228,7 @@ tour de l'enfer,mamie sorciere,1,0
 gobelins,mamie sorciere,1,0
 artificiere,bourreau,1,0
 sorcier de glace,horde de gargouille,1,0
-sorcier de glace,archeres,2,1
+sorcier de glace,archeres,2,2
 sorcier de glace,fut a gobelin,2,0
 sorcier de glace,bourreau,1,0
 sorcier de glace,mamie sorciere,1,0
@@ -5276,13 +5276,13 @@ barbares,miroir,0,1
 electro-dragon,buisson suspicieux,1,0
 golem de glace,seisme,1,1
 golem de glace,mamie sorciere,1,0
-esprit de glace,seisme,1,1
-esprit de glace,buisson suspicieux,1,1
+esprit de glace,seisme,1,2
+esprit de glace,buisson suspicieux,2,1
 seisme,buisson suspicieux,1,1
 prince,buisson suspicieux,2,0
 esprit de glace,cheffe des voleuses,1,0
 cheffe des voleuses,petit prince,1,0
-cheffe des voleuses,sorciere,1,0
+cheffe des voleuses,sorciere,2,0
 cheffe des voleuses,gobelins,1,0
 cheffe des voleuses,voleuse,1,0
 petit prince,sorciere,2,0
@@ -5305,8 +5305,8 @@ petit prince,prince tenebreux,1,1
 petit prince,electrocution,1,1
 colis royal,electrocution,2,0
 bombardier,maitre mineur,2,0
-maitre mineur,reine des archers,1,0
-maitre mineur,fleche,1,0
+maitre mineur,reine des archers,2,0
+maitre mineur,fleche,2,1
 reine des archers,pierre tombale,1,0
 gobelins,extracteur d elixir,0,1
 gobelins,clonage,0,1
@@ -5316,7 +5316,7 @@ pecheur,extracteur d elixir,0,1
 pecheur,clonage,0,1
 gargouille,extracteur d elixir,0,1
 squelette geant,clonage,0,1
-sorcier de glace,ronces,1,0
+sorcier de glace,ronces,1,1
 sorcier de glace,charrette a canon,1,0
 ronces,machine gobeline,1,0
 ronces,machine volante,1,0
@@ -5338,7 +5338,7 @@ prince tenebreux,extracteur d elixir,0,1
 fournaise,bombardier,2,1
 roi squelette,bombardier,1,1
 roi squelette,pierre tombale,1,1
-roi squelette,bourreau,2,0
+roi squelette,bourreau,2,1
 electro-sorcier,bourreau,1,0
 bourreau,gobelins,1,0
 fut a gobelin,miroir,2,0
@@ -5350,7 +5350,7 @@ ballon,buisson suspicieux,1,0
 bombardier,machine volante,2,0
 bombardier,buisson suspicieux,2,1
 bombardier,tour a bombe,1,1
-guerrisseuse armee,buisson suspicieux,2,0
+guerrisseuse armee,buisson suspicieux,3,0
 buisson suspicieux,tour a bombe,1,0
 artificiere,bombardier,1,1
 p.e.k.k.a,sorciere de la nuit,0,1
@@ -5393,7 +5393,7 @@ gobelin geant,ronces,0,1
 gobelin geant,recrues royales,0,1
 gobelin geant,fantome royal,0,1
 barbares d'elite,ronces,0,1
-barbares d'elite,electro-dragon,0,1
+barbares d'elite,electro-dragon,0,2
 barbares d'elite,phenix,0,1
 electro-dragon,voleuse,0,1
 electro-dragon,phenix,0,1
@@ -5425,7 +5425,7 @@ golem de glace,tornade,0,2
 golem de glace,bourreau,0,1
 tornade,squelette geant,0,1
 prince,bourreau,0,1
-archeres,voleuse,2,0
+archeres,voleuse,2,1
 pierre tombale,voleuse,2,1
 voleuse,electro-sorcier,1,0
 voleuse,fleche,2,0
@@ -5440,10 +5440,10 @@ reine des archers,gargouille,1,0
 reine des archers,voleuse,1,0
 reine des archers,buisson suspicieux,2,1
 gargouille,voleuse,1,0
-electro-sorcier,machine volante,1,0
+electro-sorcier,machine volante,2,0
 electro-sorcier,sapeurs,1,0
 bombardier,cochon royaux,1,0
-mousquetaire,roi squelette,0,1
+mousquetaire,roi squelette,0,2
 mousquetaire,rage,0,1
 mousquetaire,colis royal,0,1
 roi squelette,rage,0,1
@@ -5462,10 +5462,10 @@ esprit de guerison,fournaise,0,1
 esprit de guerison,charrette a canon,0,1
 fournaise,charrette a canon,0,1
 charrette a canon,tour a bombe,0,1
-barbares d'elite,sapeurs,1,0
+barbares d'elite,sapeurs,1,1
 barbares d'elite,squelette geant,1,0
-sapeurs,voleuse,1,0
-squelette geant,voleuse,1,0
+sapeurs,voleuse,1,1
+squelette geant,voleuse,1,1
 sorciere,barbares d'elite,1,0
 artificiere,tornade,1,0
 golem,tornade,1,0
@@ -5499,7 +5499,7 @@ pecheur,dragon squelettes,1,0
 armee de squelettes,malediction gobeline,0,1
 ballon,bourreau,0,1
 electrocution,artificiere,1,0
-sapeurs,princesse,0,1
+sapeurs,princesse,0,2
 pierre tombale,princesse,0,1
 princesse,electrocuteur,0,1
 barbares,reine des archers,0,1
@@ -5507,9 +5507,9 @@ barbares,poison,0,1
 barbares,ronces,0,1
 barbares,esprit de guerison,0,1
 reine des archers,poison,0,1
-reine des archers,ronces,0,1
-reine des archers,esprit de guerison,0,1
-reine des archers,gobelin a lance,0,1
+reine des archers,ronces,0,2
+reine des archers,esprit de guerison,0,2
+reine des archers,gobelin a lance,1,1
 poison,ronces,0,1
 ronces,esprit de guerison,0,1
 miroir,electrocution,1,0
@@ -5534,10 +5534,10 @@ zappy,dragon squelettes,1,0
 zappy,canon,2,0
 sorcier de glace,foreuse gobeline,1,0
 sorcier de glace,prince,1,0
-sorcier de glace,fournaise,1,0
+sorcier de glace,fournaise,1,1
 horde de gargouille,gobelin explosif,0,1
 gobelin explosif,sapeurs,0,1
-sapeurs,reine des archers,1,0
+sapeurs,reine des archers,1,1
 reine des archers,prince,1,0
 reine des archers,gobelins,1,0
 canon,ronin,1,0
@@ -5560,3 +5560,73 @@ barbares,sorciere de la nuit,0,1
 electro-sorcier,imperatrice spirituelle,0,1
 chevalier d'or,imperatrice spirituelle,0,1
 ronin,imperatrice spirituelle,0,1
+electro-dragon,reine des archers,0,1
+electro-dragon,esprit de guerison,0,1
+chevalier d'or,pecheur,0,1
+reine des archers,miroir,0,1
+reine des archers,barbares d'elite,0,1
+reine des archers,pecheur,0,1
+esprit de guerison,pecheur,0,1
+sapeurs,pecheur,0,1
+barbares d'elite,pecheur,0,1
+geant,esprit de guerison,1,0
+geant,mega chevalier,1,0
+esprit de guerison,sorciere,1,0
+esprit de guerison,mega chevalier,1,0
+esprit de guerison,squelettes,1,0
+berserker,sorcier de glace,0,1
+geant,voleuse,0,1
+voleuse,sorcier de glace,0,1
+voleuse,chevalier,0,1
+sorcier de glace,chevalier,0,1
+maitre mineur,imperatrice spirituelle,1,0
+maitre mineur,mega chevalier,1,0
+maitre mineur,tour a bombe,1,0
+poison,imperatrice spirituelle,1,0
+poison,mega chevalier,1,0
+imperatrice spirituelle,mega chevalier,1,0
+bouliste,dragon squelettes,1,0
+maitre mineur,cimetiere,1,0
+bouliste,cimetiere,1,0
+seisme,malediction gobeline,1,1
+seisme,fripons,1,0
+seisme,gargouille,1,1
+golem de glace,arc-x,1,0
+pierre tombale,seisme,0,1
+pierre tombale,phenix,0,1
+gargouille,phenix,0,1
+malediction gobeline,phenix,0,1
+reine des archers,fripons,0,1
+reine des archers,buche,0,1
+reine des archers,gargouille geante,0,1
+reine des archers,golem de glace,0,1
+sorcier de glace,fripons,1,1
+sorcier de glace,golem de glace,0,1
+fripons,gargouille geante,0,1
+fripons,golem de glace,0,1
+ronces,golem de glace,0,1
+buche,gargouille geante,0,1
+gargouille geante,golem de glace,0,1
+recrues royales,sorcier de glace,1,0
+recrues royales,golem d'elixir,1,0
+recrues royales,fripons,1,0
+golem d'elixir,fripons,1,0
+fut a gobelin,cheffe des voleuses,1,0
+cheffe des voleuses,esprit de feu,1,0
+cheffe des voleuses,mega gargouille,1,0
+sapeurs,molosse de lave,0,1
+molosse de lave,princesse,0,1
+molosse de lave,guerrisseuse armee,0,1
+princesse,squelette geant,0,1
+princesse,voleuse,0,1
+princesse,malediction gobeline,0,1
+princesse,bourreau,0,1
+voleuse,malediction gobeline,0,1
+voleuse,bourreau,0,1
+voleuse,guerrisseuse armee,0,1
+squelettes,phenix,0,1
+phenix,tour de l'enfer,0,1
+phenix,ballon,0,1
+roi squelette,golem,0,1
+mousquetaire,bourreau,0,1
+artificiere,archer magique,0,1

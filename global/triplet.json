@@ -55,9 +55,9 @@
         "total": 1
     },
     "bucheron|electro-esprit|prince tenebreux": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "bucheron|electro-esprit|sorciere": {
         "wins": 2,
@@ -165,9 +165,9 @@
         "total": 2
     },
     "dragon squelettes|mini p.e.k.k.a|sorciere": {
-        "wins": 2,
+        "wins": 3,
         "losses": 2,
-        "total": 4
+        "total": 5
     },
     "gardes|mini p.e.k.k.a|sorciere": {
         "wins": 1,
@@ -275,9 +275,9 @@
         "total": 2
     },
     "dragon squelettes|gardes|sorciere": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "fantome royal|gobelin a sarbacane|mini p.e.k.k.a": {
         "wins": 1,
@@ -705,9 +705,9 @@
         "total": 3
     },
     "dragon squelettes|gobelin a lance|mini p.e.k.k.a": {
-        "wins": 5,
+        "wins": 6,
         "losses": 1,
-        "total": 6
+        "total": 7
     },
     "gobelin a lance|mini p.e.k.k.a|tour de l'enfer": {
         "wins": 2,
@@ -861,8 +861,8 @@
     },
     "artificiere|gang de gobelin|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 1,
-        "total": 2
+        "losses": 2,
+        "total": 3
     },
     "artificiere|chasseur|geante runique": {
         "wins": 0,
@@ -1045,9 +1045,9 @@
         "total": 2
     },
     "fleche|gang de gobelin|mini p.e.k.k.a": {
-        "wins": 0,
+        "wins": 2,
         "losses": 2,
-        "total": 2
+        "total": 4
     },
     "chasseur|fleche|geante runique": {
         "wins": 0,
@@ -1220,14 +1220,14 @@
         "total": 4
     },
     "gobelin a lance|gobelin a sarbacane|mini p.e.k.k.a": {
+        "wins": 4,
+        "losses": 0,
+        "total": 4
+    },
+    "chevalier d'or|gobelin a lance|mini p.e.k.k.a": {
         "wins": 3,
         "losses": 0,
         "total": 3
-    },
-    "chevalier d'or|gobelin a lance|mini p.e.k.k.a": {
-        "wins": 2,
-        "losses": 0,
-        "total": 2
     },
     "chevalier d'or|gobelin a sarbacane|mini p.e.k.k.a": {
         "wins": 2,
@@ -2031,8 +2031,8 @@
     },
     "archer magique|electro-esprit|mineur": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "chevalier|gargouille|mega chevalier": {
         "wins": 0,
@@ -2650,9 +2650,9 @@
         "total": 5
     },
     "dragon squelettes|gang de gobelin|mini p.e.k.k.a": {
-        "wins": 5,
+        "wins": 6,
         "losses": 4,
-        "total": 9
+        "total": 10
     },
     "dragon squelettes|gang de gobelin|prince tenebreux": {
         "wins": 3,
@@ -3405,9 +3405,9 @@
         "total": 5
     },
     "fantome royal|gang de gobelin|gardes": {
-        "wins": 4,
+        "wins": 5,
         "losses": 0,
-        "total": 4
+        "total": 5
     },
     "fantome royal|gardes|mineur": {
         "wins": 3,
@@ -3426,8 +3426,8 @@
     },
     "fantome royal|gang de gobelin|mineur": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "boule de feu|fantome royal|gang de gobelin": {
         "wins": 3,
@@ -3635,14 +3635,14 @@
         "total": 1
     },
     "golem de glace|malediction gobeline|prince": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|golem de glace|malediction gobeline": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
-        "total": 3
+        "total": 4
     },
     "golem de glace|malediction gobeline|mineur": {
         "wins": 1,
@@ -3650,14 +3650,14 @@
         "total": 2
     },
     "golem de glace|malediction gobeline|ronin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|golem de glace|prince": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "golem de glace|mineur|prince": {
         "wins": 1,
@@ -3665,9 +3665,9 @@
         "total": 1
     },
     "golem de glace|prince|ronin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|golem de glace|mineur": {
         "wins": 1,
@@ -3675,9 +3675,9 @@
         "total": 2
     },
     "buche|golem de glace|ronin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "golem de glace|mineur|ronin": {
         "wins": 1,
@@ -3735,9 +3735,9 @@
         "total": 2
     },
     "buche|malediction gobeline|prince": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "malediction gobeline|mineur|prince": {
         "wins": 1,
@@ -3745,9 +3745,9 @@
         "total": 1
     },
     "malediction gobeline|prince|ronin": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "buche|malediction gobeline|mineur": {
         "wins": 2,
@@ -3755,9 +3755,9 @@
         "total": 4
     },
     "buche|malediction gobeline|ronin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "malediction gobeline|mineur|ronin": {
         "wins": 1,
@@ -3770,9 +3770,9 @@
         "total": 1
     },
     "buche|prince|ronin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "mineur|prince|ronin": {
         "wins": 1,
@@ -4010,9 +4010,9 @@
         "total": 2
     },
     "gardes|sorciere|squelettes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
-        "total": 3
+        "total": 4
     },
     "gobelin a lance|sorciere|squelettes": {
         "wins": 3,
@@ -4405,9 +4405,9 @@
         "total": 1
     },
     "dragon squelettes|mega gargouille|sorciere": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "boule de feu|mega gargouille|sorciere": {
         "wins": 1,
@@ -4505,9 +4505,9 @@
         "total": 2
     },
     "dragon squelettes|gang de gobelin|sorciere": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
-        "total": 3
+        "total": 4
     },
     "boule de feu|malediction gobeline|sorciere": {
         "wins": 1,
@@ -4735,9 +4735,9 @@
         "total": 1
     },
     "bouliste|buisson suspicieux|gang de gobelin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "bouliste|buisson suspicieux|gobelin a lance": {
         "wins": 1,
@@ -4810,9 +4810,9 @@
         "total": 2
     },
     "electro-sorcier|gang de gobelin|gobelin a lance": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "buisson suspicieux|electro-sorcier|gang de gobelin": {
         "wins": 1,
@@ -5090,9 +5090,9 @@
         "total": 1
     },
     "boule de feu|fripons|gobelin a lance": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "boule de feu|fripons|prince": {
         "wins": 0,
@@ -5441,8 +5441,8 @@
     },
     "boule de neige|esprit de glace|prince tenebreux": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "boule de neige|gang de gobelin|gobelin a lance": {
         "wins": 3,
@@ -5675,9 +5675,9 @@
         "total": 3
     },
     "dragon squelettes|mini p.e.k.k.a|squelettes": {
-        "wins": 4,
+        "wins": 5,
         "losses": 0,
-        "total": 4
+        "total": 5
     },
     "mineur|mini p.e.k.k.a|squelettes": {
         "wins": 6,
@@ -5735,9 +5735,9 @@
         "total": 5
     },
     "dragon squelettes|gang de gobelin|squelettes": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "gang de gobelin|mineur|squelettes": {
         "wins": 3,
@@ -5796,8 +5796,8 @@
     },
     "gang de gobelin|mineur|mini p.e.k.k.a": {
         "wins": 2,
-        "losses": 3,
-        "total": 5
+        "losses": 4,
+        "total": 6
     },
     "electro-sorcier|mineur|mini p.e.k.k.a": {
         "wins": 1,
@@ -5915,9 +5915,9 @@
         "total": 3
     },
     "chevalier d'or|gang de gobelin|sorciere": {
-        "wins": 3,
+        "wins": 4,
         "losses": 1,
-        "total": 4
+        "total": 5
     },
     "chevalier d'or|mineur|sorciere": {
         "wins": 1,
@@ -7496,8 +7496,8 @@
     },
     "belier de combat|fut a squelettes|gobelin a lance": {
         "wins": 3,
-        "losses": 0,
-        "total": 3
+        "losses": 1,
+        "total": 4
     },
     "belier de combat|electrocution|fut a squelettes": {
         "wins": 2,
@@ -7506,8 +7506,8 @@
     },
     "belier de combat|fut a squelettes|prince tenebreux": {
         "wins": 2,
-        "losses": 2,
-        "total": 4
+        "losses": 3,
+        "total": 5
     },
     "belier de combat|fut a squelettes|gardes": {
         "wins": 1,
@@ -7526,8 +7526,8 @@
     },
     "fut a squelettes|gobelin a lance|prince tenebreux": {
         "wins": 3,
-        "losses": 1,
-        "total": 4
+        "losses": 2,
+        "total": 5
     },
     "fut a squelettes|gardes|gobelin a lance": {
         "wins": 1,
@@ -7631,8 +7631,8 @@
     },
     "belier de combat|gobelin a lance|prince tenebreux": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "belier de combat|gardes|gobelin a lance": {
         "wins": 3,
@@ -7690,9 +7690,9 @@
         "total": 5
     },
     "gang de gobelin|gardes|gobelin a lance": {
-        "wins": 7,
+        "wins": 8,
         "losses": 0,
-        "total": 7
+        "total": 8
     },
     "electrocution|gardes|prince tenebreux": {
         "wins": 3,
@@ -7805,9 +7805,9 @@
         "total": 2
     },
     "dragon squelettes|gang de gobelin|geant": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "berserker|geant|prince tenebreux": {
         "wins": 1,
@@ -7885,9 +7885,9 @@
         "total": 2
     },
     "berserker|dragon squelettes|gang de gobelin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
-        "total": 3
+        "total": 4
     },
     "berserker|boule de feu|prince tenebreux": {
         "wins": 1,
@@ -8700,9 +8700,9 @@
         "total": 1
     },
     "electro-sorcier|fantome royal|gobelin a lance": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fut a barbare|mini p.e.k.k.a|mousquetaire": {
         "wins": 2,
@@ -8940,9 +8940,9 @@
         "total": 1
     },
     "artificiere|chevalier d'or|sorciere": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "artificiere|gobelin a sarbacane|sorciere": {
         "wins": 1,
@@ -9485,14 +9485,14 @@
         "total": 1
     },
     "bouliste|esprit de glace|gardes": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
-        "total": 2
+        "total": 3
     },
     "bouliste|electro-esprit|esprit de glace": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "bouliste|esprit de glace|tour a bombe": {
         "wins": 0,
@@ -9500,9 +9500,9 @@
         "total": 1
     },
     "bouliste|esprit de glace|fleche": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "ballon|esprit de glace|esprit de guerison": {
         "wins": 0,
@@ -9560,9 +9560,9 @@
         "total": 1
     },
     "esprit de glace|fleche|gardes": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "electro-esprit|esprit de glace|tour a bombe": {
         "wins": 0,
@@ -9635,9 +9635,9 @@
         "total": 1
     },
     "bouliste|fleche|gardes": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "bouliste|electro-esprit|tour a bombe": {
         "wins": 0,
@@ -9780,9 +9780,9 @@
         "total": 3
     },
     "bucheron|fournaise|prince tenebreux": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
-        "total": 3
+        "total": 4
     },
     "fournaise|guerrisseuse armee|mini p.e.k.k.a": {
         "wins": 1,
@@ -9911,8 +9911,8 @@
     },
     "fantome royal|gang de gobelin|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 1,
-        "total": 2
+        "losses": 2,
+        "total": 3
     },
     "guerrisseuse armee|mini p.e.k.k.a|tour a bombe": {
         "wins": 1,
@@ -10436,8 +10436,8 @@
     },
     "fleche|fut a squelettes|guerrisseuse armee": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "fut a squelettes|guerrisseuse armee|malediction gobeline": {
         "wins": 0,
@@ -10480,9 +10480,9 @@
         "total": 2
     },
     "buche|fleche|malediction gobeline": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "fantome royal|gobelin a sarbacane|prince tenebreux": {
         "wins": 1,
@@ -10721,8 +10721,8 @@
     },
     "esprit de glace|mini p.e.k.k.a|prince tenebreux": {
         "wins": 7,
-        "losses": 1,
-        "total": 8
+        "losses": 2,
+        "total": 9
     },
     "belier de combat|esprit de glace|mini p.e.k.k.a": {
         "wins": 11,
@@ -10971,13 +10971,13 @@
     },
     "bebe dragon|belier de combat|prince tenebreux": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "boule de neige|bourreau|mini p.e.k.k.a": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "boule de neige|machine volante|mini p.e.k.k.a": {
         "wins": 0,
@@ -10986,8 +10986,8 @@
     },
     "boule de neige|mini p.e.k.k.a|prince tenebreux": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "boule de neige|buche|mini p.e.k.k.a": {
         "wins": 0,
@@ -11011,8 +11011,8 @@
     },
     "boule de neige|bourreau|prince tenebreux": {
         "wins": 2,
-        "losses": 2,
-        "total": 4
+        "losses": 3,
+        "total": 5
     },
     "boule de neige|bourreau|buche": {
         "wins": 0,
@@ -11081,8 +11081,8 @@
     },
     "bourreau|mini p.e.k.k.a|prince tenebreux": {
         "wins": 0,
-        "losses": 2,
-        "total": 2
+        "losses": 3,
+        "total": 3
     },
     "bourreau|buche|mini p.e.k.k.a": {
         "wins": 0,
@@ -11206,8 +11206,8 @@
     },
     "bebe dragon|gobelin a lance|prince tenebreux": {
         "wins": 0,
-        "losses": 2,
-        "total": 2
+        "losses": 3,
+        "total": 3
     },
     "berserker|boule de neige|bourreau": {
         "wins": 1,
@@ -11560,19 +11560,19 @@
         "total": 1
     },
     "gargouille|malediction gobeline|mortier": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
-    },
-    "boule de neige|gargouille|mortier": {
-        "wins": 0,
-        "losses": 2,
         "total": 2
     },
+    "boule de neige|gargouille|mortier": {
+        "wins": 1,
+        "losses": 2,
+        "total": 3
+    },
     "boule de neige|malediction gobeline|mortier": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "chasseur|geant|tour a bombe": {
         "wins": 0,
@@ -11745,9 +11745,9 @@
         "total": 1
     },
     "boule de neige|gargouille|malediction gobeline": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "bouliste|foreuse gobeline|pierre tombale": {
         "wins": 0,
@@ -11925,9 +11925,9 @@
         "total": 1
     },
     "bouliste|gang de gobelin|guerrisseuse armee": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "berserker|mineur|pierre tombale": {
         "wins": 0,
@@ -12000,9 +12000,9 @@
         "total": 1
     },
     "berserker|gang de gobelin|mini p.e.k.k.a": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "berserker|gang de gobelin|guerrisseuse armee": {
         "wins": 1,
@@ -12221,8 +12221,8 @@
     },
     "archeres|fournaise|geant": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "fournaise|geant|sorciere": {
         "wins": 1,
@@ -12246,8 +12246,8 @@
     },
     "fournaise|geant|mini p.e.k.k.a": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "archeres|fournaise|sorciere": {
         "wins": 1,
@@ -12271,8 +12271,8 @@
     },
     "archeres|fournaise|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "chasseur|fournaise|sorciere": {
         "wins": 1,
@@ -12336,8 +12336,8 @@
     },
     "archeres|geant|mini p.e.k.k.a": {
         "wins": 5,
-        "losses": 0,
-        "total": 5
+        "losses": 1,
+        "total": 6
     },
     "chasseur|geant|sorciere": {
         "wins": 1,
@@ -12345,9 +12345,9 @@
         "total": 1
     },
     "geant|sorciere|squelettes": {
-        "wins": 2,
+        "wins": 4,
         "losses": 0,
-        "total": 2
+        "total": 4
     },
     "fantome royal|geant|sorciere": {
         "wins": 1,
@@ -12355,9 +12355,9 @@
         "total": 1
     },
     "geant|mini p.e.k.k.a|sorciere": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "chasseur|geant|squelettes": {
         "wins": 1,
@@ -12380,9 +12380,9 @@
         "total": 1
     },
     "geant|mini p.e.k.k.a|squelettes": {
-        "wins": 5,
+        "wins": 6,
         "losses": 0,
-        "total": 5
+        "total": 6
     },
     "fantome royal|geant|mini p.e.k.k.a": {
         "wins": 1,
@@ -12455,9 +12455,9 @@
         "total": 3
     },
     "mini p.e.k.k.a|sorciere|squelettes": {
-        "wins": 8,
+        "wins": 9,
         "losses": 0,
-        "total": 8
+        "total": 9
     },
     "fantome royal|mini p.e.k.k.a|sorciere": {
         "wins": 2,
@@ -12850,9 +12850,9 @@
         "total": 1
     },
     "chevalier d'or|dragon squelettes|mini p.e.k.k.a": {
-        "wins": 3,
+        "wins": 4,
         "losses": 0,
-        "total": 3
+        "total": 4
     },
     "chevalier d'or|dragon squelettes|squelette geant": {
         "wins": 1,
@@ -12860,9 +12860,9 @@
         "total": 2
     },
     "chevalier d'or|dragon squelettes|squelettes": {
-        "wins": 1,
+        "wins": 3,
         "losses": 2,
-        "total": 3
+        "total": 5
     },
     "chevalier d'or|fut a barbare|squelettes": {
         "wins": 1,
@@ -13830,9 +13830,9 @@
         "total": 1
     },
     "bouliste|esprit de glace|gang de gobelin": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "bouliste|esprit de glace|tornade": {
         "wins": 0,
@@ -13845,9 +13845,9 @@
         "total": 1
     },
     "bouliste|gang de gobelin|gardes": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "bouliste|gardes|tornade": {
         "wins": 0,
@@ -13895,9 +13895,9 @@
         "total": 1
     },
     "gang de gobelin|gardes|squelettes": {
-        "wins": 2,
+        "wins": 3,
         "losses": 2,
-        "total": 4
+        "total": 5
     },
     "gardes|squelettes|tornade": {
         "wins": 0,
@@ -13925,9 +13925,9 @@
         "total": 1
     },
     "esprit de glace|gang de gobelin|gardes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
-        "total": 3
+        "total": 4
     },
     "esprit de glace|gardes|tornade": {
         "wins": 0,
@@ -14011,8 +14011,8 @@
     },
     "fantome royal|mineur|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 1,
-        "total": 2
+        "losses": 2,
+        "total": 3
     },
     "boule de feu|machine volante|mini p.e.k.k.a": {
         "wins": 0,
@@ -14211,8 +14211,8 @@
     },
     "esprit de glace|pierre tombale|ronin": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "pierre tombale|prince tenebreux|ronin": {
         "wins": 1,
@@ -14691,8 +14691,8 @@
     },
     "mini p.e.k.k.a|mousquetaire|prince tenebreux": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "gobelin a lance|mini p.e.k.k.a|mousquetaire": {
         "wins": 1,
@@ -15710,9 +15710,9 @@
         "total": 3
     },
     "electro-sorcier|fantome royal|gang de gobelin": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "electrocution|fantome royal|gang de gobelin": {
         "wins": 3,
@@ -16910,14 +16910,14 @@
         "total": 3
     },
     "chevalier d'or|gang de gobelin|gobelin a lance": {
-        "wins": 3,
+        "wins": 4,
         "losses": 1,
-        "total": 4
+        "total": 5
     },
     "chevalier d'or|gang de gobelin|mini p.e.k.k.a": {
-        "wins": 6,
+        "wins": 7,
         "losses": 4,
-        "total": 10
+        "total": 11
     },
     "bebe dragon|buche|sorciere": {
         "wins": 1,
@@ -16970,9 +16970,9 @@
         "total": 1
     },
     "gang de gobelin|gobelin a lance|mini p.e.k.k.a": {
-        "wins": 6,
+        "wins": 8,
         "losses": 1,
-        "total": 7
+        "total": 9
     },
     "chasseur|gobelins|sorciere": {
         "wins": 0,
@@ -17250,19 +17250,19 @@
         "total": 1
     },
     "artificiere|gang de gobelin|squelettes": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "artificiere|dragon squelettes|gang de gobelin": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "artificiere|dragon squelettes|squelettes": {
         "wins": 2,
         "losses": 0,
         "total": 2
+    },
+    "artificiere|dragon squelettes|squelettes": {
+        "wins": 3,
+        "losses": 0,
+        "total": 3
     },
     "ballon|buche|bucheron": {
         "wins": 1,
@@ -17756,13 +17756,13 @@
     },
     "artificiere|fantome royal|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 1,
-        "total": 2
+        "losses": 2,
+        "total": 3
     },
     "electro-esprit|fantome royal|mini p.e.k.k.a": {
         "wins": 0,
-        "losses": 3,
-        "total": 3
+        "losses": 4,
+        "total": 4
     },
     "gobelin a lance|machine gobeline|mini p.e.k.k.a": {
         "wins": 0,
@@ -17801,8 +17801,8 @@
     },
     "artificiere|electro-esprit|mini p.e.k.k.a": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "fantome royal|gobelin a lance|prince": {
         "wins": 0,
@@ -17846,8 +17846,8 @@
     },
     "artificiere|electro-esprit|fantome royal": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "gobelin a lance|machine gobeline|prince": {
         "wins": 0,
@@ -18000,9 +18000,9 @@
         "total": 2
     },
     "gang de gobelin|geant|squelettes": {
-        "wins": 6,
+        "wins": 7,
         "losses": 0,
-        "total": 6
+        "total": 7
     },
     "buche|geant|squelettes": {
         "wins": 2,
@@ -18135,9 +18135,9 @@
         "total": 2
     },
     "arc-x|buche|gang de gobelin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "boule de feu|gobelin a sarbacane|roquette": {
         "wins": 0,
@@ -18225,9 +18225,9 @@
         "total": 1
     },
     "gang de gobelin|gobelin a lance|gobelin a sarbacane": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "boule de feu|mineur|roquette": {
         "wins": 0,
@@ -18350,9 +18350,9 @@
         "total": 3
     },
     "dragon squelettes|gang de gobelin|gobelin a lance": {
-        "wins": 3,
+        "wins": 4,
         "losses": 2,
-        "total": 5
+        "total": 6
     },
     "boule de neige|fut a squelettes|pierre tombale": {
         "wins": 0,
@@ -19425,9 +19425,9 @@
         "total": 3
     },
     "artificiere|sorciere|squelettes": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "bucheron|cavabeliere|fut a barbare": {
         "wins": 1,
@@ -19880,14 +19880,14 @@
         "total": 3
     },
     "electro-sorcier|gang de gobelin|gardes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "dragon squelettes|gang de gobelin|gardes": {
-        "wins": 3,
+        "wins": 5,
         "losses": 0,
-        "total": 3
+        "total": 5
     },
     "dragon squelettes|electro-sorcier|gardes": {
         "wins": 1,
@@ -19916,8 +19916,8 @@
     },
     "fut a squelettes|gang de gobelin|mini p.e.k.k.a": {
         "wins": 8,
-        "losses": 2,
-        "total": 10
+        "losses": 3,
+        "total": 11
     },
     "dragon squelettes|fut a squelettes|mini p.e.k.k.a": {
         "wins": 2,
@@ -20675,9 +20675,9 @@
         "total": 1
     },
     "bouliste|fleche|guerrisseuse armee": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "bouliste|gargouille|guerrisseuse armee": {
         "wins": 0,
@@ -20900,9 +20900,9 @@
         "total": 2
     },
     "dragon squelettes|esprit de glace|gang de gobelin": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
-        "total": 2
+        "total": 3
     },
     "bebe dragon|bucheron|esprit de glace": {
         "wins": 0,
@@ -21055,9 +21055,9 @@
         "total": 1
     },
     "berserker|chevalier d'or|gang de gobelin": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "archeres|berserker|chevalier d'or": {
         "wins": 1,
@@ -21090,9 +21090,9 @@
         "total": 4
     },
     "chevalier d'or|gang de gobelin|squelettes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "archeres|cage gobeline|chevalier d'or": {
         "wins": 4,
@@ -22150,9 +22150,9 @@
         "total": 1
     },
     "electro-sorcier|fleche|gang de gobelin": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "bebe dragon|fleche|gang de gobelin": {
         "wins": 1,
@@ -22341,8 +22341,8 @@
     },
     "fut a squelettes|mineur|mini p.e.k.k.a": {
         "wins": 2,
-        "losses": 1,
-        "total": 3
+        "losses": 2,
+        "total": 4
     },
     "fut a squelettes|mineur|squelettes": {
         "wins": 1,
@@ -22910,9 +22910,9 @@
         "total": 1
     },
     "electro-esprit|fournaise|prince tenebreux": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
-        "total": 3
+        "total": 4
     },
     "electro-esprit|machine volante|prince tenebreux": {
         "wins": 0,
@@ -23300,14 +23300,14 @@
         "total": 2
     },
     "gargouille|mortier|ronin": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "boule de neige|mortier|ronin": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "buche|gargouille|mortier": {
         "wins": 0,
@@ -23356,8 +23356,8 @@
     },
     "gargouille|pierre tombale|ronin": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "boule de neige|pierre tombale|ronin": {
         "wins": 0,
@@ -23455,9 +23455,9 @@
         "total": 2
     },
     "boule de neige|gargouille|ronin": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "boule de neige|fut a squelettes|ronin": {
         "wins": 0,
@@ -23576,8 +23576,8 @@
     },
     "esprit de glace|sorciere|squelettes": {
         "wins": 4,
-        "losses": 1,
-        "total": 5
+        "losses": 2,
+        "total": 6
     },
     "archeres|esprit de glace|sorciere": {
         "wins": 1,
@@ -23870,9 +23870,9 @@
         "total": 1
     },
     "artificiere|dragon squelettes|sorciere": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "artificiere|cochon royaux|fut a barbare": {
         "wins": 1,
@@ -23910,14 +23910,14 @@
         "total": 1
     },
     "dragon squelettes|sorciere|valkyrie": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "sorciere|squelettes|valkyrie": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "cochon royaux|fut a barbare|valkyrie": {
         "wins": 1,
@@ -23955,9 +23955,9 @@
         "total": 1
     },
     "dragon squelettes|squelettes|valkyrie": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|dragon squelettes|valkyrie": {
         "wins": 2,
@@ -23990,9 +23990,9 @@
         "total": 2
     },
     "dragon squelettes|sorciere|squelettes": {
-        "wins": 2,
+        "wins": 5,
         "losses": 1,
-        "total": 3
+        "total": 6
     },
     "buche|dragon squelettes|sorciere": {
         "wins": 3,
@@ -24081,8 +24081,8 @@
     },
     "bebe dragon|guerrisseuse armee|prince tenebreux": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "bebe dragon|fournaise|guerrisseuse armee": {
         "wins": 0,
@@ -24091,8 +24091,8 @@
     },
     "bebe dragon|gobelin a lance|guerrisseuse armee": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "electro-esprit|guerrisseuse armee|mini p.e.k.k.a": {
         "wins": 0,
@@ -24110,9 +24110,9 @@
         "total": 1
     },
     "bucheron|electro-esprit|fournaise": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "bucheron|fournaise|gobelin a lance": {
         "wins": 0,
@@ -24136,8 +24136,8 @@
     },
     "gobelin a lance|guerrisseuse armee|prince tenebreux": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "fournaise|gobelin a lance|guerrisseuse armee": {
         "wins": 0,
@@ -24371,8 +24371,8 @@
     },
     "archeres|chevalier|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "chevalier|malediction gobeline|mini p.e.k.k.a": {
         "wins": 1,
@@ -24705,9 +24705,9 @@
         "total": 1
     },
     "fantome royal|gang de gobelin|gobelin a lance": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "belier de combat|foreuse gobeline|mini p.e.k.k.a": {
         "wins": 1,
@@ -24880,9 +24880,9 @@
         "total": 1
     },
     "buche|gang de gobelin|malediction gobeline": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "chevalier|gang de gobelin|malediction gobeline": {
         "wins": 2,
@@ -25321,8 +25321,8 @@
     },
     "bebe dragon|belier de combat|fleche": {
         "wins": 3,
-        "losses": 0,
-        "total": 3
+        "losses": 1,
+        "total": 4
     },
     "bebe dragon|belier de combat|gargouille": {
         "wins": 1,
@@ -25341,8 +25341,8 @@
     },
     "bebe dragon|belier de combat|guerrisseuse armee": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "archeres|bebe dragon|fleche": {
         "wins": 2,
@@ -25371,8 +25371,8 @@
     },
     "bebe dragon|fleche|guerrisseuse armee": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "bebe dragon|buche|gargouille": {
         "wins": 1,
@@ -25411,8 +25411,8 @@
     },
     "belier de combat|fleche|guerrisseuse armee": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "belier de combat|gargouille|guerrisseuse armee": {
         "wins": 1,
@@ -25465,14 +25465,14 @@
         "total": 1
     },
     "buche|fleche|gang de gobelin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fleche|gang de gobelin|guerrisseuse armee": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|gang de gobelin|guerrisseuse armee": {
         "wins": 3,
@@ -25540,9 +25540,9 @@
         "total": 1
     },
     "dragon squelettes|esprit de glace|gardes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "esprit de glace|gardes|sorciere": {
         "wins": 1,
@@ -25600,14 +25600,14 @@
         "total": 1
     },
     "chevalier d'or|dragon squelettes|gardes": {
-        "wins": 3,
+        "wins": 4,
         "losses": 0,
-        "total": 3
+        "total": 4
     },
     "chevalier d'or|gardes|sorciere": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|chevalier d'or|gardes": {
         "wins": 1,
@@ -25615,9 +25615,9 @@
         "total": 1
     },
     "chevalier d'or|dragon squelettes|sorciere": {
-        "wins": 1,
+        "wins": 3,
         "losses": 0,
-        "total": 1
+        "total": 3
     },
     "buche|chevalier d'or|dragon squelettes": {
         "wins": 1,
@@ -26085,9 +26085,9 @@
         "total": 1
     },
     "buche|gang de gobelin|prince": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "electro-sorcier|gang de gobelin|prince": {
         "wins": 2,
@@ -26445,9 +26445,9 @@
         "total": 1
     },
     "bucheron|esprit de glace|prince tenebreux": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "dragon squelettes|esprit de glace|prince tenebreux": {
         "wins": 1,
@@ -26726,8 +26726,8 @@
     },
     "esprit de glace|gargouille|pierre tombale": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "gargouille|pierre tombale|squelette geant": {
         "wins": 0,
@@ -27031,8 +27031,8 @@
     },
     "bebe dragon|belier de combat|fut a squelettes": {
         "wins": 2,
-        "losses": 1,
-        "total": 3
+        "losses": 2,
+        "total": 4
     },
     "bebe dragon|belier de combat|dragon squelettes": {
         "wins": 2,
@@ -27051,8 +27051,8 @@
     },
     "belier de combat|fleche|fut a squelettes": {
         "wins": 3,
-        "losses": 0,
-        "total": 3
+        "losses": 1,
+        "total": 4
     },
     "belier de combat|buche|fut a squelettes": {
         "wins": 2,
@@ -27126,8 +27126,8 @@
     },
     "bebe dragon|fleche|fut a squelettes": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "bebe dragon|buche|fut a squelettes": {
         "wins": 1,
@@ -27195,14 +27195,14 @@
         "total": 3
     },
     "chevalier d'or|fut a gobelin|mega gargouille": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "chevalier d'or|fut a gobelin|gang de gobelin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "chevalier d'or|fut a gobelin|geante runique": {
         "wins": 2,
@@ -28040,9 +28040,9 @@
         "total": 2
     },
     "berserker|chevalier d'or|gobelin a lance": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "berserker|chevalier d'or|electro-esprit": {
         "wins": 3,
@@ -28075,9 +28075,9 @@
         "total": 2
     },
     "berserker|gang de gobelin|gobelin a lance": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "berserker|electro-esprit|gang de gobelin": {
         "wins": 1,
@@ -28365,9 +28365,9 @@
         "total": 1
     },
     "berserker|fut a gobelin|gang de gobelin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fantome royal|fut a gobelin|gang de gobelin": {
         "wins": 1,
@@ -28651,8 +28651,8 @@
     },
     "ballon|squelettes|tour de l'enfer": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "ballon|boule de neige|squelettes": {
         "wins": 0,
@@ -29976,8 +29976,8 @@
     },
     "chauves-souris|squelettes|tour de l'enfer": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "neant|squelettes|tour de l'enfer": {
         "wins": 0,
@@ -30616,8 +30616,8 @@
     },
     "electro-esprit|gang de gobelin|mini p.e.k.k.a": {
         "wins": 0,
-        "losses": 2,
-        "total": 2
+        "losses": 3,
+        "total": 3
     },
     "electro-esprit|gang de gobelin|sorciere": {
         "wins": 1,
@@ -32916,8 +32916,8 @@
     },
     "artificiere|fantome royal|gang de gobelin": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "armee de squelettes|fantome royal|miroir": {
         "wins": 1,
@@ -32975,9 +32975,9 @@
         "total": 1
     },
     "artificiere|chevalier d'or|gang de gobelin": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "armee de squelettes|chevalier d'or|miroir": {
         "wins": 1,
@@ -33156,8 +33156,8 @@
     },
     "chauves-souris|sorciere|squelettes": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "chauves-souris|prince|sorciere": {
         "wins": 0,
@@ -33445,9 +33445,9 @@
         "total": 2
     },
     "boule de neige|mortier|seisme": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "boule de neige|gobelin a lance|seisme": {
         "wins": 1,
@@ -33455,9 +33455,9 @@
         "total": 1
     },
     "boule de neige|electro-sorcier|seisme": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "boule de neige|bucheron|mortier": {
         "wins": 1,
@@ -33480,9 +33480,9 @@
         "total": 2
     },
     "boule de neige|electro-sorcier|mortier": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "boule de neige|electro-sorcier|gobelin a lance": {
         "wins": 1,
@@ -33630,9 +33630,9 @@
         "total": 1
     },
     "electro-sorcier|mortier|seisme": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "electro-sorcier|gobelin a lance|seisme": {
         "wins": 1,
@@ -34370,9 +34370,9 @@
         "total": 1
     },
     "fleche|mini p.e.k.k.a|sorcier de glace": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "chevalier d'or|mini p.e.k.k.a|recrues royales": {
         "wins": 1,
@@ -34516,8 +34516,8 @@
     },
     "chevalier d'or|esprit de guerison|miroir": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "chevalier d'or|esprit de guerison|gang de gobelin": {
         "wins": 2,
@@ -34546,8 +34546,8 @@
     },
     "archer magique|gang de gobelin|mini p.e.k.k.a": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "archer magique|buche|mini p.e.k.k.a": {
         "wins": 1,
@@ -35381,8 +35381,8 @@
     },
     "boule de neige|esprit de glace|mini p.e.k.k.a": {
         "wins": 3,
-        "losses": 1,
-        "total": 4
+        "losses": 2,
+        "total": 5
     },
     "boule de neige|esprit de glace|squelette geant": {
         "wins": 1,
@@ -35916,8 +35916,8 @@
     },
     "gobelins|sorciere|squelettes": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "cavabeliere|gobelins|mineur": {
         "wins": 1,
@@ -36130,9 +36130,9 @@
         "total": 1
     },
     "bucheron|cimetiere|electro-esprit": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "cimetiere|gobelin a lance|malediction gobeline": {
         "wins": 0,
@@ -36895,9 +36895,9 @@
         "total": 1
     },
     "dragon squelettes|esprit de glace|fleche": {
-        "wins": 3,
+        "wins": 4,
         "losses": 0,
-        "total": 3
+        "total": 4
     },
     "esprit de glace|fleche|fut a squelettes": {
         "wins": 2,
@@ -36960,14 +36960,14 @@
         "total": 3
     },
     "belier de combat|poison|tour a bombe": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "belier de combat|electro-esprit|tour a bombe": {
-        "wins": 3,
+        "wins": 4,
         "losses": 0,
-        "total": 3
+        "total": 4
     },
     "belier de combat|bucheron|tour a bombe": {
         "wins": 1,
@@ -36975,9 +36975,9 @@
         "total": 1
     },
     "belier de combat|electro-esprit|poison": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "belier de combat|bucheron|poison": {
         "wins": 1,
@@ -37081,13 +37081,13 @@
     },
     "electro-esprit|fut a squelettes|gang de gobelin": {
         "wins": 3,
-        "losses": 1,
-        "total": 4
+        "losses": 2,
+        "total": 5
     },
     "electro-esprit|poison|tour a bombe": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "bucheron|poison|tour a bombe": {
         "wins": 1,
@@ -37615,9 +37615,9 @@
         "total": 2
     },
     "bucheron|cimetiere|prince tenebreux": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "cimetiere|fantome royal|prince tenebreux": {
         "wins": 1,
@@ -38571,8 +38571,8 @@
     },
     "esprit de glace|mini p.e.k.k.a|roi squelette": {
         "wins": 7,
-        "losses": 0,
-        "total": 7
+        "losses": 1,
+        "total": 8
     },
     "esprit de glace|foreuse gobeline|squelettes": {
         "wins": 1,
@@ -38740,14 +38740,14 @@
         "total": 1
     },
     "berserker|fut a gobelin|gobelin a lance": {
+        "wins": 2,
+        "losses": 1,
+        "total": 3
+    },
+    "berserker|fut a gobelin|mini p.e.k.k.a": {
         "wins": 1,
         "losses": 1,
         "total": 2
-    },
-    "berserker|fut a gobelin|mini p.e.k.k.a": {
-        "wins": 0,
-        "losses": 1,
-        "total": 1
     },
     "fut a gobelin|recrues royales|tour de l'enfer": {
         "wins": 1,
@@ -38810,9 +38810,9 @@
         "total": 1
     },
     "fut a gobelin|gobelin a lance|mini p.e.k.k.a": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "fut a gobelin|gobelin a lance|mega gargouille": {
         "wins": 0,
@@ -38885,9 +38885,9 @@
         "total": 1
     },
     "berserker|gobelin a lance|mini p.e.k.k.a": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "berserker|gobelin a lance|mega gargouille": {
         "wins": 0,
@@ -39085,9 +39085,9 @@
         "total": 1
     },
     "berserker|chevalier d'or|dragon squelettes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 2,
-        "total": 3
+        "total": 4
     },
     "berserker|chevalier d'or|mega gargouille": {
         "wins": 0,
@@ -39095,9 +39095,9 @@
         "total": 1
     },
     "chevalier d'or|dragon squelettes|gobelin a lance": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "chevalier d'or|gobelin a lance|mega gargouille": {
         "wins": 0,
@@ -39115,9 +39115,9 @@
         "total": 3
     },
     "chevalier d'or|dragon squelettes|mega gargouille": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "cage gobeline|chevalier d'or|dragon squelettes": {
         "wins": 1,
@@ -39125,14 +39125,14 @@
         "total": 2
     },
     "chevalier d'or|mega gargouille|squelettes": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "berserker|dragon squelettes|gobelin a lance": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "berserker|cage gobeline|gobelin a lance": {
         "wins": 1,
@@ -39190,9 +39190,9 @@
         "total": 1
     },
     "dragon squelettes|mega gargouille|squelettes": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "cage gobeline|dragon squelettes|squelettes": {
         "wins": 0,
@@ -39720,9 +39720,9 @@
         "total": 1
     },
     "electro-esprit|esprit de glace|fournaise": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "chevalier|golem de glace|squelettes": {
         "wins": 0,
@@ -39946,8 +39946,8 @@
     },
     "artificiere|fut a squelettes|mini p.e.k.k.a": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "artificiere|belier de combat|fut a squelettes": {
         "wins": 3,
@@ -40980,9 +40980,9 @@
         "total": 1
     },
     "dragon squelettes|esprit de feu|mega gargouille": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "dragon squelettes|gargouille geante|mega gargouille": {
         "wins": 0,
@@ -41436,8 +41436,8 @@
     },
     "golem|mini p.e.k.k.a|mousquetaire": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a squelettes|mini p.e.k.k.a|mousquetaire": {
         "wins": 1,
@@ -41571,13 +41571,13 @@
     },
     "electro-esprit|fut a squelettes|mini p.e.k.k.a": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "electro-esprit|mineur|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a squelettes|golem|mini p.e.k.k.a": {
         "wins": 1,
@@ -41631,8 +41631,8 @@
     },
     "electro-esprit|fut a squelettes|mineur": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a squelettes|golem|mineur": {
         "wins": 1,
@@ -42700,9 +42700,9 @@
         "total": 1
     },
     "gang de gobelin|gardes|sorciere": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "fut a squelettes|gang de gobelin|sorciere": {
         "wins": 1,
@@ -42710,9 +42710,9 @@
         "total": 1
     },
     "gang de gobelin|sorciere|squelettes": {
-        "wins": 2,
+        "wins": 3,
         "losses": 2,
-        "total": 4
+        "total": 5
     },
     "armee de squelettes|chevaucheur de cochon|neant": {
         "wins": 1,
@@ -42871,8 +42871,8 @@
     },
     "barbares d'elite|chevalier d'or|miroir": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "barbares d'elite|esprit de glace|fut a squelettes": {
         "wins": 2,
@@ -43435,9 +43435,9 @@
         "total": 1
     },
     "fleche|gang de gobelin|reine des archers": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "gang de gobelin|golem d'elixir|reine des archers": {
         "wins": 0,
@@ -43725,9 +43725,9 @@
         "total": 1
     },
     "gobelin a sarbacane|reine des archers|sorcier de glace": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "belier de combat|guerrisseuse armee|reine des archers": {
         "wins": 0,
@@ -43770,9 +43770,9 @@
         "total": 2
     },
     "belier de combat|gobelin a sarbacane|tour a bombe": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "belier de combat|guerrisseuse armee|sorcier de glace": {
         "wins": 0,
@@ -45111,8 +45111,8 @@
     },
     "fantome royal|fut a squelettes|gang de gobelin": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "belier de combat|boule de neige|fut a squelettes": {
         "wins": 1,
@@ -45806,8 +45806,8 @@
     },
     "boule de neige|golem|mini p.e.k.k.a": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "belier de combat|golem|mini p.e.k.k.a": {
         "wins": 1,
@@ -46005,9 +46005,9 @@
         "total": 1
     },
     "gang de gobelin|mini p.e.k.k.a|reine des archers": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fut a barbare|mini p.e.k.k.a|reine des archers": {
         "wins": 2,
@@ -46231,8 +46231,8 @@
     },
     "artificiere|fut a squelettes|mineur": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "artificiere|bucheron|mineur": {
         "wins": 1,
@@ -47365,9 +47365,9 @@
         "total": 1
     },
     "chevalier d'or|fut a gobelin|squelettes": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
-        "total": 3
+        "total": 4
     },
     "chevalier d'or|electro-geant|squelettes": {
         "wins": 2,
@@ -47460,9 +47460,9 @@
         "total": 1
     },
     "chevalier d'or|fleche|fut a gobelin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|chevalier d'or|fut a gobelin": {
         "wins": 1,
@@ -47470,9 +47470,9 @@
         "total": 2
     },
     "chevalier d'or|fut a gobelin|gobelin a lance": {
-        "wins": 3,
+        "wins": 4,
         "losses": 0,
-        "total": 3
+        "total": 4
     },
     "ballon|chevalier d'or|electro-geant": {
         "wins": 1,
@@ -47510,9 +47510,9 @@
         "total": 1
     },
     "chevalier d'or|fleche|gobelin a lance": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "ballon|electro-geant|fut a gobelin": {
         "wins": 1,
@@ -47555,9 +47555,9 @@
         "total": 1
     },
     "fleche|fut a gobelin|gobelin a lance": {
-        "wins": 5,
+        "wins": 6,
         "losses": 0,
-        "total": 5
+        "total": 6
     },
     "buche|fut a gobelin|gobelin a lance": {
         "wins": 2,
@@ -47955,9 +47955,9 @@
         "total": 1
     },
     "cheffe des voleuses|chevalier d'or|dragon squelettes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "cheffe des voleuses|chevalier d'or|gang de gobelin": {
         "wins": 2,
@@ -47980,9 +47980,9 @@
         "total": 2
     },
     "chevalier d'or|dragon squelettes|gang de gobelin": {
-        "wins": 3,
+        "wins": 5,
         "losses": 1,
-        "total": 4
+        "total": 6
     },
     "chevalier d'or|dragon squelettes|miroir": {
         "wins": 1,
@@ -48055,9 +48055,9 @@
         "total": 1
     },
     "dragon squelettes|esprit de guerison|mini p.e.k.k.a": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "bourreau|cheffe des voleuses|maitre mineur": {
         "wins": 1,
@@ -48291,13 +48291,13 @@
     },
     "archer magique|electro-esprit|gang de gobelin": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "archer magique|electro-esprit|fut a squelettes": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "electro-esprit|gang de gobelin|squelette geant": {
         "wins": 1,
@@ -48316,8 +48316,8 @@
     },
     "archer magique|fut a squelettes|gang de gobelin": {
         "wins": 2,
-        "losses": 1,
-        "total": 3
+        "losses": 2,
+        "total": 4
     },
     "archer magique|chevalier d'or|valkyrie": {
         "wins": 0,
@@ -49876,8 +49876,8 @@
     },
     "belier de combat|fleche|gobelin a lance": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "archeres|belier de combat|gel": {
         "wins": 1,
@@ -51960,9 +51960,9 @@
         "total": 1
     },
     "buche|gang de gobelin|ronin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "gang de gobelin|ronin|sorciere de la nuit": {
         "wins": 1,
@@ -52265,9 +52265,9 @@
         "total": 1
     },
     "boule de feu|gobelin a lance|golem d'elixir": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "boule de feu|buisson suspicieux|cabane de barbares": {
         "wins": 0,
@@ -53416,8 +53416,8 @@
     },
     "artificiere|mineur|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "bebe dragon|mineur|mini p.e.k.k.a": {
         "wins": 1,
@@ -53501,8 +53501,8 @@
     },
     "artificiere|gang de gobelin|mineur": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "artificiere|bebe dragon|mineur": {
         "wins": 1,
@@ -53601,8 +53601,8 @@
     },
     "ballon|sorciere|squelettes": {
         "wins": 3,
-        "losses": 0,
-        "total": 3
+        "losses": 1,
+        "total": 4
     },
     "ballon|mini p.e.k.k.a|sorciere": {
         "wins": 2,
@@ -54211,8 +54211,8 @@
     },
     "fleche|fut a squelettes|prince tenebreux": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "fut a squelettes|gargouille|gobelin a lance": {
         "wins": 1,
@@ -54251,8 +54251,8 @@
     },
     "fleche|fut a squelettes|gobelin a lance": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "buisson suspicieux|fut a squelettes|machine gobeline": {
         "wins": 0,
@@ -54316,8 +54316,8 @@
     },
     "fleche|gobelin a lance|prince tenebreux": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "buisson suspicieux|machine gobeline|prince tenebreux": {
         "wins": 0,
@@ -54591,8 +54591,8 @@
     },
     "buche|ronces|squelettes": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "archeres|ronces|squelettes": {
         "wins": 2,
@@ -55396,8 +55396,8 @@
     },
     "archer magique|fut a squelettes|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fournaise|fut a barbare|voleuse": {
         "wins": 1,
@@ -55436,8 +55436,8 @@
     },
     "fournaise|mini p.e.k.k.a|voleuse": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a squelettes|gang de gobelin|voleuse": {
         "wins": 2,
@@ -55730,14 +55730,14 @@
         "total": 1
     },
     "cochon royaux|gardes|machine volante": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "cochon royaux|gobelin a lance|machine volante": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "cochon royaux|machine volante|squelettes": {
         "wins": 0,
@@ -55745,9 +55745,9 @@
         "total": 1
     },
     "cochon royaux|gardes|gobelin a lance": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "cochon royaux|gardes|squelettes": {
         "wins": 0,
@@ -55890,9 +55890,9 @@
         "total": 1
     },
     "gardes|gobelin a lance|machine volante": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "gardes|machine volante|squelettes": {
         "wins": 0,
@@ -56751,8 +56751,8 @@
     },
     "boule de neige|mini p.e.k.k.a|roi squelette": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "boule de neige|fut a squelettes|roi squelette": {
         "wins": 1,
@@ -56766,8 +56766,8 @@
     },
     "boule de neige|esprit de glace|roi squelette": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "foreuse gobeline|roi squelette|voleuse": {
         "wins": 1,
@@ -57540,9 +57540,9 @@
         "total": 2
     },
     "esprit de glace|gang de gobelin|guerrisseuse armee": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "esprit de glace|fantome royal|gang de gobelin": {
         "wins": 1,
@@ -57756,8 +57756,8 @@
     },
     "bourreau|esprit de glace|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "bourreau|geant|mini p.e.k.k.a": {
         "wins": 1,
@@ -57916,8 +57916,8 @@
     },
     "fut a squelettes|gang de gobelin|mineur": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "electro-sorcier|fut a squelettes|mineur": {
         "wins": 0,
@@ -58761,8 +58761,8 @@
     },
     "electro-esprit|fantome royal|mineur": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "belier de combat|charrette a canon|cheffe des voleuses": {
         "wins": 1,
@@ -59035,14 +59035,14 @@
         "total": 2
     },
     "chevalier d'or|gang de gobelin|gardes": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "artificiere|chevalier d'or|gardes": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "chevalier d'or|gardes|mineur": {
         "wins": 1,
@@ -59065,9 +59065,9 @@
         "total": 1
     },
     "artificiere|gang de gobelin|gardes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "artificiere|gardes|mineur": {
         "wins": 1,
@@ -59445,14 +59445,14 @@
         "total": 1
     },
     "belier de combat|electro-esprit|maitre mineur": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "belier de combat|guerrisseuse armee|maitre mineur": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "armee de squelettes|belier de combat|dragon de l'enfer": {
         "wins": 1,
@@ -60055,9 +60055,9 @@
         "total": 2
     },
     "bucheron|electro-esprit|maitre mineur": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "chevalier d'or|gobelin explosif|guerrisseuse armee": {
         "wins": 1,
@@ -61045,9 +61045,9 @@
         "total": 1
     },
     "artificiere|chevalier d'or|dragon squelettes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "artificiere|bucheron|colis royal": {
         "wins": 1,
@@ -61095,9 +61095,9 @@
         "total": 2
     },
     "artificiere|dragon squelettes|gardes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "artificiere|dragon squelettes|fantome royal": {
         "wins": 2,
@@ -61185,9 +61185,9 @@
         "total": 1
     },
     "fantome royal|gardes|gobelin a lance": {
-        "wins": 4,
+        "wins": 5,
         "losses": 1,
-        "total": 5
+        "total": 6
     },
     "dragon squelettes|fantome royal|gardes": {
         "wins": 1,
@@ -63421,8 +63421,8 @@
     },
     "chauves-souris|phenix|sorciere": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "artificiere|chauves-souris|machine volante": {
         "wins": 1,
@@ -63541,8 +63541,8 @@
     },
     "fut a barbare|phenix|seisme": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a barbare|phenix|sorciere": {
         "wins": 1,
@@ -63770,9 +63770,9 @@
         "total": 1
     },
     "electro-esprit|maitre mineur|poison": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "fut a barbare|maitre mineur|poison": {
         "wins": 1,
@@ -64495,9 +64495,9 @@
         "total": 1
     },
     "dragon squelettes|fut a gobelin|squelettes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "total": 2
+        "total": 3
     },
     "armee de squelettes|geante runique|squelettes": {
         "wins": 1,
@@ -64560,9 +64560,9 @@
         "total": 1
     },
     "dragon squelettes|fut a gobelin|mini p.e.k.k.a": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "armee de squelettes|geante runique|mini p.e.k.k.a": {
         "wins": 1,
@@ -64871,8 +64871,8 @@
     },
     "fut a squelettes|gobelin a lance|maitre mineur": {
         "wins": 3,
-        "losses": 1,
-        "total": 4
+        "losses": 2,
+        "total": 5
     },
     "fut a squelettes|geante runique|maitre mineur": {
         "wins": 1,
@@ -64881,8 +64881,8 @@
     },
     "fut a squelettes|guerrisseuse armee|maitre mineur": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a squelettes|maitre mineur|poison": {
         "wins": 1,
@@ -64896,8 +64896,8 @@
     },
     "fut a squelettes|gobelin a lance|guerrisseuse armee": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a squelettes|gobelin a lance|poison": {
         "wins": 1,
@@ -64961,8 +64961,8 @@
     },
     "gobelin a lance|guerrisseuse armee|maitre mineur": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "gobelin a lance|maitre mineur|poison": {
         "wins": 1,
@@ -65806,8 +65806,8 @@
     },
     "mini p.e.k.k.a|prince tenebreux|roi squelette": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "mini p.e.k.k.a|roi squelette|trois mousquettaires": {
         "wins": 1,
@@ -65831,8 +65831,8 @@
     },
     "esprit de glace|prince tenebreux|roi squelette": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "cabane de gobelin|prince tenebreux|roi squelette": {
         "wins": 1,
@@ -67180,9 +67180,9 @@
         "total": 1
     },
     "arc-x|malediction gobeline|prince": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "arc-x|fantome royal|malediction gobeline": {
         "wins": 1,
@@ -67750,9 +67750,9 @@
         "total": 1
     },
     "electro-esprit|esprit de glace|prince tenebreux": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "gang de gobelin|sorciere|tour de l'enfer": {
         "wins": 1,
@@ -67766,8 +67766,8 @@
     },
     "esprit de glace|sorciere|tour de l'enfer": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "electro-esprit|malediction gobeline|sorciere": {
         "wins": 1,
@@ -68090,9 +68090,9 @@
         "total": 1
     },
     "gang de gobelin|gobelin a lance|maitre mineur": {
-        "wins": 3,
+        "wins": 4,
         "losses": 0,
-        "total": 3
+        "total": 4
     },
     "gang de gobelin|gardes|maitre mineur": {
         "wins": 3,
@@ -68756,8 +68756,8 @@
     },
     "fut a squelettes|maitre mineur|prince tenebreux": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a squelettes|gobelin a lance|sorcier de glace": {
         "wins": 1,
@@ -68815,9 +68815,9 @@
         "total": 1
     },
     "gobelin a lance|maitre mineur|sorcier de glace": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "maitre mineur|sorcier de glace|tour de l'enfer": {
         "wins": 1,
@@ -68851,8 +68851,8 @@
     },
     "gobelin a lance|maitre mineur|prince tenebreux": {
         "wins": 2,
-        "losses": 0,
-        "total": 2
+        "losses": 1,
+        "total": 3
     },
     "electro-esprit|maitre mineur|tour de l'enfer": {
         "wins": 1,
@@ -68875,9 +68875,9 @@
         "total": 1
     },
     "electro-esprit|maitre mineur|prince tenebreux": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "golem|maitre mineur|prince tenebreux": {
         "wins": 1,
@@ -68890,9 +68890,9 @@
         "total": 1
     },
     "electro-esprit|gobelin a lance|sorcier de glace": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "gobelin a lance|golem|sorcier de glace": {
         "wins": 1,
@@ -69505,9 +69505,9 @@
         "total": 1
     },
     "bucheron|fournaise|maitre mineur": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|maitre mineur|miroir": {
         "wins": 1,
@@ -70425,9 +70425,9 @@
         "total": 2
     },
     "fleche|malediction gobeline|prince": {
-        "wins": 3,
+        "wins": 4,
         "losses": 0,
-        "total": 3
+        "total": 4
     },
     "dragon squelettes|fantome royal|malediction gobeline": {
         "wins": 2,
@@ -70530,9 +70530,9 @@
         "total": 1
     },
     "bouliste|esprit de glace|maitre mineur": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "boule de neige|esprit de glace|maitre mineur": {
         "wins": 2,
@@ -71390,9 +71390,9 @@
         "total": 1
     },
     "chevalier d'or|dragon squelettes|esprit de feu": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "chevalier d'or|esprit de feu|mini p.e.k.k.a": {
         "wins": 1,
@@ -71555,14 +71555,14 @@
         "total": 3
     },
     "dragon squelettes|fleche|gang de gobelin": {
-        "wins": 1,
+        "wins": 3,
         "losses": 0,
-        "total": 1
+        "total": 3
     },
     "fleche|gang de gobelin|malediction gobeline": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "archeres|fut a squelettes|golem": {
         "wins": 0,
@@ -72045,9 +72045,9 @@
         "total": 1
     },
     "chevalier d'or|dragon squelettes|fut a gobelin": {
-        "wins": 0,
+        "wins": 2,
         "losses": 1,
-        "total": 1
+        "total": 3
     },
     "chevalier d'or|dragon squelettes|fripons": {
         "wins": 0,
@@ -72410,9 +72410,9 @@
         "total": 1
     },
     "buche|fleche|ronin": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "buche|ronin|sorciere": {
         "wins": 0,
@@ -72551,8 +72551,8 @@
     },
     "esprit de glace|gargouille|malediction gobeline": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "belier de combat|esprit de glace|gargouille": {
         "wins": 1,
@@ -72625,14 +72625,14 @@
         "total": 1
     },
     "boule de feu|golem d'elixir|sorcier de glace": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "gobelin a lance|golem d'elixir|sorcier de glace": {
         "wins": 2,
         "losses": 0,
         "total": 2
+    },
+    "gobelin a lance|golem d'elixir|sorcier de glace": {
+        "wins": 3,
+        "losses": 0,
+        "total": 3
     },
     "cabane de barbares|golem d'elixir|sorcier de glace": {
         "wins": 1,
@@ -72680,14 +72680,14 @@
         "total": 1
     },
     "maitre mineur|mini p.e.k.k.a|sorcier de glace": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "gang de gobelin|maitre mineur|sorcier de glace": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "boule de feu|gobelin a lance|maitre mineur": {
         "wins": 1,
@@ -72715,9 +72715,9 @@
         "total": 1
     },
     "gobelin a lance|maitre mineur|mini p.e.k.k.a": {
-        "wins": 3,
+        "wins": 4,
         "losses": 0,
-        "total": 3
+        "total": 4
     },
     "cabane de barbares|gang de gobelin|maitre mineur": {
         "wins": 1,
@@ -72725,14 +72725,14 @@
         "total": 1
     },
     "gang de gobelin|maitre mineur|mini p.e.k.k.a": {
+        "wins": 3,
+        "losses": 0,
+        "total": 3
+    },
+    "boule de feu|gobelin a lance|sorcier de glace": {
         "wins": 2,
         "losses": 0,
         "total": 2
-    },
-    "boule de feu|gobelin a lance|sorcier de glace": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
     },
     "boule de feu|cabane de barbares|sorcier de glace": {
         "wins": 1,
@@ -72755,14 +72755,14 @@
         "total": 1
     },
     "gobelin a lance|mini p.e.k.k.a|sorcier de glace": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "gang de gobelin|gobelin a lance|sorcier de glace": {
         "wins": 2,
         "losses": 0,
         "total": 2
+    },
+    "gang de gobelin|gobelin a lance|sorcier de glace": {
+        "wins": 3,
+        "losses": 0,
+        "total": 3
     },
     "cabane de barbares|mini p.e.k.k.a|sorcier de glace": {
         "wins": 1,
@@ -72775,9 +72775,9 @@
         "total": 1
     },
     "gang de gobelin|mini p.e.k.k.a|sorcier de glace": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "boule de feu|cabane de barbares|mini p.e.k.k.a": {
         "wins": 1,
@@ -72990,9 +72990,9 @@
         "total": 1
     },
     "gang de gobelin|gobelin a sarbacane|mini p.e.k.k.a": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "esprit de glace|fripons|gobelin a sarbacane": {
         "wins": 1,
@@ -73275,9 +73275,9 @@
         "total": 1
     },
     "fut a gobelin|sorciere|squelettes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "barbares d'elite|fut a barbare|mousquetaire": {
         "wins": 0,
@@ -73645,9 +73645,9 @@
         "total": 1
     },
     "gardes|geant|squelettes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "geant|gobelin a lance|ronces": {
         "wins": 1,
@@ -74400,9 +74400,9 @@
         "total": 1
     },
     "electro-esprit|mega chevalier|tour a bombe": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "cochon royaux|electro-esprit|zappy": {
         "wins": 1,
@@ -74531,8 +74531,8 @@
     },
     "berserker|chevalier|fournaise": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "chevalier|electro-geant|fournaise": {
         "wins": 1,
@@ -74541,8 +74541,8 @@
     },
     "archeres|chevalier|fournaise": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "berserker|chevalier|electro-geant": {
         "wins": 1,
@@ -74561,8 +74561,8 @@
     },
     "archeres|berserker|chevalier": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "chevalier|electro-esprit|electro-geant": {
         "wins": 1,
@@ -74601,8 +74601,8 @@
     },
     "archeres|berserker|fournaise": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "electro-esprit|electro-geant|fournaise": {
         "wins": 1,
@@ -75780,9 +75780,9 @@
         "total": 1
     },
     "buisson suspicieux|gang de gobelin|gardes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buisson suspicieux|fantome royal|gardes": {
         "wins": 1,
@@ -76116,13 +76116,13 @@
     },
     "ballon|esprit de glace|sorciere": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "ballon|esprit de glace|squelettes": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "ballon|gang de gobelin|mini p.e.k.k.a": {
         "wins": 1,
@@ -76340,9 +76340,9 @@
         "total": 1
     },
     "esprit de glace|fleche|guerrisseuse armee": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "esprit de glace|gargouille|guerrisseuse armee": {
         "wins": 0,
@@ -77431,13 +77431,13 @@
     },
     "bebe dragon|belier de combat|gobelin a lance": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "berserker|fleche|fut a gobelin": {
-        "wins": 1,
         "losses": 1,
         "total": 2
+    },
+    "berserker|fleche|fut a gobelin": {
+        "wins": 2,
+        "losses": 1,
+        "total": 3
     },
     "berserker|fut a gobelin|tour a bombe": {
         "wins": 1,
@@ -77465,9 +77465,9 @@
         "total": 1
     },
     "berserker|fleche|gobelin a lance": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "archeres|berserker|tour a bombe": {
         "wins": 1,
@@ -77531,8 +77531,8 @@
     },
     "bebe dragon|fleche|gobelin a lance": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "archeres|bebe dragon|tour a bombe": {
         "wins": 1,
@@ -77835,9 +77835,9 @@
         "total": 1
     },
     "electro-esprit|gobelin a lance|recrues royales": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "arc-x|berserker|squelettes": {
         "wins": 0,
@@ -78511,23 +78511,23 @@
     },
     "bourreau|esprit de glace|golem": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "boule de neige|bourreau|golem": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "boule de neige|bourreau|esprit de glace": {
         "wins": 1,
         "losses": 1,
         "total": 2
     },
+    "boule de neige|bourreau|esprit de glace": {
+        "wins": 1,
+        "losses": 2,
+        "total": 3
+    },
     "boule de neige|esprit de glace|golem": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "barbares|berserker|prince tenebreux": {
         "wins": 0,
@@ -78736,8 +78736,8 @@
     },
     "archeres|berserker|mini p.e.k.k.a": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "archeres|cage gobeline|clonage": {
         "wins": 1,
@@ -79500,29 +79500,29 @@
         "total": 1
     },
     "fantome royal|gardes|machine volante": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "fantome royal|gang de gobelin|machine volante": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "fantome royal|gobelin a lance|machine volante": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "gang de gobelin|gardes|machine volante": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "gang de gobelin|gobelin a lance|machine volante": {
         "wins": 2,
         "losses": 0,
         "total": 2
+    },
+    "fantome royal|gang de gobelin|machine volante": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2
+    },
+    "fantome royal|gobelin a lance|machine volante": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2
+    },
+    "gang de gobelin|gardes|machine volante": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2
+    },
+    "gang de gobelin|gobelin a lance|machine volante": {
+        "wins": 3,
+        "losses": 0,
+        "total": 3
     },
     "electrocution|pierre tombale|sorcier": {
         "wins": 1,
@@ -79695,19 +79695,19 @@
         "total": 1
     },
     "fleche|gang de gobelin|gobelin a lance": {
+        "wins": 5,
+        "losses": 0,
+        "total": 5
+    },
+    "fleche|gang de gobelin|gardes": {
+        "wins": 3,
+        "losses": 0,
+        "total": 3
+    },
+    "fleche|gardes|gobelin a lance": {
         "wins": 2,
         "losses": 0,
         "total": 2
-    },
-    "fleche|gang de gobelin|gardes": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
-    },
-    "fleche|gardes|gobelin a lance": {
-        "wins": 1,
-        "losses": 0,
-        "total": 1
     },
     "boule de neige|fleche|gobelin a lance": {
         "wins": 1,
@@ -79871,8 +79871,8 @@
     },
     "esprit de glace|fut a barbare|gargouille": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "belier de combat|fripons|tour a bombe": {
         "wins": 0,
@@ -80286,8 +80286,8 @@
     },
     "esprit de glace|phenix|ronin": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "esprit de glace|miroir|ronin": {
         "wins": 1,
@@ -80715,9 +80715,9 @@
         "total": 1
     },
     "bucheron|cimetiere|esprit de glace": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "cimetiere|esprit de glace|fut a squelettes": {
         "wins": 1,
@@ -80826,8 +80826,8 @@
     },
     "gargouille geante|ronces|squelettes": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "cage gobeline|gargouille geante|squelettes": {
         "wins": 0,
@@ -81316,8 +81316,8 @@
     },
     "bebe dragon|gobelin a lance|maitre mineur": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "bebe dragon|chauves-souris|mini p.e.k.k.a": {
         "wins": 1,
@@ -81375,9 +81375,9 @@
         "total": 2
     },
     "gobelin a sarbacane|maitre mineur|mini p.e.k.k.a": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "fantome royal|maitre mineur|mini p.e.k.k.a": {
         "wins": 1,
@@ -81395,9 +81395,9 @@
         "total": 1
     },
     "gobelin a lance|gobelin a sarbacane|maitre mineur": {
-        "wins": 2,
+        "wins": 3,
         "losses": 0,
-        "total": 2
+        "total": 3
     },
     "boule de neige|fantome royal|maitre mineur": {
         "wins": 1,
@@ -81561,8 +81561,8 @@
     },
     "berserker|chevalier|geant": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "cabane de barbares|chevalier|tour de l'enfer": {
         "wins": 1,
@@ -83480,9 +83480,9 @@
         "total": 1
     },
     "electro-esprit|gargouille|gobelin a lance": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "electro-dragon|mousquetaire|princesse": {
         "wins": 0,
@@ -84965,9 +84965,9 @@
         "total": 1
     },
     "artificiere|dragon squelettes|geant": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "artificiere|dragon squelettes|gargouille geante": {
         "wins": 1,
@@ -87391,8 +87391,8 @@
     },
     "chauves-souris|gobelins|tour de l'enfer": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "chauves-souris|pierre tombale|prince tenebreux": {
         "wins": 1,
@@ -88576,8 +88576,8 @@
     },
     "esprit de glace|gobelins|sorciere": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "esprit de glace|sorciere|voleuse": {
         "wins": 1,
@@ -89630,14 +89630,14 @@
         "total": 1
     },
     "maitre mineur|reine des archers|sorcier de glace": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fleche|maitre mineur|reine des archers": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fut a gobelin|maitre mineur|reine des archers": {
         "wins": 1,
@@ -89655,9 +89655,9 @@
         "total": 1
     },
     "fleche|maitre mineur|sorcier de glace": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fut a gobelin|maitre mineur|sorcier de glace": {
         "wins": 1,
@@ -89681,8 +89681,8 @@
     },
     "fleche|maitre mineur|prince tenebreux": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a gobelin|maitre mineur|pierre tombale": {
         "wins": 1,
@@ -89695,9 +89695,9 @@
         "total": 1
     },
     "fleche|reine des archers|sorcier de glace": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fut a gobelin|reine des archers|sorcier de glace": {
         "wins": 1,
@@ -90690,9 +90690,9 @@
         "total": 1
     },
     "cochon royaux|gang de gobelin|gardes": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "cochon royaux|electro-esprit|tornade": {
         "wins": 1,
@@ -91521,8 +91521,8 @@
     },
     "bebe dragon|fut a squelettes|gobelin a lance": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "bebe dragon|fut a squelettes|gargouille": {
         "wins": 1,
@@ -95365,9 +95365,9 @@
         "total": 1
     },
     "electro-esprit|gargouille|sorcier de glace": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "chevaucheur de cochon|electro-esprit|sorcier de glace": {
         "wins": 0,
@@ -95850,9 +95850,9 @@
         "total": 1
     },
     "cochon royaux|electro-sorcier|machine volante": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "electro-sorcier|machine volante|sapeurs": {
         "wins": 1,
@@ -95865,9 +95865,9 @@
         "total": 1
     },
     "electro-sorcier|fleche|machine volante": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "cochon royaux|electro-sorcier|sapeurs": {
         "wins": 1,
@@ -95880,9 +95880,9 @@
         "total": 1
     },
     "cochon royaux|electro-sorcier|fleche": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|electro-sorcier|sapeurs": {
         "wins": 1,
@@ -95955,9 +95955,9 @@
         "total": 1
     },
     "cochon royaux|fleche|machine volante": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "buche|machine volante|sapeurs": {
         "wins": 1,
@@ -96771,8 +96771,8 @@
     },
     "barbares d'elite|chevalier d'or|sapeurs": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "barbares d'elite|chevalier d'or|squelette geant": {
         "wins": 1,
@@ -96981,8 +96981,8 @@
     },
     "sapeurs|squelette geant|voleuse": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "bucheron|sapeurs|voleuse": {
         "wins": 1,
@@ -97546,8 +97546,8 @@
     },
     "archeres|fournaise|voleuse": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "archeres|barbares|fournaise": {
         "wins": 1,
@@ -98241,8 +98241,8 @@
     },
     "esprit de glace|fut a barbare|pierre tombale": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "esprit de glace|pierre tombale|zappy": {
         "wins": 1,
@@ -98290,9 +98290,9 @@
         "total": 1
     },
     "esprit de glace|fleche|gang de gobelin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "esprit de glace|golem|zappy": {
         "wins": 1,
@@ -98880,9 +98880,9 @@
         "total": 1
     },
     "fut a gobelin|gang de gobelin|gobelin a lance": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "electrocuteur|fut a gobelin|prince tenebreux": {
         "wins": 1,
@@ -99806,8 +99806,8 @@
     },
     "guerrisseuse armee|princesse|sapeurs": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "electrocuteur|princesse|sapeurs": {
         "wins": 0,
@@ -100101,8 +100101,8 @@
     },
     "chevalier d'or|esprit de guerison|reine des archers": {
         "wins": 0,
-        "losses": 1,
-        "total": 1
+        "losses": 2,
+        "total": 2
     },
     "chevalier d'or|gobelin a lance|reine des archers": {
         "wins": 0,
@@ -100150,9 +100150,9 @@
         "total": 1
     },
     "gang de gobelin|gobelin a lance|reine des archers": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "esprit de guerison|gobelin a lance|reine des archers": {
         "wins": 0,
@@ -100365,14 +100365,14 @@
         "total": 1
     },
     "fleche|gobelin a lance|mini p.e.k.k.a": {
-        "wins": 1,
+        "wins": 3,
         "losses": 0,
-        "total": 1
+        "total": 3
     },
     "fleche|fut a gobelin|mini p.e.k.k.a": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "electrocution|extracteur d elixir|ronin": {
         "wins": 1,
@@ -100756,8 +100756,8 @@
     },
     "bourreau|esprit de glace|roi squelette": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "bourreau|roi squelette|squelettes": {
         "wins": 1,
@@ -101816,8 +101816,8 @@
     },
     "fournaise|geant|sorcier de glace": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "cabane de barbares|geant|sorcier de glace": {
         "wins": 1,
@@ -102666,8 +102666,8 @@
     },
     "esprit de glace|malediction gobeline|ronin": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "esprit de glace|prince|ronin": {
         "wins": 1,
@@ -102680,14 +102680,14 @@
         "total": 1
     },
     "fleche|malediction gobeline|ronin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fleche|prince|ronin": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fantome royal|fleche|ronin": {
         "wins": 1,
@@ -102820,9 +102820,9 @@
         "total": 1
     },
     "gargouille|gobelin a lance|sorcier de glace": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "total": 1
+        "total": 2
     },
     "gargouille|prince tenebreux|sorcier de glace": {
         "wins": 0,
@@ -103715,9 +103715,9 @@
         "total": 1
     },
     "electro-esprit|gobelin a sarbacane|maitre mineur": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fut a squelettes|gobelin a sarbacane|maitre mineur": {
         "wins": 1,
@@ -103730,9 +103730,9 @@
         "total": 1
     },
     "belier de combat|gobelin a sarbacane|maitre mineur": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "gobelin a sarbacane|golem d'elixir|mini p.e.k.k.a": {
         "wins": 1,
@@ -103750,9 +103750,9 @@
         "total": 1
     },
     "belier de combat|electro-esprit|gobelin a sarbacane": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "fut a squelettes|gobelin a lance|gobelin a sarbacane": {
         "wins": 1,
@@ -103796,8 +103796,8 @@
     },
     "belier de combat|gobelin a lance|maitre mineur": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "fut a squelettes|golem d'elixir|maitre mineur": {
         "wins": 1,
@@ -103806,8 +103806,8 @@
     },
     "belier de combat|fut a squelettes|maitre mineur": {
         "wins": 1,
-        "losses": 0,
-        "total": 1
+        "losses": 1,
+        "total": 2
     },
     "belier de combat|golem d'elixir|maitre mineur": {
         "wins": 1,
@@ -103830,9 +103830,9 @@
         "total": 1
     },
     "electro-esprit|gobelin a lance|golem d'elixir": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "total": 1
+        "total": 2
     },
     "belier de combat|electro-esprit|golem d'elixir": {
         "wins": 1,
@@ -104360,11 +104360,4001 @@
         "total": 1
     },
     "belier de combat|electro-esprit|imperatrice spirituelle": {
+        "wins": 1,
+        "losses": 1,
+        "total": 2
+    },
+    "electro-esprit|fournaise|imperatrice spirituelle": {
         "wins": 0,
         "losses": 1,
         "total": 1
     },
-    "electro-esprit|fournaise|imperatrice spirituelle": {
+    "gobelin a sarbacane|maitre mineur|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|gobelin a sarbacane|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gobelin a sarbacane|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a lance|gobelin a sarbacane|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|mini p.e.k.k.a|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|maitre mineur|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|gobelin a sarbacane|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gobelin a sarbacane|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|gobelin a sarbacane|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gobelin a sarbacane|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a lance|gobelin a sarbacane|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|mini p.e.k.k.a|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gang de gobelin|gobelin a sarbacane": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gobelin a lance|gobelin a sarbacane": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gobelin a sarbacane|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|maitre mineur|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a lance|maitre mineur|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "maitre mineur|mini p.e.k.k.a|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|reine des archers|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a lance|reine des archers|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mini p.e.k.k.a|reine des archers|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gobelin a lance|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|mini p.e.k.k.a|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a lance|mini p.e.k.k.a|reine des archers": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gang de gobelin|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gobelin a lance|maitre mineur": {
+        "wins": 1,
+        "losses": 1,
+        "total": 2
+    },
+    "fleche|maitre mineur|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gang de gobelin|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gobelin a lance|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|electro-dragon|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|electro-dragon|esprit de guerison": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|electro-dragon|miroir": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|electro-dragon|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|chevalier d'or|electro-dragon": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|electro-dragon|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|esprit de guerison|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|miroir|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|reine des archers|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|electro-dragon|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|pecheur|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|esprit de guerison|miroir": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|esprit de guerison|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|electro-dragon|esprit de guerison": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|esprit de guerison|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|miroir|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|electro-dragon|miroir": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|miroir|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|electro-dragon|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-dragon|pecheur|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|electro-dragon|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|miroir|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|reine des archers|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|chevalier d'or|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|pecheur|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|esprit de guerison|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|chevalier d'or|esprit de guerison": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|esprit de guerison|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|miroir|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|miroir|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier d'or|pecheur|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|chevalier d'or|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de guerison|miroir|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de guerison|reine des archers|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|esprit de guerison|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de guerison|pecheur|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "miroir|reine des archers|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|miroir|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "miroir|pecheur|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|reine des archers|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "pecheur|reine des archers|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|pecheur|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de guerison|miroir|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|esprit de guerison|miroir": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de guerison|miroir|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|esprit de guerison|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de guerison|pecheur|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|esprit de guerison|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|miroir|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "miroir|pecheur|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|miroir|pecheur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "barbares d'elite|pecheur|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "geant|mini p.e.k.k.a|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|mini p.e.k.k.a|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|mini p.e.k.k.a|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mini p.e.k.k.a|sorciere|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mega chevalier|mini p.e.k.k.a|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mini p.e.k.k.a|squelettes|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|geant|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|geant|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "geant|sorciere|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "geant|mega chevalier|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "geant|squelettes|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|esprit de guerison|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|sorciere|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|mega chevalier|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|squelettes|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|mega chevalier|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mega chevalier|sorciere|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mega chevalier|squelettes|valkyrie": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|geant|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|geant|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "geant|mega chevalier|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|mini p.e.k.k.a|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|mega chevalier|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|mini p.e.k.k.a|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|mega chevalier|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mega chevalier|mini p.e.k.k.a|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mega chevalier|mini p.e.k.k.a|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|esprit de guerison|geant": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|geant|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|geant|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|geant|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|geant|sorciere": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2
+    },
+    "dragon squelettes|geant|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|geant|squelettes": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2
+    },
+    "geant|mega chevalier|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "geant|mega chevalier|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|esprit de guerison|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|esprit de guerison|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|esprit de guerison|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|mega chevalier|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|sorciere|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de guerison|mega chevalier|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|mega chevalier|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|mega chevalier|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mega chevalier|sorciere|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "archeres|berserker|geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|berserker|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|berserker|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|geant|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|geant|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|chevalier|geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|mini p.e.k.k.a|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|sorcier de glace|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|chevalier|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|fournaise|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|mini p.e.k.k.a|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archeres|chevalier|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|geant|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|fournaise|geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|geant|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|geant|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|fournaise|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|mini p.e.k.k.a|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|sorcier de glace|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|chevalier|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|fournaise|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|fournaise|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|mini p.e.k.k.a|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|chevalier|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|chevalier|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fournaise|geant|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "geant|mini p.e.k.k.a|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "geant|sorcier de glace|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|geant|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|fournaise|geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "geant|mini p.e.k.k.a|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|geant|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|geant|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fournaise|sorcier de glace|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|fournaise|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "mini p.e.k.k.a|sorcier de glace|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|mini p.e.k.k.a|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|sorcier de glace|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fournaise|mini p.e.k.k.a|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|fournaise|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|fournaise|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chevalier|mini p.e.k.k.a|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "artificiere|chevalier d'or|geant": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|gardes|geant": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|gang de gobelin|geant": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|geant|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|dragon squelettes|geant": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|geant|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "artificiere|gardes|geant": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "artificiere|gang de gobelin|geant": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "artificiere|geant|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "artificiere|geant|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|gardes|geant": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gardes|geant|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|gardes|geant": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|geant|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "artificiere|chevalier d'or|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|gardes|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|sorciere|squelettes": {
+        "wins": 2,
+        "losses": 0,
+        "total": 2
+    },
+    "artificiere|gardes|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "artificiere|gardes|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "artificiere|gang de gobelin|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|gardes|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|maitre mineur|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|imperatrice spirituelle|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|maitre mineur|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|maitre mineur|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|gobelin a sarbacane|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|gobelin a sarbacane|imperatrice spirituelle": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|gobelin a sarbacane|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|gobelin a sarbacane|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|gobelin a sarbacane|imperatrice spirituelle": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|gobelin a sarbacane|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|gobelin a sarbacane|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|imperatrice spirituelle|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|mega chevalier|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|poison|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|imperatrice spirituelle|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|imperatrice spirituelle|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a sarbacane|mega chevalier|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|maitre mineur|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|imperatrice spirituelle|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|maitre mineur|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|maitre mineur|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|imperatrice spirituelle|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|maitre mineur|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|maitre mineur|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "imperatrice spirituelle|maitre mineur|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "maitre mineur|mega chevalier|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "maitre mineur|poison|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "imperatrice spirituelle|maitre mineur|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "imperatrice spirituelle|maitre mineur|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "maitre mineur|mega chevalier|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|electro-esprit|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|imperatrice spirituelle|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|mega chevalier|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|imperatrice spirituelle|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|imperatrice spirituelle|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "belier de combat|mega chevalier|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|imperatrice spirituelle|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|mega chevalier|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|imperatrice spirituelle|mega chevalier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|imperatrice spirituelle|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "imperatrice spirituelle|mega chevalier|poison": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "imperatrice spirituelle|poison|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mega chevalier|poison|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "imperatrice spirituelle|mega chevalier|tour a bombe": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|buisson suspicieux|esprit de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|esprit de glace|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|dragon squelettes|esprit de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|esprit de glace|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|esprit de glace|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|esprit de glace|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|esprit de glace|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|dragon squelettes|esprit de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de glace|gardes|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|esprit de glace|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|fleche|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|dragon squelettes|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|buisson suspicieux|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|buisson suspicieux|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|buisson suspicieux|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|buisson suspicieux|dragon squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|dragon squelettes|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|gardes|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|dragon squelettes|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|dragon squelettes|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|fleche|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|gang de gobelin|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|dragon squelettes|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|gardes|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|gang de gobelin|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|fleche|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|fleche|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|dragon squelettes|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|gardes|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|dragon squelettes|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buisson suspicieux|dragon squelettes|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gardes|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|fleche|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|fleche|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|gardes|guerrisseuse armee": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|bucheron|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bucheron|cimetiere|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bucheron|maitre mineur|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bucheron|esprit de glace|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|bucheron|cimetiere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|bucheron|fournaise": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|bucheron|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|bucheron|esprit de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|bucheron|electro-esprit": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bucheron|cimetiere|fournaise": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bucheron|esprit de glace|fournaise": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bucheron|electro-esprit|esprit de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|cimetiere|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|fournaise|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|maitre mineur|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|electro-esprit|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|fournaise|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|maitre mineur|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|esprit de glace|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|electro-esprit|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fournaise|maitre mineur|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de glace|fournaise|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|fournaise|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de glace|maitre mineur|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|esprit de glace|maitre mineur": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|cimetiere|fournaise": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|cimetiere|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|cimetiere|esprit de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|cimetiere|electro-esprit": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|fournaise|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|esprit de glace|fournaise": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|electro-esprit|fournaise": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|esprit de glace|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "bouliste|electro-esprit|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|fournaise|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|esprit de glace|fournaise": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|electro-esprit|fournaise": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|esprit de glace|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|electro-esprit|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cimetiere|electro-esprit|esprit de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de glace|fournaise|prince tenebreux": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|mortier|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|malediction gobeline|mortier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fripons|mortier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|gargouille|mortier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|fripons|mortier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mortier|ronin|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "malediction gobeline|mortier|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|mortier|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gargouille|mortier|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "malediction gobeline|mortier|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|mortier|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|malediction gobeline|mortier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|gargouille|mortier": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|electro-sorcier|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|electro-sorcier|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|electro-sorcier|fripons": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|electro-sorcier|gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|ronin|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|malediction gobeline|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fripons|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|gargouille|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|malediction gobeline|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fripons|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|gargouille|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fripons|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|gargouille|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fripons|gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|ronin|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|malediction gobeline|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|fripons|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|gargouille|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|malediction gobeline|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|fripons|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|fripons|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de neige|fripons|gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "malediction gobeline|ronin|seisme": {
+        "wins": 1,
+        "losses": 1,
+        "total": 2
+    },
+    "fripons|ronin|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gargouille|ronin|seisme": {
+        "wins": 1,
+        "losses": 1,
+        "total": 2
+    },
+    "fripons|malediction gobeline|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gargouille|malediction gobeline|seisme": {
+        "wins": 1,
+        "losses": 1,
+        "total": 2
+    },
+    "fripons|gargouille|seisme": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|malediction gobeline|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gargouille|malediction gobeline|ronin": {
+        "wins": 1,
+        "losses": 1,
+        "total": 2
+    },
+    "fripons|gargouille|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|gargouille|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|golem de glace|prince": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|fleche|golem de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|golem de glace|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buche|fleche|golem de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gang de gobelin|golem de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|golem de glace|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|fleche|prince": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buche|fleche|prince": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gang de gobelin|prince": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|fleche|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|buche|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|fleche|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|fleche|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gang de gobelin|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|golem de glace|prince": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|golem de glace|prince": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|golem de glace|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|buche|golem de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|gang de gobelin|golem de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|golem de glace|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|golem de glace|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "buche|gang de gobelin|golem de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|golem de glace|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|prince|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|buche|prince": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|gang de gobelin|prince": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|prince|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|malediction gobeline|prince": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|buche|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|gang de gobelin|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|malediction gobeline|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|buche|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "arc-x|gang de gobelin|malediction gobeline": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gang de gobelin|malediction gobeline|ronin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de glace|pierre tombale|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|malediction gobeline|pierre tombale": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|phenix|pierre tombale": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|fut a barbare|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|fut a barbare|malediction gobeline": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|fut a barbare|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|fut a barbare|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|gargouille|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|malediction gobeline|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|phenix|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|ronin|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|gargouille|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|gargouille|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|malediction gobeline|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|pierre tombale|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|gargouille|pierre tombale": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|malediction gobeline|pierre tombale": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|phenix|pierre tombale": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|pierre tombale|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille|pierre tombale|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|pierre tombale|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "phenix|pierre tombale|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "pierre tombale|ronin|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille|malediction gobeline|pierre tombale": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille|phenix|pierre tombale": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|phenix|pierre tombale": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|pierre tombale|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "phenix|pierre tombale|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|gargouille|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|malediction gobeline|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|ronin|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|gargouille|malediction gobeline": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|gargouille|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|gargouille|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|malediction gobeline|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|malediction gobeline|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a barbare|phenix|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille|phenix|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|phenix|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "phenix|ronin|seisme": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille|malediction gobeline|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille|phenix|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|phenix|ronin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bebe dragon|belier de combat|maitre mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bebe dragon|guerrisseuse armee|maitre mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bebe dragon|fleche|maitre mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bebe dragon|maitre mineur|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bebe dragon|fut a squelettes|maitre mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bebe dragon|fut a squelettes|guerrisseuse armee": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bebe dragon|fleche|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bebe dragon|fut a squelettes|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "belier de combat|fleche|maitre mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "belier de combat|maitre mineur|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fleche|guerrisseuse armee|maitre mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|maitre mineur|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fleche|fut a squelettes|maitre mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "belier de combat|guerrisseuse armee|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "belier de combat|fut a squelettes|guerrisseuse armee": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "belier de combat|gobelin a lance|guerrisseuse armee": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "belier de combat|fleche|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fleche|guerrisseuse armee|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fleche|gobelin a lance|guerrisseuse armee": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fut a squelettes|guerrisseuse armee|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "berserker|chevalier d'or|fut a gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|fut a gobelin|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "berserker|dragon squelettes|fut a gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|fut a gobelin|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fut a gobelin|gang de gobelin|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|fut a gobelin|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|fleche|fut a gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|fut a gobelin|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "berserker|chevalier d'or|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "berserker|chevalier d'or|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|fleche|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|fleche|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|dragon squelettes|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "berserker|fleche|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "berserker|fleche|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "berserker|dragon squelettes|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "berserker|dragon squelettes|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|fleche|mini p.e.k.k.a": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|fleche|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "reine des archers|sorcier de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|reine des archers|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "reine des archers|ronces|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|reine des archers|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille geante|reine des archers|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem de glace|reine des archers|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|sorcier de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ronces|sorcier de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|sorcier de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille geante|sorcier de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem de glace|sorcier de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|ronces|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|fripons|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|gargouille geante|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|golem de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem de glace|ronces|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|gargouille geante|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|golem de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille geante|golem de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|reine des archers|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "reine des archers|ronces|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|reine des archers|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille geante|reine des archers|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem de glace|reine des archers|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|reine des archers|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|fripons|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|gargouille geante|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|golem de glace|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|reine des archers|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille geante|reine des archers|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem de glace|reine des archers|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|gargouille geante|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|golem de glace|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille geante|golem de glace|reine des archers": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|ronces|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|fripons|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|gargouille geante|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|golem de glace|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|ronces|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille geante|ronces|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem de glace|ronces|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|gargouille geante|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|golem de glace|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille geante|golem de glace|sorcier de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|fripons|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|gargouille geante|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|golem de glace|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|fripons|gargouille geante": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|fripons|golem de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fripons|gargouille geante|golem de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|gargouille geante|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|golem de glace|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gargouille geante|golem de glace|ronces": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "buche|gargouille geante|golem de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem d'elixir|recrues royales|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a lance|recrues royales|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|recrues royales|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|recrues royales|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|recrues royales|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gargouille|recrues royales|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gobelin a lance|golem d'elixir|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|golem d'elixir|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|golem d'elixir|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|golem d'elixir|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gargouille|golem d'elixir|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|gobelin a lance|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|gobelin a lance|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gargouille|gobelin a lance|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|fripons|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|fripons|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|gargouille|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|electro-esprit|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|gargouille|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|gargouille|recrues royales": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|golem d'elixir|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|golem d'elixir|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gargouille|golem d'elixir|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|gobelin a lance|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|fripons|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|fripons|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|gargouille|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|electro-esprit|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|gargouille|sorcier de glace": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|gobelin a lance|golem d'elixir": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "gargouille|gobelin a lance|golem d'elixir": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|fripons|golem d'elixir": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|fripons|golem d'elixir": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|gargouille|golem d'elixir": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|electro-esprit|golem d'elixir": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|gargouille|golem d'elixir": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|gargouille|golem d'elixir": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|fripons|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fripons|gargouille|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|electro-esprit|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|gargouille|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|electro-esprit|fripons": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-esprit|fripons|gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|fripons|gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "boule de feu|electro-esprit|gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|chevalier d'or|fut a gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|dragon squelettes|fut a gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|esprit de feu|fut a gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|fut a gobelin|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|fut a gobelin|mega gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|fut a gobelin|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|esprit de feu|fut a gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|fut a gobelin|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|esprit de feu|fut a gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|fut a gobelin|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|fut a gobelin|mega gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de feu|fut a gobelin|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de feu|fut a gobelin|mega gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de feu|fut a gobelin|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fut a gobelin|mega gargouille|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fut a gobelin|mega gargouille|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|chevalier d'or|esprit de feu": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|chevalier d'or|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|chevalier d'or|mega gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|chevalier d'or|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|dragon squelettes|esprit de feu": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|dragon squelettes|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|dragon squelettes|mega gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|dragon squelettes|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|esprit de feu|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|esprit de feu|mega gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|esprit de feu|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|mega gargouille|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|sorciere|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cheffe des voleuses|mega gargouille|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|esprit de feu|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|esprit de feu|mega gargouille": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|esprit de feu|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "chevalier d'or|mega gargouille|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|esprit de feu|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "dragon squelettes|esprit de feu|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de feu|mega gargouille|sorciere": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de feu|sorciere|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de feu|mega gargouille|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "mega gargouille|sorciere|squelettes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "molosse de lave|princesse|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "molosse de lave|sapeurs|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "molosse de lave|sapeurs|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|molosse de lave|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|molosse de lave|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|molosse de lave|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "princesse|sapeurs|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "princesse|sapeurs|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|princesse|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|princesse|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|sapeurs|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|sapeurs|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|sapeurs|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|sapeurs|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|sapeurs|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|sapeurs|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|malediction gobeline|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|malediction gobeline|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|guerrisseuse armee|sapeurs": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "molosse de lave|princesse|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "molosse de lave|princesse|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|molosse de lave|princesse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|molosse de lave|princesse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|molosse de lave|princesse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "molosse de lave|squelette geant|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|molosse de lave|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|molosse de lave|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|molosse de lave|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|molosse de lave|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|molosse de lave|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|molosse de lave|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|malediction gobeline|molosse de lave": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|malediction gobeline|molosse de lave": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|guerrisseuse armee|molosse de lave": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "princesse|squelette geant|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|princesse|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|princesse|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|princesse|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|princesse|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|princesse|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|princesse|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|malediction gobeline|princesse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|malediction gobeline|princesse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|guerrisseuse armee|princesse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "malediction gobeline|squelette geant|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|squelette geant|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|squelette geant|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|malediction gobeline|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|malediction gobeline|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|guerrisseuse armee|squelette geant": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|malediction gobeline|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "guerrisseuse armee|malediction gobeline|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|guerrisseuse armee|voleuse": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|guerrisseuse armee|malediction gobeline": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|gobelins|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gobelins|phenix|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|gobelins|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gobelins|squelettes|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|gobelins|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|phenix|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|esprit de glace|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|squelettes|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|phenix|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "phenix|sorciere|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "phenix|squelettes|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|phenix|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|chauves-souris|squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "sorciere|squelettes|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|gobelins|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|esprit de glace|gobelins": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|gobelins|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|esprit de glace|gobelins": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|gobelins|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gobelins|phenix|sorciere": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gobelins|phenix|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|gobelins|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|gobelins|sorciere": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|chauves-souris|gobelins": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "gobelins|sorciere|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|gobelins|sorciere": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|gobelins|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|esprit de glace|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|phenix|sorciere": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|phenix|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|esprit de glace|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|esprit de glace|sorciere": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|esprit de glace|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|chauves-souris|esprit de glace": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|esprit de glace|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|phenix|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|chauves-souris|phenix": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "phenix|sorciere|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|phenix|sorciere": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|phenix|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "chauves-souris|sorciere|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|chauves-souris|sorciere": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|chauves-souris|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "ballon|sorciere|tour de l'enfer": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "cochon royaux|electro-sorcier|fantome royal": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fantome royal|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fantome royal|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fantome royal|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|fantome royal|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|fantome royal|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|fantome royal|fleche": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|fantome royal|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|fantome royal|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fantome royal|fleche|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fantome royal|fleche|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fantome royal|fleche|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fantome royal|fleche|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|electro-sorcier|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|electro-sorcier|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|electro-sorcier|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|gardes|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fleche|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|gardes|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|gobelin a lance|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|gang de gobelin|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "electro-sorcier|fleche|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|fleche|gardes": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|gang de gobelin|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|fleche|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|fleche|gang de gobelin": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "cochon royaux|gang de gobelin|gobelin a lance": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gardes|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gobelin a lance|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "fleche|gang de gobelin|machine volante": {
+        "wins": 1,
+        "losses": 0,
+        "total": 1
+    },
+    "esprit de glace|golem|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|mousquetaire|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|golem|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|mini p.e.k.k.a|mousquetaire": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|golem|mousquetaire": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|golem|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|esprit de glace|mousquetaire": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "esprit de glace|mousquetaire|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|esprit de glace|mousquetaire": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|esprit de glace|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem|mini p.e.k.k.a|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "mini p.e.k.k.a|mousquetaire|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|mini p.e.k.k.a|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|golem|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem|mousquetaire|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem|prince tenebreux|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|golem|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|mousquetaire|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|prince tenebreux|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|bourreau|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "mousquetaire|prince tenebreux|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|mousquetaire|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|prince tenebreux|roi squelette": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem|mini p.e.k.k.a|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|golem|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|mini p.e.k.k.a|mousquetaire": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|mini p.e.k.k.a|mousquetaire": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|golem|mousquetaire": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|golem|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "golem|mousquetaire|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|golem|mousquetaire": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|golem|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|mousquetaire|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "boule de neige|bourreau|mousquetaire": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "bourreau|mousquetaire|prince tenebreux": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|artificiere|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|artificiere|mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|artificiere|gang de gobelin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|artificiere|fut a squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|artificiere|electro-esprit": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|artificiere|fantome royal": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "artificiere|electro-esprit|mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "artificiere|fantome royal|mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "artificiere|fut a squelettes|gang de gobelin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "artificiere|electro-esprit|gang de gobelin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "artificiere|electro-esprit|fut a squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "artificiere|fantome royal|fut a squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|mineur|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|electro-esprit|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|fantome royal|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|gang de gobelin|mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|fut a squelettes|mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|fantome royal|mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|fantome royal|gang de gobelin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|fantome royal|fut a squelettes": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "archer magique|electro-esprit|fantome royal": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fantome royal|fut a squelettes|mini p.e.k.k.a": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-esprit|gang de gobelin|mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "fantome royal|fut a squelettes|mineur": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-esprit|fantome royal|gang de gobelin": {
+        "wins": 0,
+        "losses": 1,
+        "total": 1
+    },
+    "electro-esprit|fantome royal|fut a squelettes": {
         "wins": 0,
         "losses": 1,
         "total": 1

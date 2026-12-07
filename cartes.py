@@ -7,6 +7,8 @@ class Deck:
         self.banlist= setting.banlist
         self.maxi = 0
         self.heros = 0
+        self.evo_slot = True
+        self.wild_slot = True
         self.setting = setting
     
     def plein(self):

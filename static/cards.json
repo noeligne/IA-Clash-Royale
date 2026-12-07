@@ -1628,9 +1628,23 @@
         "rarity": "Champion",
         "champion": true,
         "heros": false,
-        "evolution": false,
+        "evolution": true,
         "image": {
             "normal": "./assets/reine des archers.png"
+        }
+    },
+    "roi des barbares": {
+        "name": {
+            "fr": "Roi Des Barbares",
+            "en": "Barbarian King"
+        },
+        "elixir": 7,
+        "rarity": "Champion",
+        "champion": true,
+        "heros": false,
+        "evolution": false,
+        "image": {
+            "normal": "./assets/roi des barbares.png"
         }
     },
     "roi squelette": {
