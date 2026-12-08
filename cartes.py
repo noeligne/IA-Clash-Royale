@@ -1,4 +1,5 @@
 from config import Config
+from itertools import combinations
 CARDS_STATIC = Config("./static/cards.json")
 
 class Deck:
@@ -114,9 +115,8 @@ class Deck:
         return False
 
     def update_deck_synergy(self, score, synergies):
-        for i in range(len(self.deck)):
-            for j in range(i + 1, len(self.deck), 1):
-                synergies.update_synergy(self.deck[i], self.deck[j], score)
+        for card1, card2 in combinations(self.deck, 2):
+            synergies.update_synergy(card1, card2, score)
 
 class Carte:
     def __init__(self, nom, ratio, heros, elixir, level=16):
