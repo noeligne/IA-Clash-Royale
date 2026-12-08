@@ -75,7 +75,7 @@ class Main:
                 else:
                     score = win - loose
                 TRIPLETS.deck_score(deck, score)
-                deck.gagne(score, self.collection.avg_score(), self.setting.m_elixir)
+                deck.gagne(score, self.collection.avg_score())
                 deck.update_deck_synergy(score, self.synergy)
             elif menu == "4" :
                 self.setting.settings()

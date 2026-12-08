@@ -1,4 +1,5 @@
 from cartes import *
+from db_management import *
 from config import Config
 from itertools import combinations
 import math
@@ -7,6 +8,7 @@ class Synergies:
     def __init__(self):
         self.synergies = []
         self.by_card = {}
+        self.data = Config("./global/synergies.json")
 
     def rebuild_index(self):
         self.by_card = {}
@@ -19,7 +21,7 @@ class Synergies:
         for syn in self.synergies:
             if (syn.is_card_in(first) and syn.is_card_in(second)):
                 return
-        self.synergies.append(Synergy(first, second, win, lose))
+        self.synergies.append(Pair(first, second, win, lose))
     
     def update_synergy(self, first, second, score):
         for syn in self.synergies:
@@ -43,7 +45,19 @@ class Synergies:
             else:
                 syn.first.final_ratio = syn.first.final_ratio * (1 + syn.get_bonus())
 
-class Synergy:
+    def build_pair_dict(self):
+        d = {}
+        for pair in self.synergies:
+            key = "|".join(sorted(card.nom for card in pair.couple))
+            d[key] = {"wins" : pair.win, "losses" : pair.lose, "total" : pair.win + pair.lose}
+        return d
+
+    def save_synergies(self):
+        self.data.data = {"Pairs" : self.build_pair_dict(),
+                     "Triplets" : TRIPLETS.data.data}
+        self.data.save()
+
+class Pair:
     def __init__(self, first_card, second_card, win, lose):
         self.first = first_card
         self.second = second_card
@@ -68,9 +82,6 @@ class Triplet:
 
     def get_key(self, card_list):
         return "|".join(sorted((card.nom for card in card_list)))
-
-    def save_synergies(self, deck):
-        pass
 
     def update_triplet(self, card_list, score):
         if score == 0:
@@ -108,13 +119,13 @@ class Triplet:
         if length < 2:
             return boosted
         available = [card for card in collection.collection if card not in deck.deck]
-        for card1 in range(length):
-            for card2 in range(card1 + 1, length, 1):
-                for card in available:
-                    key = self.get_key([deck.deck[card1], deck.deck[card2], card])
-                    if key not in boosted:
-                        card.final_ratio *= 1 + self.get_bonus_by_key(key)
-                        boosted.add(key)
+        for c in combinations(deck.deck, 2):
+            for card in available:
+                cards = list(c) + [card]
+                key = self.get_key(cards)
+                if key not in boosted:
+                    card.final_ratio *= 1 + self.get_bonus_by_key(key)
+                    boosted.add(key)
         return boosted
 
 TRIPLETS = Triplet()

@@ -43,7 +43,7 @@ class Deck:
         self.deck = []
         self.heros = 0
     
-    def gagne(self, score, avg_score, m_elixir):
+    def gagne(self, score, avg_score):
         coeff = score
         for carte in self.deck:
             if score > 0 :
