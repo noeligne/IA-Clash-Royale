@@ -47,13 +47,13 @@ class Main:
             self.main_menu()
 
     def main_menu(self):
+        bdd = load_bdd(self.db)
+        bdd = sync_preset(self, bdd)
+        self.collection.update(bdd)
+        load_synergy(self.synergy, self.collection)
+        self.synergy.rebuild_index()
+        modes = {"1" : tirage_aleatoire, "2" : triple_draft_mode, "3" : suggest_deck}
         while True:
-            bdd = load_bdd(self.db)
-            bdd = sync_preset(self, bdd)
-            self.collection.update(bdd)
-            load_synergy(self.synergy, self.collection)
-            self.synergy.rebuild_index()
-            modes = {"1" : tirage_aleatoire, "2" : triple_draft_mode, "3" : suggest_deck}
             menu = input("Would you like to generate a deck, play triple draft mode, deck suggester or go to the settings ? (1, 2, 3 or 4)\n")
             if menu in "123":
                 deck = modes[menu](self.collection, self.setting, self.synergy)
@@ -146,17 +146,27 @@ class Collection:
         self.collection = []
     
     def ajoutecarte(self, nom, ratio, level):
-        for carte in self.collection:
-            if carte.nom == nom:
-                if carte.ratio != ratio:
-                    carte.ratio = ratio
-                return
+        if nom in self.get_cards():
+            for card in self.collection:
+                if card.nom == nom:
+                    if card.ratio != ratio:
+                        card.ratio = ratio
+                    return
         self.collection.append(Carte(nom, ratio, CARDS_STATIC.data[nom]["champion"], CARDS_STATIC.data[nom]["elixir"], level))
     
     def update(self, bdd):
         bdd = sorted(bdd, key=lambda x:x[0])
-        for carte in bdd:
-            self.ajoutecarte(carte[0], carte[1], carte[2])
+        cards = [[card.nom, card.ratio, card.level] for card in self.collection]
+        if bdd == cards:
+            return
+        if self.collection == []:
+            for card in bdd:
+                self.ajoutecarte(card[0], card[1], card[2])
+            return
+        for card, existing_card in zip(bdd, cards):
+            if card != existing_card:
+                print(f"Updating {card[0]} : ratio {existing_card[1]} -> {card[1]}, level {existing_card[2]} -> {card[2]}")
+                self.ajoutecarte(card[0], card[1], card[2])
         
     def total_score(self):
         score = 0
@@ -186,10 +196,7 @@ class Collection:
         return None
     
     def get_cards(self):
-        l = []
-        for card in self.collection:
-            l.append(card.nom)
-        return l
+        return [card.nom for card in self.collection]
 
 def format_original_db(main):
     db = load_bdd(main.db)
