@@ -14,9 +14,7 @@ class Settings:
         self.main = main
         if (not local):
             import clash_royale
-            from dotenv import load_dotenv
             import os
-            load_dotenv()
             API_KEY = os.getenv("API_KEY")
             CLIENT = clash_royale.Client(api_key = API_KEY)
 

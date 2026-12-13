@@ -81,7 +81,7 @@ class Triplet:
         self.data = Config("./global/triplet.json")
 
     def get_key(self, card_list):
-        return "|".join(sorted((card.nom for card in card_list)))
+        return "|".join(sorted(card.nom for card in card_list))
 
     def update_triplet(self, card_list, score):
         if score == 0:
@@ -121,11 +121,11 @@ class Triplet:
         available = [card for card in collection.collection if card not in deck.deck]
         for c in combinations(deck.deck, 2):
             for card in available:
-                cards = list(c) + [card]
-                key = self.get_key(cards)
-                if key not in boosted:
-                    card.final_ratio *= 1 + self.get_bonus_by_key(key)
-                    boosted.add(key)
+                key = self.get_key((*c, card))
+                if key in boosted:
+                    continue
+                card.final_ratio *= 1 + self.get_bonus_by_key(key)
+                boosted.add(key)
         return boosted
 
 TRIPLETS = Triplet()

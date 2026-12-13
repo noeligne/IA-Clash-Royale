@@ -134,29 +134,72 @@ def suggest_deck(collection, setting, synergies):
         pool.remove(carte)
     return deck
 
+def update_position_auto_evo(list, index, new_index):
+    for i, (idx, card) in enumerate(list):
+        if idx == index:
+            list[i] = (new_index, card)
+            break
+    return sorted(list, key=lambda x:x[0])
+
 def auto_evo_hero(deck):
-    if not CARDS_STATIC.data[deck.deck[0].nom]["evolution"]:
-        for i in range(1, len(deck.deck), 1):
-            if CARDS_STATIC.data[deck.deck[i].nom]["evolution"]:
-                deck.swap(0, i)
-                if CARDS_STATIC.data[deck.deck[i].nom]["champion"]:
-                    deck.wild_slot = False
-                break
-    for i in range(len(deck.deck)):
-        if CARDS_STATIC.data[deck.deck[i].nom]["champion"] and i not in (1, 2):
-            if not CARDS_STATIC.data[deck.deck[1].nom]["champion"]:
-                deck.swap(1, i)
-            elif not CARDS_STATIC.data[deck.deck[2].nom]["champion"]:
-                deck.swap(2, i)
-    if not CARDS_STATIC.data[deck.deck[1].nom]["heros"] and not CARDS_STATIC.data[deck.deck[1].nom]["champion"]:
-        for i in range(2, len(deck.deck)):
-            if CARDS_STATIC.data[deck.deck[i].nom]["heros"] or CARDS_STATIC.data[deck.deck[i].nom]["champion"]:
-                deck.swap(1, i)
-                break
+    evolutions = []
+    heros = []
+    champions = []
+    for i, card in enumerate(deck.deck):
+        if CARDS_STATIC.data[card.nom]["evolution"]:
+            evolutions.append((i, card))
+        if CARDS_STATIC.data[card.nom]["heros"]:
+            heros.append((i, card))
+        if CARDS_STATIC.data[card.nom]["champion"]:
+            champions.append((i, card))
+    if not champions and not evolutions and not heros:
+        return
+    if evolutions:
+        if not CARDS_STATIC.data[deck.deck[0].nom]["evolution"]:
+            if (0, deck.deck[0]) in heros:
+                heros = update_position_auto_evo(heros, 0, evolutions[0][0])
+            elif (0, deck.deck[0]) in champions:
+                champions = update_position_auto_evo(champions, 0, evolutions[0][0])
+            deck.swap(0, evolutions[0][0])
+        if evolutions[0] in champions:
+            champions.remove(evolutions[0])
+            deck.wild_slot = False
+        if evolutions[0] in heros:
+            heros.remove(evolutions[0])
+        evolutions.pop(0)
+    if champions:
+        if not CARDS_STATIC.data[deck.deck[1].nom]["champion"]:
+            if (1, deck.deck[1]) in heros:
+                heros = update_position_auto_evo(heros, 1, champions[0][0])
+            if (1, deck.deck[1]) in evolutions:
+                evolutions = update_position_auto_evo(evolutions, 1, champions[0][0])
+            deck.swap(1, champions[0][0])
+        if champions[0] in evolutions:
+            evolutions.remove(champions[0])
+        champions.pop(0)
+        if champions:
+            if not CARDS_STATIC.data[deck.deck[2].nom]["champion"]:
+                if (2, deck.deck[2]) in heros:
+                    heros = update_position_auto_evo(heros, 2, champions[0][0])
+                if (2, deck.deck[2]) in evolutions:
+                    evolutions = update_position_auto_evo(evolutions, 2, champions[0][0])
+                deck.swap(2, champions[0][0])
+            if champions[0] in evolutions:
+                evolutions.remove(champions[0])
+                deck.evo_slot = False
+            champions.pop(0)
+            return
+    if heros:
+        if not CARDS_STATIC.data[deck.deck[1].nom]["heros"] and not CARDS_STATIC.data[deck.deck[1].nom]["champion"]:
+            if (1, deck.deck[1]) in evolutions:
+                evolutions = update_position_auto_evo(evolutions, 1, heros[0][0])
+            deck.swap(1, heros[0][0])
+        if heros[0] in evolutions:
+            evolutions.remove(heros[0])
+        heros.pop(0)
+    if not deck.wild_slot:
+        return 
     if not CARDS_STATIC.data[deck.deck[2].nom]["heros"] and not CARDS_STATIC.data[deck.deck[2].nom]["evolution"] and not CARDS_STATIC.data[deck.deck[2].nom]["champion"]:
-            for i in range(3, len(deck.deck), 1):
-                if CARDS_STATIC.data[deck.deck[i].nom]["heros"] or CARDS_STATIC.data[deck.deck[i].nom]["evolution"] or CARDS_STATIC.data[deck.deck[i].nom]["champion"]:
-                    deck.swap(2, i)
-                    if CARDS_STATIC.data[deck.deck[i].nom]["champion"] and CARDS_STATIC.data[deck.deck[i].nom]["evolution"]:
-                        deck.evo_slot = False
-                    break
+        all_types = sorted({index: card for index, card in evolutions + heros + champions}.items(), key=lambda x:x[0])
+        if len(all_types) > 0:
+            deck.swap(2, all_types[0][0])
