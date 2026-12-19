@@ -44,14 +44,6 @@ def boost_under_estm_cards(collection):
         if gap > 0:
             card.final_ratio += gap / 1.25
 
-def boost_all(synergies, carte, deck, collection, setting, elixir_dict, triplet_list):
-    synergies.pull_boost(carte)
-    triplet_list = TRIPLETS.boost_triplets(deck, collection, triplet_list)
-    delete_elixir_boost(collection, elixir_dict)
-    elixir_dict = boost_elixir(deck, setting, collection)
-    apply_elixir_boost(collection, elixir_dict)
-    return elixir_dict, triplet_list
-
 def new_boost_all(synergies, deck, collection, setting, elixir_dict, used):
     used = synergies.boost_synergies(deck, collection, used)
     delete_elixir_boost(collection, elixir_dict)
