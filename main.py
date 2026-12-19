@@ -9,7 +9,6 @@ from pathlib import Path
 from ia_CR import *
 from pull_deck import tirage_aleatoire
 from cartes import CARDS_STATIC
-from synergy import TRIPLETS
 
 # Vérifie que ces deux fonctions sont bien importées
 # depuis les fichiers où tu les as définies.
@@ -66,9 +65,8 @@ def suggest_deck_app(collection, setting, synergies):
 
         deck.ajoute_carte(carte)
 
-        elixir_dict, triplet_list = boost_all(
+        elixir_dict, triplet_list = new_boost_all(
             synergies,
-            carte,
             deck,
             collection,
             setting,
@@ -92,9 +90,8 @@ def suggest_deck_app(collection, setting, synergies):
 
         deck.ajoute_carte(carte)
 
-        elixir_dict, triplet_list = boost_all(
+        elixir_dict, triplet_list = new_boost_all(
             synergies,
-            carte,
             deck,
             collection,
             setting,
@@ -170,9 +167,8 @@ def triple_draft_mode_app(collection, setting, synergies):
         deck.ajoute_carte(carte)
 
         # Mise à jour des ratios et des synergies
-        elixir_dict, triplet_list = boost_all(
+        elixir_dict, triplet_list = new_boost_all(
             synergies,
-            carte,
             deck,
             collection,
             setting,
@@ -219,11 +215,6 @@ class MainWindow(QMainWindow):
         bdd = sync_preset(self.main, bdd)
 
         self.main.collection.update(bdd)
-
-        load_synergy(
-            self.main.synergy,
-            self.main.collection
-        )
 
         # =============================
         # CRÉATION DES PAGES
@@ -508,7 +499,7 @@ class MainWindow(QMainWindow):
         self.current_deck = self.modes[self.current_mode](
             self.main.collection,
             self.main.setting,
-            self.main.synergy
+            self.main.synergies
         )
 
         # Réinitialisation des ratios après le tirage
@@ -571,23 +562,15 @@ class MainWindow(QMainWindow):
         # APPRENTISSAGE
         # =============================
 
-        # Mise à jour des triplets
-        TRIPLETS.deck_score(
-            self.current_deck,
-            score
-        )
-
         # Mise à jour des statistiques des cartes
         self.current_deck.gagne(
             score,
             self.main.collection.avg_score(),
-            self.main.setting.m_elixir
         )
 
-        # Mise à jour des synergies
-        self.current_deck.update_deck_synergy(
-            score,
-            self.main.synergy
+        self.main.synergies.update_synergies(
+            self.current_deck,
+            score
         )
 
         # =============================
@@ -598,11 +581,6 @@ class MainWindow(QMainWindow):
         save_bdd(
             self.main.collection,
             self.main.db
-        )
-
-        # Sauvegarde des synergies
-        save_synergy(
-            self.main.synergy
         )
 
         # =============================

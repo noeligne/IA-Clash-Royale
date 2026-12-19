@@ -3162,8 +3162,8 @@
         },
         "electro-esprit|fleche": {
             "wins": 3,
-            "losses": 3,
-            "total": 6
+            "losses": 4,
+            "total": 7
         },
         "fleche|gang de gobelin": {
             "wins": 18,
@@ -6162,8 +6162,8 @@
         },
         "fleche|gobelin a lance": {
             "wins": 11,
-            "losses": 4,
-            "total": 15
+            "losses": 5,
+            "total": 16
         },
         "cabane de gobelin|fleche": {
             "wins": 0,
@@ -7767,8 +7767,8 @@
         },
         "electro-esprit|gobelin a lance": {
             "wins": 17,
-            "losses": 12,
-            "total": 29
+            "losses": 13,
+            "total": 30
         },
         "electro-esprit|roquette": {
             "wins": 4,
@@ -8787,13 +8787,13 @@
         },
         "electro-sorcier|fripons": {
             "wins": 2,
-            "losses": 0,
-            "total": 2
+            "losses": 1,
+            "total": 3
         },
         "fripons|gobelin a lance": {
             "wins": 5,
-            "losses": 3,
-            "total": 8
+            "losses": 4,
+            "total": 9
         },
         "petit prince|ronces": {
             "wins": 1,
@@ -8822,8 +8822,8 @@
         },
         "electro-sorcier|gobelin a lance": {
             "wins": 8,
-            "losses": 3,
-            "total": 11
+            "losses": 4,
+            "total": 12
         },
         "cage gobeline|electrocution": {
             "wins": 0,
@@ -10702,8 +10702,8 @@
         },
         "electro-esprit|fripons": {
             "wins": 4,
-            "losses": 1,
-            "total": 5
+            "losses": 2,
+            "total": 6
         },
         "archeres|ronin": {
             "wins": 5,
@@ -11462,8 +11462,8 @@
         },
         "gobelin a lance|golem d'elixir": {
             "wins": 6,
-            "losses": 3,
-            "total": 9
+            "losses": 4,
+            "total": 10
         },
         "squelettes|zappy": {
             "wins": 0,
@@ -14857,8 +14857,8 @@
         },
         "electro-esprit|electro-sorcier": {
             "wins": 2,
-            "losses": 3,
-            "total": 5
+            "losses": 4,
+            "total": 6
         },
         "electro-sorcier|mini p.e.k.k.a": {
             "wins": 11,
@@ -15762,8 +15762,8 @@
         },
         "fleche|fripons": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "electro-dragon|electrocution": {
             "wins": 0,
@@ -16257,8 +16257,8 @@
         },
         "chevalier d'or|gobelin a lance": {
             "wins": 18,
-            "losses": 4,
-            "total": 22
+            "losses": 5,
+            "total": 23
         },
         "chevalier d'or|guerrisseuse armee": {
             "wins": 12,
@@ -16377,8 +16377,8 @@
         },
         "chevalier d'or|electro-esprit": {
             "wins": 19,
-            "losses": 6,
-            "total": 25
+            "losses": 7,
+            "total": 26
         },
         "cochon royaux|dragon de l'enfer": {
             "wins": 1,
@@ -16432,8 +16432,8 @@
         },
         "electro-sorcier|fleche": {
             "wins": 8,
-            "losses": 4,
-            "total": 12
+            "losses": 5,
+            "total": 13
         },
         "chevalier|electro-sorcier": {
             "wins": 9,
@@ -16997,8 +16997,8 @@
         },
         "electro-sorcier|golem d'elixir": {
             "wins": 3,
-            "losses": 2,
-            "total": 5
+            "losses": 3,
+            "total": 6
         },
         "electrocution|golem d'elixir": {
             "wins": 1,
@@ -17012,8 +17012,8 @@
         },
         "fleche|golem d'elixir": {
             "wins": 2,
-            "losses": 2,
-            "total": 4
+            "losses": 3,
+            "total": 5
         },
         "golem d'elixir|prince tenebreux": {
             "wins": 1,
@@ -19772,8 +19772,8 @@
         },
         "chevalier d'or|electro-sorcier": {
             "wins": 3,
-            "losses": 2,
-            "total": 5
+            "losses": 3,
+            "total": 6
         },
         "bucheron|seisme": {
             "wins": 1,
@@ -19882,8 +19882,8 @@
         },
         "golem d'elixir|sorcier de glace": {
             "wins": 4,
-            "losses": 0,
-            "total": 4
+            "losses": 1,
+            "total": 5
         },
         "sorcier de glace|tour a bombe": {
             "wins": 1,
@@ -19892,8 +19892,8 @@
         },
         "fleche|sorcier de glace": {
             "wins": 4,
-            "losses": 2,
-            "total": 6
+            "losses": 3,
+            "total": 7
         },
         "mini p.e.k.k.a|sorcier de glace": {
             "wins": 4,
@@ -20317,8 +20317,8 @@
         },
         "electro-sorcier|sorcier de glace": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "buche|sorcier de glace": {
             "wins": 1,
@@ -21812,8 +21812,8 @@
         },
         "chevalier d'or|fleche": {
             "wins": 5,
-            "losses": 0,
-            "total": 5
+            "losses": 1,
+            "total": 6
         },
         "electro-geant|fut a gobelin": {
             "wins": 4,
@@ -22427,8 +22427,8 @@
         },
         "electro-esprit|golem d'elixir": {
             "wins": 2,
-            "losses": 2,
-            "total": 4
+            "losses": 3,
+            "total": 5
         },
         "pecheur|sorcier": {
             "wins": 0,
@@ -22552,8 +22552,8 @@
         },
         "chevalier d'or|golem d'elixir": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "buisson suspicieux|chevalier d'or": {
             "wins": 0,
@@ -22872,8 +22872,8 @@
         },
         "gobelin a lance|sorcier de glace": {
             "wins": 6,
-            "losses": 3,
-            "total": 9
+            "losses": 4,
+            "total": 10
         },
         "machine gobeline|machine volante": {
             "wins": 1,
@@ -24367,8 +24367,8 @@
         },
         "electro-esprit|sorcier de glace": {
             "wins": 4,
-            "losses": 2,
-            "total": 6
+            "losses": 3,
+            "total": 7
         },
         "golem|sorcier de glace": {
             "wins": 1,
@@ -24677,8 +24677,8 @@
         },
         "chevalier d'or|fripons": {
             "wins": 0,
-            "losses": 1,
-            "total": 1
+            "losses": 2,
+            "total": 2
         },
         "ronin|valkyrie": {
             "wins": 0,
@@ -26657,8 +26657,8 @@
         },
         "chevalier d'or|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "gardes|rage": {
             "wins": 1,
@@ -28007,8 +28007,8 @@
         },
         "fripons|sorcier de glace": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "golem de glace|sorcier de glace": {
             "wins": 0,
@@ -28057,8 +28057,8 @@
         },
         "fripons|golem d'elixir": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "cheffe des voleuses|fut a gobelin": {
             "wins": 1,
@@ -29669,8 +29669,8 @@
         },
         "chevalier d'or|electro-esprit|gobelin a lance": {
             "wins": 6,
-            "losses": 0,
-            "total": 6
+            "losses": 1,
+            "total": 7
         },
         "chevalier d'or|gobelin a lance|sorciere": {
             "wins": 3,
@@ -33199,8 +33199,8 @@
         },
         "electro-sorcier|gobelin a lance|golem d'elixir": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "buisson suspicieux|electro-sorcier|golem d'elixir": {
             "wins": 2,
@@ -62004,8 +62004,8 @@
         },
         "chevalier d'or|electro-sorcier|gobelin a lance": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "bucheron|mortier|seisme": {
             "wins": 1,
@@ -62744,8 +62744,8 @@
         },
         "fleche|golem d'elixir|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "golem d'elixir|mini p.e.k.k.a|sorcier de glace": {
             "wins": 2,
@@ -65884,8 +65884,8 @@
         },
         "electro-sorcier|fleche|sorcier de glace": {
             "wins": 0,
-            "losses": 1,
-            "total": 1
+            "losses": 2,
+            "total": 2
         },
         "buche|electro-sorcier|fleche": {
             "wins": 1,
@@ -75909,8 +75909,8 @@
         },
         "chevalier d'or|fleche|gobelin a lance": {
             "wins": 2,
-            "losses": 0,
-            "total": 2
+            "losses": 1,
+            "total": 3
         },
         "ballon|electro-geant|fut a gobelin": {
             "wins": 1,
@@ -79049,8 +79049,8 @@
         },
         "electro-esprit|electro-sorcier|golem d'elixir": {
             "wins": 0,
-            "losses": 1,
-            "total": 1
+            "losses": 2,
+            "total": 2
         },
         "electro-esprit|gang de gobelin|golem d'elixir": {
             "wins": 0,
@@ -80579,8 +80579,8 @@
         },
         "chevalier d'or|gobelin a lance|golem d'elixir": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "buisson suspicieux|cabane de barbares|chevalier d'or": {
             "wins": 0,
@@ -94034,8 +94034,8 @@
         },
         "chevalier d'or|electro-sorcier|fleche": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "chevalier d'or|fleche|poison": {
             "wins": 1,
@@ -97289,8 +97289,8 @@
         },
         "electro-esprit|gobelin a lance|sorcier de glace": {
             "wins": 2,
-            "losses": 1,
-            "total": 3
+            "losses": 2,
+            "total": 4
         },
         "gobelin a lance|golem|sorcier de glace": {
             "wins": 1,
@@ -101029,8 +101029,8 @@
         },
         "gobelin a lance|golem d'elixir|sorcier de glace": {
             "wins": 3,
-            "losses": 0,
-            "total": 3
+            "losses": 1,
+            "total": 4
         },
         "cabane de barbares|golem d'elixir|sorcier de glace": {
             "wins": 1,
@@ -119254,8 +119254,8 @@
         },
         "chevalier d'or|electro-esprit|electro-sorcier": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "chevalier d'or|electro-sorcier|rage": {
             "wins": 1,
@@ -119269,8 +119269,8 @@
         },
         "chevalier d'or|electro-sorcier|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "chevalier d'or|gardes|rage": {
             "wins": 1,
@@ -119289,8 +119289,8 @@
         },
         "chevalier d'or|electro-esprit|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "chevalier d'or|gobelin explosif|rage": {
             "wins": 1,
@@ -119339,8 +119339,8 @@
         },
         "electro-esprit|electro-sorcier|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "electro-sorcier|gobelin explosif|rage": {
             "wins": 1,
@@ -123609,8 +123609,8 @@
         },
         "electro-esprit|electro-sorcier|fleche": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "electro-esprit|electro-sorcier|tour a bombe": {
             "wins": 1,
@@ -132229,8 +132229,8 @@
         },
         "electro-esprit|gobelin a lance|golem d'elixir": {
             "wins": 2,
-            "losses": 0,
-            "total": 2
+            "losses": 1,
+            "total": 3
         },
         "belier de combat|electro-esprit|golem d'elixir": {
             "wins": 1,
@@ -132909,8 +132909,8 @@
         },
         "fleche|gobelin a lance|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "chevalier d'or|electro-dragon|reine des archers": {
             "wins": 0,
@@ -135489,13 +135489,13 @@
         },
         "fripons|golem d'elixir|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "electro-esprit|golem d'elixir|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "gargouille|golem d'elixir|sorcier de glace": {
             "wins": 1,
@@ -135504,13 +135504,13 @@
         },
         "fripons|gobelin a lance|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "electro-esprit|fripons|sorcier de glace": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "boule de feu|fripons|sorcier de glace": {
             "wins": 1,
@@ -135534,8 +135534,8 @@
         },
         "fripons|gobelin a lance|golem d'elixir": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "gargouille|gobelin a lance|golem d'elixir": {
             "wins": 1,
@@ -135544,8 +135544,8 @@
         },
         "electro-esprit|fripons|golem d'elixir": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "boule de feu|fripons|golem d'elixir": {
             "wins": 1,
@@ -135574,8 +135574,8 @@
         },
         "electro-esprit|fripons|gobelin a lance": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "fripons|gargouille|gobelin a lance": {
             "wins": 1,
@@ -136409,8 +136409,8 @@
         },
         "electro-sorcier|fleche|gobelin a lance": {
             "wins": 2,
-            "losses": 0,
-            "total": 2
+            "losses": 1,
+            "total": 3
         },
         "cochon royaux|fleche|gardes": {
             "wins": 1,
@@ -137864,8 +137864,8 @@
         },
         "fleche|gobelin a lance|golem d'elixir": {
             "wins": 0,
-            "losses": 1,
-            "total": 1
+            "losses": 2,
+            "total": 2
         },
         "fut a gobelin|gobelin a lance|golem d'elixir": {
             "wins": 0,
@@ -139875,6 +139875,151 @@
         "berserker|cochon royaux|golem d'elixir": {
             "wins": 1,
             "losses": 0,
+            "total": 1
+        },
+        "chevalier d'or|electro-sorcier|fripons": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|fripons|golem d'elixir": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|fleche|fripons": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|fripons|sorcier de glace": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|electro-esprit|fripons": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|fripons|gobelin a lance": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|fripons|golem d'elixir": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|fleche|fripons": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|fripons|sorcier de glace": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|fripons": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|fripons|gobelin a lance": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "fleche|fripons|golem d'elixir": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "fleche|fripons|sorcier de glace": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-esprit|fleche|fripons": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "fleche|fripons|gobelin a lance": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|electro-sorcier|golem d'elixir": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|fleche|golem d'elixir": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|golem d'elixir|sorcier de glace": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|electro-esprit|golem d'elixir": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|fleche|sorcier de glace": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|electro-esprit|fleche": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevalier d'or|gobelin a lance|sorcier de glace": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|fleche|golem d'elixir": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|golem d'elixir|sorcier de glace": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|gobelin a lance|sorcier de glace": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|gobelin a lance": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-esprit|fleche|golem d'elixir": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-esprit|fleche|sorcier de glace": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-esprit|fleche|gobelin a lance": {
+            "wins": 0,
+            "losses": 1,
             "total": 1
         }
     }
