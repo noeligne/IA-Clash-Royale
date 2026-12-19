@@ -8,8 +8,8 @@ from pull_deck import *
 from synergy import *
 from config import *
 
-if (input("Do you wish to enable online mode (y/n)").startswith("y")):
-    print("this option is not yet available...")
+#if (input("Do you wish to enable online mode (y/n)").startswith("y")):
+#    print("this option is not yet available...")
     #import clash_royale
     #from dotenv import load_dotenv
     #import os
@@ -17,9 +17,9 @@ if (input("Do you wish to enable online mode (y/n)").startswith("y")):
     #load_dotenv()
     #API_KEY = os.getenv("API_KEY")
     #client = clash_royale.Client(api_key = API_KEY)
-    LOCAL_MODE = True
-else:
-    LOCAL_MODE = True
+#    LOCAL_MODE = True
+#else:
+LOCAL_MODE = True
 
 class Main:
     def __init__(self):

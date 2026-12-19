@@ -9,7 +9,8 @@ class SynergiesJson:
         self.data = Config("./global/synergies.json")
         self.pairs = self.data.data.get("Pairs", {})
         self.triplets = self.data.data.get("Triplets", {})
-        self.type_mapping = {2: self.pairs, 3: self.triplets}
+        self.quadruplets = self.data.data.get("Quadruplets", {})
+        self.type_mapping = {2: self.pairs, 3: self.triplets, 4: self.quadruplets}
         self.type_number = len(self.type_mapping.keys())
 
     def get_key(self, card_list):

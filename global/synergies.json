@@ -21,9 +21,9 @@
             "total": 21
         },
         "chevaucheur de cochon|fut a barbare": {
-            "wins": 7,
+            "wins": 8,
             "losses": 8,
-            "total": 15
+            "total": 16
         },
         "chevaucheur de cochon|gobelins": {
             "wins": 6,
@@ -152,8 +152,8 @@
         },
         "belier de combat|squelettes": {
             "wins": 25,
-            "losses": 10,
-            "total": 35
+            "losses": 11,
+            "total": 36
         },
         "belier de combat|sorciere": {
             "wins": 13,
@@ -167,13 +167,13 @@
         },
         "belier de combat|chevaucheur de cochon": {
             "wins": 8,
-            "losses": 7,
-            "total": 15
+            "losses": 8,
+            "total": 16
         },
         "belier de combat|valkyrie": {
-            "wins": 1,
+            "wins": 2,
             "losses": 3,
-            "total": 4
+            "total": 5
         },
         "cage gobeline|esprit de glace": {
             "wins": 10,
@@ -236,14 +236,14 @@
             "total": 42
         },
         "golem de glace|squelettes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 4,
-            "total": 5
+            "total": 6
         },
         "chevaucheur de cochon|squelettes": {
             "wins": 10,
-            "losses": 8,
-            "total": 18
+            "losses": 9,
+            "total": 19
         },
         "squelettes|valkyrie": {
             "wins": 6,
@@ -351,9 +351,9 @@
             "total": 2
         },
         "gobelin a lance|golem de glace": {
-            "wins": 1,
+            "wins": 2,
             "losses": 2,
-            "total": 3
+            "total": 4
         },
         "esprit de feu|machine volante": {
             "wins": 0,
@@ -556,9 +556,9 @@
             "total": 8
         },
         "archeres|fut a barbare": {
-            "wins": 7,
+            "wins": 8,
             "losses": 7,
-            "total": 14
+            "total": 15
         },
         "archeres|prince": {
             "wins": 3,
@@ -916,9 +916,9 @@
             "total": 1
         },
         "fleche|golem de glace": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "chauves-souris|golem de glace": {
             "wins": 0,
@@ -1121,9 +1121,9 @@
             "total": 38
         },
         "archeres|mini p.e.k.k.a": {
-            "wins": 23,
+            "wins": 24,
             "losses": 14,
-            "total": 37
+            "total": 38
         },
         "esprit de glace|geant royal": {
             "wins": 8,
@@ -1261,9 +1261,9 @@
             "total": 12
         },
         "armee de squelettes|dragon squelettes": {
-            "wins": 12,
+            "wins": 13,
             "losses": 10,
-            "total": 22
+            "total": 23
         },
         "armee de squelettes|tour a bombe": {
             "wins": 3,
@@ -1281,9 +1281,9 @@
             "total": 18
         },
         "armee de squelettes|mini p.e.k.k.a": {
-            "wins": 19,
+            "wins": 20,
             "losses": 12,
-            "total": 31
+            "total": 32
         },
         "dragon squelettes|gobelin a sarbacane": {
             "wins": 17,
@@ -1351,9 +1351,9 @@
             "total": 5
         },
         "armee de squelettes|geant royal": {
-            "wins": 2,
+            "wins": 3,
             "losses": 2,
-            "total": 4
+            "total": 5
         },
         "gobelins|p.e.k.k.a": {
             "wins": 4,
@@ -1426,9 +1426,9 @@
             "total": 27
         },
         "mini p.e.k.k.a|squelettes": {
-            "wins": 49,
+            "wins": 50,
             "losses": 10,
-            "total": 59
+            "total": 60
         },
         "mini p.e.k.k.a|sorciere": {
             "wins": 47,
@@ -1436,9 +1436,9 @@
             "total": 63
         },
         "gobelin a lance|mini p.e.k.k.a": {
-            "wins": 35,
+            "wins": 36,
             "losses": 11,
-            "total": 46
+            "total": 47
         },
         "mineur|mini p.e.k.k.a": {
             "wins": 31,
@@ -1472,8 +1472,8 @@
         },
         "gardes|squelettes": {
             "wins": 9,
-            "losses": 4,
-            "total": 13
+            "losses": 5,
+            "total": 14
         },
         "gardes|sorciere": {
             "wins": 10,
@@ -1481,9 +1481,9 @@
             "total": 16
         },
         "gardes|gobelin a lance": {
-            "wins": 17,
+            "wins": 19,
             "losses": 7,
-            "total": 24
+            "total": 26
         },
         "gardes|mineur": {
             "wins": 17,
@@ -1496,9 +1496,9 @@
             "total": 16
         },
         "gobelin a lance|squelettes": {
-            "wins": 17,
+            "wins": 18,
             "losses": 8,
-            "total": 25
+            "total": 26
         },
         "mineur|squelettes": {
             "wins": 17,
@@ -1596,9 +1596,9 @@
             "total": 16
         },
         "chevalier|mini p.e.k.k.a": {
-            "wins": 42,
+            "wins": 43,
             "losses": 23,
-            "total": 65
+            "total": 66
         },
         "chevalier|esprit de feu": {
             "wins": 3,
@@ -1831,14 +1831,14 @@
             "total": 15
         },
         "armee de squelettes|belier de combat": {
-            "wins": 6,
+            "wins": 8,
             "losses": 9,
-            "total": 15
+            "total": 17
         },
         "belier de combat|fut a squelettes": {
             "wins": 30,
-            "losses": 9,
-            "total": 39
+            "losses": 10,
+            "total": 40
         },
         "belier de combat|mini p.e.k.k.a": {
             "wins": 38,
@@ -1901,9 +1901,9 @@
             "total": 37
         },
         "dragon squelettes|gardes": {
-            "wins": 18,
+            "wins": 19,
             "losses": 4,
-            "total": 22
+            "total": 23
         },
         "barbares|electrocution": {
             "wins": 1,
@@ -2132,8 +2132,8 @@
         },
         "fut a squelettes|gardes": {
             "wins": 9,
-            "losses": 8,
-            "total": 17
+            "losses": 9,
+            "total": 18
         },
         "esprit de feu|gardes": {
             "wins": 0,
@@ -2246,9 +2246,9 @@
             "total": 1
         },
         "armee de squelettes|mortier": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "archeres|mortier": {
             "wins": 1,
@@ -2326,14 +2326,14 @@
             "total": 20
         },
         "archeres|golem de glace": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "archeres|squelettes": {
-            "wins": 23,
+            "wins": 24,
             "losses": 7,
-            "total": 30
+            "total": 31
         },
         "golem de glace|prince": {
             "wins": 6,
@@ -2461,9 +2461,9 @@
             "total": 18
         },
         "armee de squelettes|chevaucheur de cochon": {
-            "wins": 8,
+            "wins": 9,
             "losses": 3,
-            "total": 11
+            "total": 12
         },
         "chevaucheur de cochon|geant": {
             "wins": 5,
@@ -2471,14 +2471,14 @@
             "total": 12
         },
         "chevaucheur de cochon|mini p.e.k.k.a": {
-            "wins": 21,
+            "wins": 22,
             "losses": 11,
-            "total": 32
+            "total": 33
         },
         "chevaucheur de cochon|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 4,
-            "total": 5
+            "total": 6
         },
         "gobelin a lance|pierre tombale": {
             "wins": 3,
@@ -2496,9 +2496,9 @@
             "total": 20
         },
         "fut a barbare|gobelin a lance": {
-            "wins": 2,
+            "wins": 3,
             "losses": 2,
-            "total": 4
+            "total": 5
         },
         "gobelin a lance|prince": {
             "wins": 7,
@@ -2756,9 +2756,9 @@
             "total": 15
         },
         "belier de combat|gardes": {
-            "wins": 7,
-            "losses": 5,
-            "total": 12
+            "wins": 9,
+            "losses": 6,
+            "total": 15
         },
         "gardes|geant": {
             "wins": 4,
@@ -3061,9 +3061,9 @@
             "total": 9
         },
         "armee de squelettes|gardes": {
-            "wins": 8,
+            "wins": 10,
             "losses": 2,
-            "total": 10
+            "total": 12
         },
         "cabane de gobelin|gobelin a lance": {
             "wins": 3,
@@ -3096,9 +3096,9 @@
             "total": 24
         },
         "gang de gobelin|gobelin a lance": {
-            "wins": 39,
+            "wins": 40,
             "losses": 12,
-            "total": 51
+            "total": 52
         },
         "gang de gobelin|geant": {
             "wins": 21,
@@ -3186,9 +3186,9 @@
             "total": 13
         },
         "electro-esprit|gang de gobelin": {
-            "wins": 22,
+            "wins": 23,
             "losses": 13,
-            "total": 35
+            "total": 36
         },
         "electro-esprit|prince tenebreux": {
             "wins": 30,
@@ -3361,14 +3361,14 @@
             "total": 2
         },
         "chasseur|gobelin a lance": {
-            "wins": 2,
+            "wins": 3,
             "losses": 3,
-            "total": 5
+            "total": 6
         },
         "chasseur|gardes": {
-            "wins": 12,
+            "wins": 13,
             "losses": 7,
-            "total": 19
+            "total": 20
         },
         "chasseur|chevalier": {
             "wins": 4,
@@ -3391,9 +3391,9 @@
             "total": 2
         },
         "fournaise|gobelin a lance": {
-            "wins": 5,
+            "wins": 6,
             "losses": 7,
-            "total": 12
+            "total": 13
         },
         "fournaise|gardes": {
             "wins": 2,
@@ -3746,9 +3746,9 @@
             "total": 9
         },
         "belier de combat|dragon squelettes": {
-            "wins": 14,
+            "wins": 15,
             "losses": 8,
-            "total": 22
+            "total": 23
         },
         "chevalier|dragon squelettes": {
             "wins": 21,
@@ -3756,9 +3756,9 @@
             "total": 32
         },
         "gardes|geant royal": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "fleche|geant royal": {
             "wins": 1,
@@ -3791,9 +3791,9 @@
             "total": 14
         },
         "archeres|fleche": {
-            "wins": 14,
+            "wins": 15,
             "losses": 8,
-            "total": 22
+            "total": 23
         },
         "cabane de gobelin|electrocution": {
             "wins": 4,
@@ -3811,9 +3811,9 @@
             "total": 12
         },
         "archeres|gobelin a lance": {
-            "wins": 18,
+            "wins": 20,
             "losses": 7,
-            "total": 25
+            "total": 27
         },
         "archeres|pierre tombale": {
             "wins": 2,
@@ -4011,9 +4011,9 @@
             "total": 10
         },
         "fut a barbare|mini p.e.k.k.a": {
-            "wins": 23,
+            "wins": 24,
             "losses": 9,
-            "total": 32
+            "total": 33
         },
         "esprit de feu|horde de gargouille": {
             "wins": 3,
@@ -4146,9 +4146,9 @@
             "total": 3
         },
         "fleche|mini p.e.k.k.a": {
-            "wins": 18,
+            "wins": 19,
             "losses": 12,
-            "total": 30
+            "total": 31
         },
         "bebe dragon|cabane de barbares": {
             "wins": 4,
@@ -4601,9 +4601,9 @@
             "total": 2
         },
         "mini p.e.k.k.a|mortier": {
-            "wins": 5,
+            "wins": 6,
             "losses": 5,
-            "total": 10
+            "total": 11
         },
         "gobelin a sarbacane|mortier": {
             "wins": 3,
@@ -4656,9 +4656,9 @@
             "total": 15
         },
         "chevalier|chevaucheur de cochon": {
-            "wins": 11,
+            "wins": 12,
             "losses": 9,
-            "total": 20
+            "total": 21
         },
         "cabane de barbares|mega gargouille": {
             "wins": 9,
@@ -4846,9 +4846,9 @@
             "total": 3
         },
         "belier de combat|geant royal": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "cabane de gobelin|chevalier": {
             "wins": 0,
@@ -5511,9 +5511,9 @@
             "total": 10
         },
         "chevalier|fut a barbare": {
-            "wins": 4,
+            "wins": 5,
             "losses": 4,
-            "total": 8
+            "total": 9
         },
         "archeres|belier de combat": {
             "wins": 20,
@@ -5826,9 +5826,9 @@
             "total": 4
         },
         "fournaise|squelettes": {
-            "wins": 11,
+            "wins": 12,
             "losses": 4,
-            "total": 15
+            "total": 16
         },
         "chevaucheur de cochon|fournaise": {
             "wins": 2,
@@ -5841,9 +5841,9 @@
             "total": 5
         },
         "fleche|squelettes": {
-            "wins": 6,
+            "wins": 7,
             "losses": 3,
-            "total": 9
+            "total": 10
         },
         "fleche|mousquetaire": {
             "wins": 4,
@@ -5871,9 +5871,9 @@
             "total": 1
         },
         "archeres|mousquetaire": {
-            "wins": 2,
+            "wins": 3,
             "losses": 2,
-            "total": 4
+            "total": 5
         },
         "electrocuteur|mousquetaire": {
             "wins": 0,
@@ -6046,9 +6046,9 @@
             "total": 6
         },
         "dragon squelettes|electro-esprit": {
-            "wins": 13,
+            "wins": 14,
             "losses": 8,
-            "total": 21
+            "total": 22
         },
         "electro-esprit|gobelin a sarbacane": {
             "wins": 8,
@@ -6161,9 +6161,9 @@
             "total": 10
         },
         "fleche|gobelin a lance": {
-            "wins": 11,
+            "wins": 12,
             "losses": 5,
-            "total": 16
+            "total": 17
         },
         "cabane de gobelin|fleche": {
             "wins": 0,
@@ -6221,9 +6221,9 @@
             "total": 11
         },
         "armee de squelettes|chevalier": {
-            "wins": 7,
+            "wins": 8,
             "losses": 8,
-            "total": 15
+            "total": 16
         },
         "boule de neige|prince": {
             "wins": 10,
@@ -6521,9 +6521,9 @@
             "total": 13
         },
         "fournaise|mini p.e.k.k.a": {
-            "wins": 25,
+            "wins": 26,
             "losses": 11,
-            "total": 36
+            "total": 37
         },
         "esprit de feu|fournaise": {
             "wins": 3,
@@ -6616,9 +6616,9 @@
             "total": 3
         },
         "electro-esprit|geant royal": {
-            "wins": 2,
+            "wins": 3,
             "losses": 4,
-            "total": 6
+            "total": 7
         },
         "electro-esprit|geant": {
             "wins": 1,
@@ -6641,9 +6641,9 @@
             "total": 14
         },
         "chevalier|mortier": {
-            "wins": 7,
+            "wins": 8,
             "losses": 2,
-            "total": 9
+            "total": 10
         },
         "chevalier|tour de l'enfer": {
             "wins": 5,
@@ -6801,9 +6801,9 @@
             "total": 22
         },
         "buche|chevaucheur de cochon": {
-            "wins": 6,
+            "wins": 7,
             "losses": 8,
-            "total": 14
+            "total": 15
         },
         "buche|electrocution": {
             "wins": 9,
@@ -6966,9 +6966,9 @@
             "total": 31
         },
         "buche|gobelin a lance": {
-            "wins": 10,
+            "wins": 11,
             "losses": 8,
-            "total": 18
+            "total": 19
         },
         "buche|fournaise": {
             "wins": 5,
@@ -7531,14 +7531,14 @@
             "total": 10
         },
         "fantome royal|mini p.e.k.k.a": {
-            "wins": 22,
+            "wins": 23,
             "losses": 17,
-            "total": 39
+            "total": 40
         },
         "fut a squelettes|squelettes": {
             "wins": 13,
-            "losses": 7,
-            "total": 20
+            "losses": 8,
+            "total": 21
         },
         "fournaise|mousquetaire": {
             "wins": 0,
@@ -7622,8 +7622,8 @@
         },
         "chevaucheur de cochon|fut a squelettes": {
             "wins": 8,
-            "losses": 5,
-            "total": 13
+            "losses": 6,
+            "total": 14
         },
         "archeres|fut a squelettes": {
             "wins": 3,
@@ -7766,9 +7766,9 @@
             "total": 8
         },
         "electro-esprit|gobelin a lance": {
-            "wins": 17,
+            "wins": 18,
             "losses": 13,
-            "total": 30
+            "total": 31
         },
         "electro-esprit|roquette": {
             "wins": 4,
@@ -7881,9 +7881,9 @@
             "total": 11
         },
         "electro-esprit|valkyrie": {
-            "wins": 0,
+            "wins": 1,
             "losses": 3,
-            "total": 3
+            "total": 4
         },
         "chevaucheur de cochon|electro-esprit": {
             "wins": 2,
@@ -8236,9 +8236,9 @@
             "total": 5
         },
         "armee de squelettes|electro-esprit": {
-            "wins": 8,
+            "wins": 10,
             "losses": 5,
-            "total": 13
+            "total": 15
         },
         "armee de squelettes|foudre": {
             "wins": 3,
@@ -8381,9 +8381,9 @@
             "total": 9
         },
         "belier de combat|electro-esprit": {
-            "wins": 13,
+            "wins": 15,
             "losses": 6,
-            "total": 19
+            "total": 21
         },
         "electrocuteur|geant royal": {
             "wins": 1,
@@ -8451,9 +8451,9 @@
             "total": 4
         },
         "fut a barbare|mousquetaire": {
-            "wins": 5,
+            "wins": 6,
             "losses": 2,
-            "total": 7
+            "total": 8
         },
         "golem|prince tenebreux": {
             "wins": 2,
@@ -8771,9 +8771,9 @@
             "total": 2
         },
         "electro-sorcier|geant royal": {
-            "wins": 4,
+            "wins": 5,
             "losses": 0,
-            "total": 4
+            "total": 5
         },
         "fripons|petit prince": {
             "wins": 1,
@@ -9001,9 +9001,9 @@
             "total": 5
         },
         "barbares d'elite|fantome royal": {
-            "wins": 5,
+            "wins": 6,
             "losses": 2,
-            "total": 7
+            "total": 8
         },
         "barbares d'elite|chevalier": {
             "wins": 4,
@@ -9046,14 +9046,14 @@
             "total": 8
         },
         "fantome royal|mortier": {
-            "wins": 5,
+            "wins": 6,
             "losses": 5,
-            "total": 10
+            "total": 11
         },
         "chevalier|fantome royal": {
-            "wins": 18,
+            "wins": 19,
             "losses": 10,
-            "total": 28
+            "total": 29
         },
         "electro-esprit|fantome royal": {
             "wins": 7,
@@ -9206,9 +9206,9 @@
             "total": 3
         },
         "chasseur|fantome royal": {
-            "wins": 11,
+            "wins": 12,
             "losses": 7,
-            "total": 18
+            "total": 19
         },
         "bombardier|chasseur": {
             "wins": 1,
@@ -9451,9 +9451,9 @@
             "total": 4
         },
         "archeres|fournaise": {
-            "wins": 5,
+            "wins": 6,
             "losses": 3,
-            "total": 8
+            "total": 9
         },
         "bombardier|bouliste": {
             "wins": 0,
@@ -9806,9 +9806,9 @@
             "total": 1
         },
         "buche|fantome royal": {
-            "wins": 11,
+            "wins": 12,
             "losses": 8,
-            "total": 19
+            "total": 20
         },
         "buche|extracteur d elixir": {
             "wins": 0,
@@ -9891,9 +9891,9 @@
             "total": 7
         },
         "armee de squelettes|maitre mineur": {
-            "wins": 3,
+            "wins": 4,
             "losses": 2,
-            "total": 5
+            "total": 6
         },
         "foreuse gobeline|maitre mineur": {
             "wins": 0,
@@ -10066,9 +10066,9 @@
             "total": 3
         },
         "armee de squelettes|fut a barbare": {
-            "wins": 3,
+            "wins": 4,
             "losses": 2,
-            "total": 5
+            "total": 6
         },
         "cage gobeline|esprit de feu": {
             "wins": 1,
@@ -10141,9 +10141,9 @@
             "total": 1
         },
         "chevaucheur de cochon|fantome royal": {
-            "wins": 6,
+            "wins": 8,
             "losses": 6,
-            "total": 12
+            "total": 14
         },
         "dragon squelettes|fantome royal": {
             "wins": 26,
@@ -10156,9 +10156,9 @@
             "total": 40
         },
         "armee de squelettes|fantome royal": {
-            "wins": 7,
+            "wins": 8,
             "losses": 6,
-            "total": 13
+            "total": 14
         },
         "electro-esprit|fut a gobelin": {
             "wins": 0,
@@ -10296,14 +10296,14 @@
             "total": 2
         },
         "dragon de l'enfer|gardes": {
-            "wins": 6,
+            "wins": 7,
             "losses": 1,
-            "total": 7
+            "total": 8
         },
         "dragon de l'enfer|fantome royal": {
-            "wins": 2,
+            "wins": 3,
             "losses": 3,
-            "total": 5
+            "total": 6
         },
         "fantome royal|fut a gobelin": {
             "wins": 5,
@@ -10311,9 +10311,9 @@
             "total": 12
         },
         "fantome royal|gardes": {
-            "wins": 20,
+            "wins": 21,
             "losses": 9,
-            "total": 29
+            "total": 30
         },
         "cage gobeline|gargouille": {
             "wins": 4,
@@ -10776,9 +10776,9 @@
             "total": 1
         },
         "buisson suspicieux|gobelin a lance": {
-            "wins": 4,
+            "wins": 5,
             "losses": 4,
-            "total": 8
+            "total": 9
         },
         "buisson suspicieux|sapeurs": {
             "wins": 2,
@@ -10956,9 +10956,9 @@
             "total": 4
         },
         "fantome royal|gobelin a lance": {
-            "wins": 15,
+            "wins": 17,
             "losses": 6,
-            "total": 21
+            "total": 23
         },
         "buche|cage gobeline": {
             "wins": 3,
@@ -11036,9 +11036,9 @@
             "total": 21
         },
         "gang de gobelin|gardes": {
-            "wins": 22,
+            "wins": 23,
             "losses": 8,
-            "total": 30
+            "total": 31
         },
         "mega gargouille|ronin": {
             "wins": 1,
@@ -11111,9 +11111,9 @@
             "total": 5
         },
         "archeres|fantome royal": {
-            "wins": 14,
+            "wins": 15,
             "losses": 6,
-            "total": 20
+            "total": 21
         },
         "bombardier|horde de gargouille": {
             "wins": 1,
@@ -11381,9 +11381,9 @@
             "total": 2
         },
         "gobelin a lance|malediction gobeline": {
-            "wins": 2,
+            "wins": 3,
             "losses": 4,
-            "total": 6
+            "total": 7
         },
         "golem d'elixir|malediction gobeline": {
             "wins": 0,
@@ -11666,9 +11666,9 @@
             "total": 3
         },
         "chasseur|chevaucheur de cochon": {
-            "wins": 1,
+            "wins": 2,
             "losses": 2,
-            "total": 3
+            "total": 4
         },
         "chevaucheur de cochon|ronces": {
             "wins": 0,
@@ -11677,8 +11677,8 @@
         },
         "chevaucheur de cochon|electro-sorcier": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "chasseur|ronces": {
             "wins": 0,
@@ -11766,9 +11766,9 @@
             "total": 3
         },
         "chevaucheur de cochon|gardes": {
-            "wins": 2,
-            "losses": 2,
-            "total": 4
+            "wins": 3,
+            "losses": 3,
+            "total": 6
         },
         "electro-esprit|sapeurs": {
             "wins": 1,
@@ -11866,9 +11866,9 @@
             "total": 3
         },
         "electro-esprit|malediction gobeline": {
-            "wins": 6,
+            "wins": 7,
             "losses": 4,
-            "total": 10
+            "total": 11
         },
         "malediction gobeline|prince tenebreux": {
             "wins": 10,
@@ -11982,8 +11982,8 @@
         },
         "fut a squelettes|roi squelette": {
             "wins": 9,
-            "losses": 1,
-            "total": 10
+            "losses": 2,
+            "total": 11
         },
         "esprit de glace|roi squelette": {
             "wins": 11,
@@ -12076,9 +12076,9 @@
             "total": 3
         },
         "fut a barbare|malediction gobeline": {
-            "wins": 2,
+            "wins": 3,
             "losses": 2,
-            "total": 4
+            "total": 5
         },
         "fut a barbare|ronces": {
             "wins": 0,
@@ -12096,9 +12096,9 @@
             "total": 8
         },
         "gang de gobelin|malediction gobeline": {
-            "wins": 7,
+            "wins": 8,
             "losses": 9,
-            "total": 16
+            "total": 17
         },
         "gobelins|malediction gobeline": {
             "wins": 0,
@@ -12391,9 +12391,9 @@
             "total": 3
         },
         "fantome royal|fut a barbare": {
-            "wins": 2,
+            "wins": 4,
             "losses": 2,
-            "total": 4
+            "total": 6
         },
         "fantome royal|zappy": {
             "wins": 4,
@@ -12431,14 +12431,14 @@
             "total": 2
         },
         "golem de glace|mini p.e.k.k.a": {
-            "wins": 2,
+            "wins": 3,
             "losses": 3,
-            "total": 5
+            "total": 6
         },
         "fournaise|golem de glace": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "gel|golem de glace": {
             "wins": 2,
@@ -12536,9 +12536,9 @@
             "total": 1
         },
         "gobelin a lance|mousquetaire": {
-            "wins": 2,
+            "wins": 3,
             "losses": 3,
-            "total": 5
+            "total": 6
         },
         "cabane de gobelin|recrues royales": {
             "wins": 0,
@@ -12576,9 +12576,9 @@
             "total": 2
         },
         "buche|chasseur": {
-            "wins": 5,
+            "wins": 6,
             "losses": 5,
-            "total": 10
+            "total": 11
         },
         "bebe dragon|mega chevalier": {
             "wins": 3,
@@ -12616,9 +12616,9 @@
             "total": 15
         },
         "buche|gardes": {
-            "wins": 11,
+            "wins": 12,
             "losses": 7,
-            "total": 18
+            "total": 19
         },
         "gardes|gel": {
             "wins": 4,
@@ -12656,9 +12656,9 @@
             "total": 6
         },
         "dragon de l'enfer|dragon squelettes": {
-            "wins": 4,
+            "wins": 5,
             "losses": 1,
-            "total": 5
+            "total": 6
         },
         "dragon squelettes|gel": {
             "wins": 5,
@@ -12866,9 +12866,9 @@
             "total": 4
         },
         "chevaucheur de cochon|mortier": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fut a gobelin|poison": {
             "wins": 1,
@@ -12921,9 +12921,9 @@
             "total": 10
         },
         "fleche|fournaise": {
-            "wins": 2,
+            "wins": 3,
             "losses": 2,
-            "total": 4
+            "total": 5
         },
         "cabane de gobelin|electro-esprit": {
             "wins": 0,
@@ -13111,14 +13111,14 @@
             "total": 8
         },
         "dragon de l'enfer|electro-esprit": {
-            "wins": 8,
+            "wins": 9,
             "losses": 2,
-            "total": 10
+            "total": 11
         },
         "archeres|dragon de l'enfer": {
-            "wins": 2,
+            "wins": 3,
             "losses": 5,
-            "total": 7
+            "total": 8
         },
         "dragon de l'enfer|prince tenebreux": {
             "wins": 6,
@@ -13226,9 +13226,9 @@
             "total": 2
         },
         "bouliste|gang de gobelin": {
-            "wins": 4,
+            "wins": 5,
             "losses": 3,
-            "total": 7
+            "total": 8
         },
         "archeres|bouliste": {
             "wins": 0,
@@ -13256,9 +13256,9 @@
             "total": 2
         },
         "dragon de l'enfer|fut a barbare": {
-            "wins": 2,
+            "wins": 3,
             "losses": 2,
-            "total": 4
+            "total": 5
         },
         "archeres|boule de neige": {
             "wins": 0,
@@ -13406,9 +13406,9 @@
             "total": 5
         },
         "armee de squelettes|valkyrie": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "cabane de gobelin|poison": {
             "wins": 0,
@@ -14266,14 +14266,14 @@
             "total": 16
         },
         "malediction gobeline|mini p.e.k.k.a": {
-            "wins": 6,
+            "wins": 7,
             "losses": 7,
-            "total": 13
+            "total": 14
         },
         "chevalier|malediction gobeline": {
-            "wins": 9,
+            "wins": 10,
             "losses": 4,
-            "total": 13
+            "total": 14
         },
         "guerrisseuse armee|malediction gobeline": {
             "wins": 1,
@@ -14856,9 +14856,9 @@
             "total": 1
         },
         "electro-esprit|electro-sorcier": {
-            "wins": 2,
+            "wins": 3,
             "losses": 4,
-            "total": 6
+            "total": 7
         },
         "electro-sorcier|mini p.e.k.k.a": {
             "wins": 11,
@@ -15711,9 +15711,9 @@
             "total": 7
         },
         "fantome royal|mousquetaire": {
-            "wins": 8,
+            "wins": 9,
             "losses": 2,
-            "total": 10
+            "total": 11
         },
         "cavabeliere|mousquetaire": {
             "wins": 2,
@@ -16196,14 +16196,14 @@
             "total": 7
         },
         "bourreau|dragon squelettes": {
-            "wins": 5,
+            "wins": 6,
             "losses": 2,
-            "total": 7
+            "total": 8
         },
         "bourreau|gobelin a lance": {
-            "wins": 3,
+            "wins": 4,
             "losses": 3,
-            "total": 6
+            "total": 7
         },
         "fournaise|tour de l'enfer": {
             "wins": 2,
@@ -16236,9 +16236,9 @@
             "total": 2
         },
         "bouliste|gobelin a lance": {
-            "wins": 4,
+            "wins": 5,
             "losses": 2,
-            "total": 6
+            "total": 7
         },
         "bouliste|guerrisseuse armee": {
             "wins": 3,
@@ -16256,9 +16256,9 @@
             "total": 3
         },
         "chevalier d'or|gobelin a lance": {
-            "wins": 18,
+            "wins": 19,
             "losses": 5,
-            "total": 23
+            "total": 24
         },
         "chevalier d'or|guerrisseuse armee": {
             "wins": 12,
@@ -16346,9 +16346,9 @@
             "total": 14
         },
         "gardes|malediction gobeline": {
-            "wins": 5,
+            "wins": 6,
             "losses": 3,
-            "total": 8
+            "total": 9
         },
         "bucheron|malediction gobeline": {
             "wins": 6,
@@ -16401,9 +16401,9 @@
             "total": 1
         },
         "chevalier d'or|dragon de l'enfer": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "chevalier d'or|electrocuteur": {
             "wins": 2,
@@ -16416,9 +16416,9 @@
             "total": 2
         },
         "archeres|chevalier d'or": {
-            "wins": 17,
+            "wins": 18,
             "losses": 5,
-            "total": 22
+            "total": 23
         },
         "electro-dragon|tour a bombe": {
             "wins": 1,
@@ -16442,8 +16442,8 @@
         },
         "electro-sorcier|fut a squelettes": {
             "wins": 5,
-            "losses": 3,
-            "total": 8
+            "losses": 4,
+            "total": 9
         },
         "boule de neige|electro-sorcier": {
             "wins": 3,
@@ -16586,9 +16586,9 @@
             "total": 2
         },
         "bourreau|electro-esprit": {
-            "wins": 4,
+            "wins": 6,
             "losses": 3,
-            "total": 7
+            "total": 9
         },
         "berserker|bourreau": {
             "wins": 2,
@@ -16892,8 +16892,8 @@
         },
         "electro-sorcier|squelettes": {
             "wins": 5,
-            "losses": 4,
-            "total": 9
+            "losses": 5,
+            "total": 10
         },
         "cavabeliere|tornade": {
             "wins": 0,
@@ -16941,9 +16941,9 @@
             "total": 3
         },
         "electro-sorcier|valkyrie": {
-            "wins": 3,
+            "wins": 4,
             "losses": 1,
-            "total": 4
+            "total": 5
         },
         "electro-sorcier|seisme": {
             "wins": 4,
@@ -17026,9 +17026,9 @@
             "total": 5
         },
         "barbares d'elite|mousquetaire": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "barbares d'elite|machine volante": {
             "wins": 3,
@@ -17151,9 +17151,9 @@
             "total": 1
         },
         "archeres|barbares d'elite": {
-            "wins": 4,
+            "wins": 5,
             "losses": 1,
-            "total": 5
+            "total": 6
         },
         "barbares d'elite|malediction gobeline": {
             "wins": 4,
@@ -17171,9 +17171,9 @@
             "total": 3
         },
         "bouliste|electro-esprit": {
-            "wins": 3,
+            "wins": 4,
             "losses": 1,
-            "total": 4
+            "total": 5
         },
         "bucheron|geant royal": {
             "wins": 2,
@@ -17216,9 +17216,9 @@
             "total": 2
         },
         "bouliste|gardes": {
-            "wins": 2,
+            "wins": 3,
             "losses": 2,
-            "total": 4
+            "total": 5
         },
         "bouliste|chasseur": {
             "wins": 1,
@@ -17226,9 +17226,9 @@
             "total": 1
         },
         "electro-esprit|gardes": {
-            "wins": 15,
+            "wins": 18,
             "losses": 6,
-            "total": 21
+            "total": 24
         },
         "bucheron|electrocution": {
             "wins": 0,
@@ -17901,9 +17901,9 @@
             "total": 4
         },
         "chevalier d'or|fut a barbare": {
-            "wins": 10,
+            "wins": 11,
             "losses": 5,
-            "total": 15
+            "total": 16
         },
         "buche|fut a barbare": {
             "wins": 4,
@@ -18061,9 +18061,9 @@
             "total": 2
         },
         "barbares d'elite|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "machine gobeline|zappy": {
             "wins": 1,
@@ -18091,9 +18091,9 @@
             "total": 2
         },
         "chevalier d'or|mousquetaire": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "chevalier d'or|squelette geant": {
             "wins": 5,
@@ -18236,14 +18236,14 @@
             "total": 4
         },
         "bourreau|gang de gobelin": {
-            "wins": 6,
+            "wins": 7,
             "losses": 2,
-            "total": 8
+            "total": 9
         },
         "malediction gobeline|mortier": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "geant|miroir": {
             "wins": 0,
@@ -18716,14 +18716,14 @@
             "total": 3
         },
         "barbares d'elite|chevalier d'or": {
-            "wins": 5,
+            "wins": 6,
             "losses": 2,
-            "total": 7
+            "total": 8
         },
         "barbares d'elite|fut a barbare": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "buche|cavabeliere": {
             "wins": 1,
@@ -18756,14 +18756,14 @@
             "total": 2
         },
         "electro-sorcier|gardes": {
-            "wins": 3,
-            "losses": 2,
-            "total": 5
+            "wins": 4,
+            "losses": 3,
+            "total": 7
         },
         "belier de combat|electro-sorcier": {
-            "wins": 5,
-            "losses": 2,
-            "total": 7
+            "wins": 6,
+            "losses": 3,
+            "total": 9
         },
         "electro-sorcier|esprit de feu": {
             "wins": 2,
@@ -19006,9 +19006,9 @@
             "total": 5
         },
         "chevaucheur de cochon|malediction gobeline": {
-            "wins": 1,
+            "wins": 2,
             "losses": 2,
-            "total": 3
+            "total": 4
         },
         "belier de combat|malediction gobeline": {
             "wins": 5,
@@ -19056,9 +19056,9 @@
             "total": 1
         },
         "fantome royal|malediction gobeline": {
-            "wins": 11,
+            "wins": 12,
             "losses": 4,
-            "total": 15
+            "total": 16
         },
         "archeres|tornade": {
             "wins": 0,
@@ -19586,9 +19586,9 @@
             "total": 3
         },
         "bouliste|bourreau": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bouliste|chauves-souris": {
             "wins": 1,
@@ -19616,9 +19616,9 @@
             "total": 1
         },
         "chevalier d'or|fantome royal": {
-            "wins": 6,
+            "wins": 7,
             "losses": 4,
-            "total": 10
+            "total": 11
         },
         "chevalier d'or|gobelin explosif": {
             "wins": 3,
@@ -19757,8 +19757,8 @@
         },
         "electro-sorcier|roi squelette": {
             "wins": 2,
-            "losses": 0,
-            "total": 2
+            "losses": 1,
+            "total": 3
         },
         "chevalier d'or|seisme": {
             "wins": 4,
@@ -20432,13 +20432,13 @@
         },
         "belier de combat|roi squelette": {
             "wins": 3,
-            "losses": 2,
-            "total": 5
+            "losses": 3,
+            "total": 6
         },
         "roi squelette|squelettes": {
             "wins": 8,
-            "losses": 0,
-            "total": 8
+            "losses": 1,
+            "total": 9
         },
         "mini p.e.k.k.a|roi squelette": {
             "wins": 8,
@@ -20557,8 +20557,8 @@
         },
         "electro-sorcier|mamie sorciere": {
             "wins": 2,
-            "losses": 1,
-            "total": 3
+            "losses": 2,
+            "total": 4
         },
         "buisson suspicieux|mamie sorciere": {
             "wins": 2,
@@ -21876,9 +21876,9 @@
             "total": 3
         },
         "bourreau|cheffe des voleuses": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "bourreau|esprit de guerison": {
             "wins": 1,
@@ -21891,9 +21891,9 @@
             "total": 4
         },
         "cheffe des voleuses|dragon squelettes": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "cheffe des voleuses|gang de gobelin": {
             "wins": 5,
@@ -21916,9 +21916,9 @@
             "total": 2
         },
         "bourreau|maitre mineur": {
-            "wins": 4,
+            "wins": 5,
             "losses": 0,
-            "total": 4
+            "total": 5
         },
         "archer magique|bourreau": {
             "wins": 1,
@@ -21941,9 +21941,9 @@
             "total": 2
         },
         "electro-esprit|maitre mineur": {
-            "wins": 10,
+            "wins": 12,
             "losses": 0,
-            "total": 10
+            "total": 12
         },
         "archer magique|maitre mineur": {
             "wins": 1,
@@ -21956,9 +21956,9 @@
             "total": 2
         },
         "gang de gobelin|maitre mineur": {
-            "wins": 8,
+            "wins": 9,
             "losses": 0,
-            "total": 8
+            "total": 9
         },
         "fut a squelettes|maitre mineur": {
             "wins": 5,
@@ -21966,9 +21966,9 @@
             "total": 9
         },
         "cheffe des voleuses|electro-esprit": {
-            "wins": 3,
+            "wins": 4,
             "losses": 4,
-            "total": 7
+            "total": 8
         },
         "archer magique|cheffe des voleuses": {
             "wins": 1,
@@ -22161,9 +22161,9 @@
             "total": 1
         },
         "geant royal|maitre mineur": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "extracteur d elixir|geant royal": {
             "wins": 0,
@@ -22201,9 +22201,9 @@
             "total": 1
         },
         "bouliste|maitre mineur": {
-            "wins": 3,
+            "wins": 4,
             "losses": 1,
-            "total": 4
+            "total": 5
         },
         "electro-geant|extracteur d elixir": {
             "wins": 1,
@@ -22511,9 +22511,9 @@
             "total": 3
         },
         "buisson suspicieux|chasseur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "buisson suspicieux|machine volante": {
             "wins": 2,
@@ -22521,14 +22521,14 @@
             "total": 3
         },
         "buisson suspicieux|gardes": {
-            "wins": 3,
+            "wins": 4,
             "losses": 1,
-            "total": 4
+            "total": 5
         },
         "buche|buisson suspicieux": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "buche|chauves-souris": {
             "wins": 2,
@@ -22657,8 +22657,8 @@
         },
         "mamie sorciere|squelettes": {
             "wins": 3,
-            "losses": 1,
-            "total": 4
+            "losses": 2,
+            "total": 5
         },
         "mamie sorciere|mini p.e.k.k.a": {
             "wins": 1,
@@ -22681,14 +22681,14 @@
             "total": 2
         },
         "belier de combat|dragon de l'enfer": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "dragon de l'enfer|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "machine gobeline|p.e.k.k.a": {
             "wins": 1,
@@ -22761,9 +22761,9 @@
             "total": 1
         },
         "fut a barbare|mortier": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fut a barbare|sorciere de la nuit": {
             "wins": 1,
@@ -22932,8 +22932,8 @@
         },
         "fut a squelettes|mamie sorciere": {
             "wins": 3,
-            "losses": 0,
-            "total": 3
+            "losses": 1,
+            "total": 4
         },
         "chevalier d'or|mamie sorciere": {
             "wins": 1,
@@ -23036,9 +23036,9 @@
             "total": 1
         },
         "belier de combat|bourreau": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "archeres|bourreau": {
             "wins": 4,
@@ -23191,9 +23191,9 @@
             "total": 2
         },
         "bourreau|malediction gobeline": {
-            "wins": 1,
+            "wins": 2,
             "losses": 2,
-            "total": 3
+            "total": 4
         },
         "geante runique|malediction gobeline": {
             "wins": 2,
@@ -23206,9 +23206,9 @@
             "total": 2
         },
         "belier de combat|cheffe des voleuses": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "charrette a canon|cheffe des voleuses": {
             "wins": 1,
@@ -23221,9 +23221,9 @@
             "total": 1
         },
         "cheffe des voleuses|gardes": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "belier de combat|charrette a canon": {
             "wins": 1,
@@ -23261,9 +23261,9 @@
             "total": 5
         },
         "belier de combat|maitre mineur": {
-            "wins": 5,
+            "wins": 6,
             "losses": 1,
-            "total": 6
+            "total": 7
         },
         "dragon de l'enfer|maitre mineur": {
             "wins": 3,
@@ -23271,9 +23271,9 @@
             "total": 3
         },
         "gardes|maitre mineur": {
-            "wins": 7,
+            "wins": 9,
             "losses": 0,
-            "total": 7
+            "total": 9
         },
         "guerrisseuse armee|maitre mineur": {
             "wins": 3,
@@ -23281,24 +23281,24 @@
             "total": 5
         },
         "armee de squelettes|dragon de l'enfer": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "bourreau|dragon de l'enfer": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|bourreau": {
-            "wins": 5,
+            "wins": 6,
             "losses": 1,
-            "total": 6
+            "total": 7
         },
         "bourreau|gardes": {
-            "wins": 3,
+            "wins": 5,
             "losses": 0,
-            "total": 3
+            "total": 5
         },
         "poison|roi squelette": {
             "wins": 0,
@@ -23966,9 +23966,9 @@
             "total": 1
         },
         "gobelin a lance|maitre mineur": {
-            "wins": 11,
+            "wins": 13,
             "losses": 2,
-            "total": 13
+            "total": 15
         },
         "geante runique|maitre mineur": {
             "wins": 1,
@@ -24327,8 +24327,8 @@
         },
         "belier de combat|mamie sorciere": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "machine volante|mamie sorciere": {
             "wins": 1,
@@ -24466,9 +24466,9 @@
             "total": 2
         },
         "fournaise|maitre mineur": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "bucheron|gobelin geant": {
             "wins": 1,
@@ -24541,9 +24541,9 @@
             "total": 4
         },
         "maitre mineur|mini p.e.k.k.a": {
-            "wins": 7,
+            "wins": 8,
             "losses": 0,
-            "total": 7
+            "total": 8
         },
         "cabane de barbares|maitre mineur": {
             "wins": 2,
@@ -24847,8 +24847,8 @@
         },
         "gardes|roi squelette": {
             "wins": 3,
-            "losses": 0,
-            "total": 3
+            "losses": 1,
+            "total": 4
         },
         "electrocution|roi squelette": {
             "wins": 1,
@@ -24946,9 +24946,9 @@
             "total": 1
         },
         "buisson suspicieux|fantome royal": {
-            "wins": 3,
+            "wins": 4,
             "losses": 1,
-            "total": 4
+            "total": 5
         },
         "gobelin a lance|tesla": {
             "wins": 2,
@@ -25256,9 +25256,9 @@
             "total": 1
         },
         "archeres|maitre mineur": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "fantome royal|maitre mineur": {
             "wins": 3,
@@ -25601,9 +25601,9 @@
             "total": 2
         },
         "armee de squelettes|cheffe des voleuses": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|sorciere de la nuit": {
             "wins": 0,
@@ -26101,9 +26101,9 @@
             "total": 1
         },
         "electro-sorcier|maitre mineur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "maitre mineur|ronces": {
             "wins": 1,
@@ -26536,9 +26536,9 @@
             "total": 2
         },
         "fleche|maitre mineur": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "pierre tombale|reine des archers": {
             "wins": 1,
@@ -26646,9 +26646,9 @@
             "total": 1
         },
         "armee de squelettes|electro-sorcier": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "armee de squelettes|sorcier de glace": {
             "wins": 1,
@@ -26831,9 +26831,9 @@
             "total": 1
         },
         "maitre mineur|malediction gobeline": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "chevaucheur de cochon|maitre mineur": {
             "wins": 0,
@@ -27386,9 +27386,9 @@
             "total": 1
         },
         "geant royal|valkyrie": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "barbares|fournaise": {
             "wins": 1,
@@ -27486,9 +27486,9 @@
             "total": 1
         },
         "armee de squelettes|malediction gobeline": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "ballon|bourreau": {
             "wins": 0,
@@ -28394,6 +28394,106 @@
             "wins": 1,
             "losses": 0,
             "total": 1
+        },
+        "bouliste|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chasseur|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fantome royal|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gardes|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gobelin a lance|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|chevaucheur de cochon": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "cheffe des voleuses|dragon de l'enfer": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "golem de glace|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "maitre mineur|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "dragon de l'enfer|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|dragon de l'enfer": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "mamie sorciere|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "gardes|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
         }
     },
     "Triplets": {
@@ -28653,9 +28753,9 @@
             "total": 2
         },
         "dragon squelettes|electro-esprit|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "dragon squelettes|prince tenebreux|sorciere": {
             "wins": 2,
@@ -28883,9 +28983,9 @@
             "total": 1
         },
         "buche|fantome royal|gardes": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "buche|cage gobeline|fantome royal": {
             "wins": 0,
@@ -31108,9 +31208,9 @@
             "total": 1
         },
         "chevalier|chevaucheur de cochon|mini p.e.k.k.a": {
-            "wins": 2,
+            "wins": 3,
             "losses": 2,
-            "total": 4
+            "total": 5
         },
         "boule de neige|chevalier|roquette": {
             "wins": 0,
@@ -31663,9 +31763,9 @@
             "total": 3
         },
         "chasseur|fantome royal|gardes": {
-            "wins": 3,
+            "wins": 4,
             "losses": 1,
-            "total": 4
+            "total": 5
         },
         "chasseur|fantome royal|gang de gobelin": {
             "wins": 1,
@@ -33128,9 +33228,9 @@
             "total": 2
         },
         "bouliste|gang de gobelin|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bouliste|buisson suspicieux|gang de gobelin": {
             "wins": 2,
@@ -34353,9 +34453,9 @@
             "total": 2
         },
         "archeres|chevalier d'or|fut a barbare": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "archeres|fut a barbare|gang de gobelin": {
             "wins": 1,
@@ -35909,8 +36009,8 @@
         },
         "belier de combat|fut a squelettes|gardes": {
             "wins": 1,
-            "losses": 2,
-            "total": 3
+            "losses": 3,
+            "total": 4
         },
         "belier de combat|fut a squelettes|gang de gobelin": {
             "wins": 6,
@@ -36088,9 +36188,9 @@
             "total": 5
         },
         "gang de gobelin|gardes|gobelin a lance": {
-            "wins": 8,
+            "wins": 9,
             "losses": 0,
-            "total": 8
+            "total": 9
         },
         "electrocution|gardes|prince tenebreux": {
             "wins": 3,
@@ -36769,8 +36869,8 @@
         },
         "belier de combat|fut a squelettes|squelettes": {
             "wins": 3,
-            "losses": 1,
-            "total": 4
+            "losses": 2,
+            "total": 5
         },
         "chasseur|fut a squelettes|prince tenebreux": {
             "wins": 0,
@@ -37048,9 +37148,9 @@
             "total": 1
         },
         "barbares d'elite|fantome royal|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "electro-sorcier|machine gobeline|zappy": {
             "wins": 1,
@@ -37148,9 +37248,9 @@
             "total": 1
         },
         "chevalier d'or|fut a barbare|mousquetaire": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fut a barbare|gobelin a sarbacane|mousquetaire": {
             "wins": 1,
@@ -38023,9 +38123,9 @@
             "total": 1
         },
         "bouliste|electro-esprit|gardes": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "bouliste|gardes|tour a bombe": {
             "wins": 0,
@@ -38448,9 +38548,9 @@
             "total": 2
         },
         "archeres|chevalier d'or|gobelin a lance": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "archeres|electro-esprit|geante runique": {
             "wins": 1,
@@ -40658,9 +40758,9 @@
             "total": 1
         },
         "archeres|fournaise|squelettes": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "archeres|fantome royal|fournaise": {
             "wins": 1,
@@ -40668,9 +40768,9 @@
             "total": 2
         },
         "archeres|fournaise|mini p.e.k.k.a": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "chasseur|fournaise|sorciere": {
             "wins": 1,
@@ -40708,9 +40808,9 @@
             "total": 1
         },
         "fournaise|mini p.e.k.k.a|squelettes": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "archeres|geant|sorciere": {
             "wins": 2,
@@ -40823,9 +40923,9 @@
             "total": 2
         },
         "archeres|mini p.e.k.k.a|squelettes": {
-            "wins": 7,
+            "wins": 8,
             "losses": 1,
-            "total": 8
+            "total": 9
         },
         "archeres|fantome royal|mini p.e.k.k.a": {
             "wins": 3,
@@ -42243,9 +42343,9 @@
             "total": 1
         },
         "bouliste|gang de gobelin|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "bouliste|gardes|tornade": {
             "wins": 0,
@@ -43013,9 +43113,9 @@
             "total": 1
         },
         "fantome royal|gobelin a lance|mousquetaire": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "electrocution|fantome royal|gobelin a lance": {
             "wins": 2,
@@ -45448,9 +45548,9 @@
             "total": 2
         },
         "buche|chasseur|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 3,
-            "total": 4
+            "total": 5
         },
         "buche|chasseur|mini p.e.k.k.a": {
             "wins": 0,
@@ -47458,9 +47558,9 @@
             "total": 1
         },
         "archeres|barbares d'elite|chevalier d'or": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "barbares d'elite|chevalier d'or|guerrisseuse armee": {
             "wins": 1,
@@ -47473,9 +47573,9 @@
             "total": 1
         },
         "barbares d'elite|chevalier d'or|fut a barbare": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "barbares d'elite|chevalier d'or|esprit de glace": {
             "wins": 2,
@@ -47498,9 +47598,9 @@
             "total": 1
         },
         "archeres|barbares d'elite|fut a barbare": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "archeres|barbares d'elite|esprit de glace": {
             "wins": 1,
@@ -48329,8 +48429,8 @@
         },
         "belier de combat|electro-sorcier|fut a squelettes": {
             "wins": 2,
-            "losses": 0,
-            "total": 2
+            "losses": 1,
+            "total": 3
         },
         "belier de combat|dragon squelettes|fut a squelettes": {
             "wins": 3,
@@ -48644,8 +48744,8 @@
         },
         "belier de combat|electro-sorcier|squelettes": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "fut a squelettes|mini p.e.k.k.a|squelettes": {
             "wins": 9,
@@ -48654,8 +48754,8 @@
         },
         "electro-sorcier|fut a squelettes|squelettes": {
             "wins": 1,
-            "losses": 1,
-            "total": 2
+            "losses": 2,
+            "total": 3
         },
         "fut a squelettes|gang de gobelin|squelettes": {
             "wins": 5,
@@ -49933,9 +50033,9 @@
             "total": 1
         },
         "buche|gardes|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "dragon squelettes|gardes|gobelin a lance": {
             "wins": 3,
@@ -50764,8 +50864,8 @@
         },
         "chevaucheur de cochon|fut a squelettes|squelettes": {
             "wins": 2,
-            "losses": 0,
-            "total": 2
+            "losses": 1,
+            "total": 3
         },
         "chevaucheur de cochon|mineur|ronin": {
             "wins": 1,
@@ -50968,9 +51068,9 @@
             "total": 1
         },
         "chevalier|fantome royal|mini p.e.k.k.a": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "chevalier|mini p.e.k.k.a|miroir": {
             "wins": 1,
@@ -51123,9 +51223,9 @@
             "total": 1
         },
         "buche|fantome royal|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "dragon squelettes|fantome royal|squelette geant": {
             "wins": 1,
@@ -52503,9 +52603,9 @@
             "total": 1
         },
         "fournaise|gobelin a lance|mini p.e.k.k.a": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "bucheron|electro-esprit|fournaise": {
             "wins": 3,
@@ -52773,14 +52873,14 @@
             "total": 2
         },
         "chevalier|malediction gobeline|mini p.e.k.k.a": {
-            "wins": 1,
+            "wins": 2,
             "losses": 3,
-            "total": 4
+            "total": 5
         },
         "chevalier|chevaucheur de cochon|malediction gobeline": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "archeres|bucheron|chevalier": {
             "wins": 1,
@@ -52888,9 +52988,9 @@
             "total": 1
         },
         "chevaucheur de cochon|malediction gobeline|mini p.e.k.k.a": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "buche|chevaucheur de cochon|mini p.e.k.k.a": {
             "wins": 1,
@@ -53038,9 +53138,9 @@
             "total": 1
         },
         "chasseur|fantome royal|gobelin a lance": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "mini p.e.k.k.a|mousquetaire|tour a bombe": {
             "wins": 0,
@@ -53508,9 +53608,9 @@
             "total": 3
         },
         "electro-esprit|gardes|malediction gobeline": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "electro-esprit|fripons|gardes": {
             "wins": 2,
@@ -56533,9 +56633,9 @@
             "total": 1
         },
         "electro-esprit|gang de gobelin|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "chevalier d'or|esprit de glace|fut a squelettes": {
             "wins": 2,
@@ -60748,9 +60848,9 @@
             "total": 1
         },
         "bouliste|bourreau|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bouliste|bourreau|chauves-souris": {
             "wins": 1,
@@ -61053,9 +61153,9 @@
             "total": 3
         },
         "archeres|chevalier d'or|fantome royal": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "bucheron|colis royal|fantome royal": {
             "wins": 3,
@@ -63133,9 +63233,9 @@
             "total": 2
         },
         "chevalier|fut a barbare|malediction gobeline": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "chevalier|electro-esprit|malediction gobeline": {
             "wins": 2,
@@ -63233,9 +63333,9 @@
             "total": 1
         },
         "electro-esprit|gang de gobelin|malediction gobeline": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "electro-esprit|fut a barbare|malediction gobeline": {
             "wins": 1,
@@ -64628,9 +64728,9 @@
             "total": 1
         },
         "electro-esprit|gobelin a lance|malediction gobeline": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "electro-geant|malediction gobeline|poison": {
             "wins": 0,
@@ -65543,9 +65643,9 @@
             "total": 1
         },
         "archeres|barbares d'elite|fantome royal": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "barbares d'elite|gardes|gobelin explosif": {
             "wins": 1,
@@ -65613,9 +65713,9 @@
             "total": 1
         },
         "gang de gobelin|gardes|malediction gobeline": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fantome royal|malediction gobeline|mineur": {
             "wins": 1,
@@ -67059,13 +67159,13 @@
         },
         "belier de combat|fut a squelettes|roi squelette": {
             "wins": 2,
-            "losses": 1,
-            "total": 3
+            "losses": 2,
+            "total": 4
         },
         "belier de combat|roi squelette|squelettes": {
             "wins": 3,
-            "losses": 0,
-            "total": 3
+            "losses": 1,
+            "total": 4
         },
         "belier de combat|mini p.e.k.k.a|roi squelette": {
             "wins": 2,
@@ -67089,8 +67189,8 @@
         },
         "fut a squelettes|roi squelette|squelettes": {
             "wins": 5,
-            "losses": 0,
-            "total": 5
+            "losses": 1,
+            "total": 6
         },
         "fut a squelettes|mini p.e.k.k.a|roi squelette": {
             "wins": 7,
@@ -71229,13 +71329,13 @@
         },
         "chevaucheur de cochon|fut a squelettes|gardes": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "chevaucheur de cochon|gardes|squelettes": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "chevaucheur de cochon|gang de gobelin|gardes": {
             "wins": 1,
@@ -71244,8 +71344,8 @@
         },
         "fut a squelettes|gardes|squelettes": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "barbares d'elite|chevalier d'or|fut a squelettes": {
             "wins": 1,
@@ -73093,9 +73193,9 @@
             "total": 1
         },
         "electro-esprit|gang de gobelin|gardes": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "gang de gobelin|gardes|molosse de lave": {
             "wins": 1,
@@ -75288,9 +75388,9 @@
             "total": 1
         },
         "chasseur|chevaucheur de cochon|fantome royal": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "cabane de barbares|chasseur|esprit de guerison": {
             "wins": 0,
@@ -75838,9 +75938,9 @@
             "total": 1
         },
         "fleche|gobelin a lance|squelettes": {
-            "wins": 4,
+            "wins": 5,
             "losses": 0,
-            "total": 4
+            "total": 5
         },
         "buche|gobelin a lance|squelettes": {
             "wins": 2,
@@ -76283,9 +76383,9 @@
             "total": 1
         },
         "bourreau|cheffe des voleuses|dragon squelettes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bourreau|cheffe des voleuses|gang de gobelin": {
             "wins": 2,
@@ -76463,9 +76563,9 @@
             "total": 1
         },
         "bourreau|electro-esprit|maitre mineur": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "archer magique|bourreau|maitre mineur": {
             "wins": 1,
@@ -76478,9 +76578,9 @@
             "total": 1
         },
         "bourreau|gang de gobelin|maitre mineur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bourreau|fut a squelettes|maitre mineur": {
             "wins": 1,
@@ -76488,9 +76588,9 @@
             "total": 1
         },
         "bourreau|cheffe des voleuses|electro-esprit": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "archer magique|bourreau|cheffe des voleuses": {
             "wins": 1,
@@ -76518,9 +76618,9 @@
             "total": 1
         },
         "bourreau|electro-esprit|gang de gobelin": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "bourreau|electro-esprit|fut a squelettes": {
             "wins": 1,
@@ -76593,9 +76693,9 @@
             "total": 1
         },
         "electro-esprit|gang de gobelin|maitre mineur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "electro-esprit|fut a squelettes|maitre mineur": {
             "wins": 4,
@@ -77288,9 +77388,9 @@
             "total": 3
         },
         "archeres|gobelin a lance|squelettes": {
-            "wins": 7,
+            "wins": 8,
             "losses": 1,
-            "total": 8
+            "total": 9
         },
         "archeres|fripons|gang de gobelin": {
             "wins": 1,
@@ -77344,8 +77444,8 @@
         },
         "belier de combat|gardes|squelettes": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "fripons|gang de gobelin|gardes": {
             "wins": 1,
@@ -77908,9 +78008,9 @@
             "total": 2
         },
         "archeres|fleche|squelettes": {
-            "wins": 3,
+            "wins": 4,
             "losses": 1,
-            "total": 4
+            "total": 5
         },
         "extracteur d elixir|fleche|machine gobeline": {
             "wins": 1,
@@ -77953,9 +78053,9 @@
             "total": 2
         },
         "archeres|fleche|gobelin a lance": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "bombardier|bourreau|mega gargouille": {
             "wins": 0,
@@ -79873,14 +79973,14 @@
             "total": 1
         },
         "buisson suspicieux|chasseur|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "buche|buisson suspicieux|chasseur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "chasseur|mineur|trois mousquettaires": {
             "wins": 1,
@@ -80013,9 +80113,9 @@
             "total": 1
         },
         "buche|buisson suspicieux|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "gardes|mineur|trois mousquettaires": {
             "wins": 1,
@@ -81608,9 +81708,9 @@
             "total": 1
         },
         "fantome royal|malediction gobeline|mini p.e.k.k.a": {
-            "wins": 2,
+            "wins": 3,
             "losses": 1,
-            "total": 3
+            "total": 4
         },
         "fantome royal|mini p.e.k.k.a|roquette": {
             "wins": 1,
@@ -81623,9 +81723,9 @@
             "total": 1
         },
         "archeres|fleche|mini p.e.k.k.a": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "esprit de glace|fleche|mini p.e.k.k.a": {
             "wins": 1,
@@ -82093,9 +82193,9 @@
             "total": 1
         },
         "gobelin a lance|mini p.e.k.k.a|squelettes": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "mamie sorciere|mini p.e.k.k.a|squelettes": {
             "wins": 1,
@@ -82208,9 +82308,9 @@
             "total": 1
         },
         "belier de combat|dragon de l'enfer|electro-esprit": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "belier de combat|dragon de l'enfer|gobelin a lance": {
             "wins": 1,
@@ -82218,9 +82318,9 @@
             "total": 1
         },
         "belier de combat|dragon de l'enfer|gardes": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "dragon de l'enfer|electro-esprit|gobelin a lance": {
             "wins": 1,
@@ -82228,9 +82328,9 @@
             "total": 2
         },
         "dragon de l'enfer|electro-esprit|gardes": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "dragon de l'enfer|gardes|gobelin a lance": {
             "wins": 1,
@@ -82373,14 +82473,14 @@
             "total": 2
         },
         "belier de combat|electro-esprit|gardes": {
-            "wins": 3,
+            "wins": 5,
             "losses": 0,
-            "total": 3
+            "total": 5
         },
         "electro-esprit|gardes|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "fournaise|miroir|roi squelette": {
             "wins": 0,
@@ -83488,9 +83588,9 @@
             "total": 1
         },
         "chevalier|fut a barbare|mortier": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "boule de neige|fut a barbare|mortier": {
             "wins": 1,
@@ -83683,9 +83783,9 @@
             "total": 1
         },
         "armee de squelettes|fut a barbare|mini p.e.k.k.a": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|fournaise|voleuse": {
             "wins": 2,
@@ -87023,14 +87123,14 @@
             "total": 2
         },
         "bourreau|gobelin a lance|malediction gobeline": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bourreau|gang de gobelin|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "bourreau|geante runique|malediction gobeline": {
             "wins": 1,
@@ -87043,9 +87143,9 @@
             "total": 1
         },
         "bourreau|gang de gobelin|malediction gobeline": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "archeres|gobelin a lance|malediction gobeline": {
             "wins": 1,
@@ -87078,9 +87178,9 @@
             "total": 1
         },
         "gang de gobelin|gobelin a lance|malediction gobeline": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "gang de gobelin|geante runique|malediction gobeline": {
             "wins": 1,
@@ -87173,9 +87273,9 @@
             "total": 1
         },
         "belier de combat|cheffe des voleuses|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "belier de combat|cheffe des voleuses|mineur": {
             "wins": 1,
@@ -87183,9 +87283,9 @@
             "total": 1
         },
         "belier de combat|cheffe des voleuses|electro-esprit": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "charrette a canon|cheffe des voleuses|machine gobeline": {
             "wins": 1,
@@ -87228,9 +87328,9 @@
             "total": 2
         },
         "cheffe des voleuses|electro-esprit|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "cheffe des voleuses|electro-esprit|mineur": {
             "wins": 1,
@@ -87484,8 +87584,8 @@
         },
         "belier de combat|chevaucheur de cochon|squelettes": {
             "wins": 0,
-            "losses": 1,
-            "total": 1
+            "losses": 2,
+            "total": 2
         },
         "chevaucheur de cochon|geante runique|squelettes": {
             "wins": 0,
@@ -87538,9 +87638,9 @@
             "total": 1
         },
         "buche|chevaucheur de cochon|gobelin a lance": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "buche|chevaucheur de cochon|geante runique": {
             "wins": 0,
@@ -87828,9 +87928,9 @@
             "total": 1
         },
         "armee de squelettes|belier de combat|maitre mineur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "belier de combat|bourreau|maitre mineur": {
             "wins": 1,
@@ -87838,14 +87938,14 @@
             "total": 1
         },
         "belier de combat|gardes|maitre mineur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "belier de combat|electro-esprit|maitre mineur": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "belier de combat|guerrisseuse armee|maitre mineur": {
             "wins": 1,
@@ -87853,14 +87953,14 @@
             "total": 2
         },
         "armee de squelettes|belier de combat|dragon de l'enfer": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "belier de combat|bourreau|dragon de l'enfer": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "belier de combat|dragon de l'enfer|guerrisseuse armee": {
             "wins": 1,
@@ -87868,19 +87968,19 @@
             "total": 1
         },
         "armee de squelettes|belier de combat|bourreau": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|belier de combat|gardes": {
-            "wins": 1,
+            "wins": 3,
             "losses": 0,
-            "total": 1
+            "total": 3
         },
         "armee de squelettes|belier de combat|electro-esprit": {
-            "wins": 1,
+            "wins": 3,
             "losses": 1,
-            "total": 2
+            "total": 4
         },
         "armee de squelettes|belier de combat|guerrisseuse armee": {
             "wins": 1,
@@ -87888,14 +87988,14 @@
             "total": 1
         },
         "belier de combat|bourreau|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "belier de combat|bourreau|electro-esprit": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "belier de combat|bourreau|guerrisseuse armee": {
             "wins": 1,
@@ -87943,14 +88043,14 @@
             "total": 2
         },
         "armee de squelettes|gardes|maitre mineur": {
-            "wins": 1,
-            "losses": 0,
-            "total": 1
-        },
-        "armee de squelettes|electro-esprit|maitre mineur": {
             "wins": 2,
             "losses": 0,
             "total": 2
+        },
+        "armee de squelettes|electro-esprit|maitre mineur": {
+            "wins": 3,
+            "losses": 0,
+            "total": 3
         },
         "armee de squelettes|guerrisseuse armee|maitre mineur": {
             "wins": 1,
@@ -87958,9 +88058,9 @@
             "total": 2
         },
         "bourreau|gardes|maitre mineur": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "bourreau|guerrisseuse armee|maitre mineur": {
             "wins": 2,
@@ -87968,9 +88068,9 @@
             "total": 2
         },
         "electro-esprit|gardes|maitre mineur": {
-            "wins": 3,
+            "wins": 5,
             "losses": 0,
-            "total": 3
+            "total": 5
         },
         "gardes|guerrisseuse armee|maitre mineur": {
             "wins": 2,
@@ -87983,19 +88083,19 @@
             "total": 3
         },
         "armee de squelettes|bourreau|dragon de l'enfer": {
-            "wins": 1,
-            "losses": 0,
-            "total": 1
-        },
-        "armee de squelettes|dragon de l'enfer|gardes": {
-            "wins": 1,
-            "losses": 0,
-            "total": 1
-        },
-        "armee de squelettes|dragon de l'enfer|electro-esprit": {
             "wins": 2,
             "losses": 0,
             "total": 2
+        },
+        "armee de squelettes|dragon de l'enfer|gardes": {
+            "wins": 2,
+            "losses": 0,
+            "total": 2
+        },
+        "armee de squelettes|dragon de l'enfer|electro-esprit": {
+            "wins": 3,
+            "losses": 0,
+            "total": 3
         },
         "armee de squelettes|dragon de l'enfer|guerrisseuse armee": {
             "wins": 1,
@@ -88003,14 +88103,14 @@
             "total": 1
         },
         "bourreau|dragon de l'enfer|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bourreau|dragon de l'enfer|electro-esprit": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bourreau|dragon de l'enfer|guerrisseuse armee": {
             "wins": 1,
@@ -88028,14 +88128,14 @@
             "total": 1
         },
         "armee de squelettes|bourreau|gardes": {
+            "wins": 3,
+            "losses": 0,
+            "total": 3
+        },
+        "armee de squelettes|bourreau|electro-esprit": {
             "wins": 2,
             "losses": 0,
             "total": 2
-        },
-        "armee de squelettes|bourreau|electro-esprit": {
-            "wins": 1,
-            "losses": 0,
-            "total": 1
         },
         "armee de squelettes|bourreau|guerrisseuse armee": {
             "wins": 1,
@@ -88043,9 +88143,9 @@
             "total": 1
         },
         "armee de squelettes|electro-esprit|gardes": {
-            "wins": 5,
+            "wins": 7,
             "losses": 0,
-            "total": 5
+            "total": 7
         },
         "armee de squelettes|gardes|guerrisseuse armee": {
             "wins": 2,
@@ -88058,9 +88158,9 @@
             "total": 2
         },
         "bourreau|electro-esprit|gardes": {
-            "wins": 2,
+            "wins": 4,
             "losses": 0,
-            "total": 2
+            "total": 4
         },
         "bourreau|gardes|guerrisseuse armee": {
             "wins": 2,
@@ -89533,9 +89633,9 @@
             "total": 2
         },
         "chevalier d'or|fantome royal|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bucheron|colis royal|gardes": {
             "wins": 1,
@@ -89583,9 +89683,9 @@
             "total": 1
         },
         "fantome royal|gardes|gobelin a lance": {
-            "wins": 5,
+            "wins": 6,
             "losses": 1,
-            "total": 6
+            "total": 7
         },
         "dragon squelettes|fantome royal|gardes": {
             "wins": 1,
@@ -92128,9 +92228,9 @@
             "total": 2
         },
         "chevalier d'or|dragon de l'enfer|fut a barbare": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|chevalier d'or|poison": {
             "wins": 1,
@@ -93008,9 +93108,9 @@
             "total": 1
         },
         "armee de squelettes|bourreau|dragon squelettes": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "fut a gobelin|geante runique|mineur": {
             "wins": 1,
@@ -93118,9 +93218,9 @@
             "total": 1
         },
         "armee de squelettes|chevaucheur de cochon|mini p.e.k.k.a": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|mini p.e.k.k.a|roquette": {
             "wins": 1,
@@ -93368,9 +93468,9 @@
             "total": 1
         },
         "electro-esprit|gobelin a lance|maitre mineur": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "geante runique|guerrisseuse armee|maitre mineur": {
             "wins": 1,
@@ -94593,9 +94693,9 @@
             "total": 1
         },
         "bourreau|electro-esprit|gobelin a lance": {
-            "wins": 0,
+            "wins": 1,
             "losses": 2,
-            "total": 2
+            "total": 3
         },
         "boule de neige|bourreau|foudre": {
             "wins": 0,
@@ -95513,9 +95613,9 @@
             "total": 1
         },
         "fut a barbare|malediction gobeline|mini p.e.k.k.a": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fut a barbare|malediction gobeline|prince": {
             "wins": 1,
@@ -95523,9 +95623,9 @@
             "total": 1
         },
         "fantome royal|fut a barbare|malediction gobeline": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fut a barbare|mini p.e.k.k.a|prince": {
             "wins": 2,
@@ -95533,9 +95633,9 @@
             "total": 2
         },
         "fantome royal|fut a barbare|mini p.e.k.k.a": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fantome royal|fut a barbare|prince": {
             "wins": 1,
@@ -96488,14 +96588,14 @@
             "total": 1
         },
         "gang de gobelin|gobelin a lance|maitre mineur": {
-            "wins": 5,
+            "wins": 6,
             "losses": 0,
-            "total": 5
+            "total": 6
         },
         "gang de gobelin|gardes|maitre mineur": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "clonage|gang de gobelin|maitre mineur": {
             "wins": 1,
@@ -96508,9 +96608,9 @@
             "total": 1
         },
         "gardes|gobelin a lance|maitre mineur": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "clonage|gobelin a lance|maitre mineur": {
             "wins": 1,
@@ -96663,9 +96763,9 @@
             "total": 2
         },
         "armee de squelettes|belier de combat|dragon squelettes": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "armee de squelettes|belier de combat|gargouille geante": {
             "wins": 1,
@@ -96959,8 +97059,8 @@
         },
         "belier de combat|fut a squelettes|mamie sorciere": {
             "wins": 1,
-            "losses": 0,
-            "total": 1
+            "losses": 1,
+            "total": 2
         },
         "belier de combat|fleche|machine volante": {
             "wins": 1,
@@ -99873,9 +99973,9 @@
             "total": 1
         },
         "chevalier|malediction gobeline|mortier": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "gang de gobelin|malediction gobeline|mortier": {
             "wins": 1,
@@ -101113,9 +101213,9 @@
             "total": 1
         },
         "gobelin a lance|maitre mineur|mini p.e.k.k.a": {
-            "wins": 5,
+            "wins": 6,
             "losses": 0,
-            "total": 5
+            "total": 6
         },
         "cabane de barbares|gang de gobelin|maitre mineur": {
             "wins": 1,
@@ -101678,9 +101778,9 @@
             "total": 2
         },
         "barbares d'elite|fut a barbare|mousquetaire": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "bebe dragon|fut a barbare|mousquetaire": {
             "wins": 0,
@@ -101903,9 +102003,9 @@
             "total": 1
         },
         "archeres|gobelin a lance|mini p.e.k.k.a": {
-            "wins": 2,
+            "wins": 3,
             "losses": 0,
-            "total": 2
+            "total": 3
         },
         "archeres|clonage|geant": {
             "wins": 1,
@@ -104153,14 +104253,14 @@
             "total": 1
         },
         "buisson suspicieux|gardes|gobelin a lance": {
-            "wins": 1,
-            "losses": 0,
-            "total": 1
-        },
-        "buisson suspicieux|fantome royal|gobelin a lance": {
             "wins": 2,
             "losses": 0,
             "total": 2
+        },
+        "buisson suspicieux|fantome royal|gobelin a lance": {
+            "wins": 3,
+            "losses": 0,
+            "total": 3
         },
         "barbares|buisson suspicieux|gardes": {
             "wins": 1,
@@ -104183,9 +104283,9 @@
             "total": 3
         },
         "buisson suspicieux|fantome royal|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "buisson suspicieux|fantome royal|gang de gobelin": {
             "wins": 1,
@@ -107773,9 +107873,9 @@
             "total": 1
         },
         "archeres|gobelin a lance|maitre mineur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "archeres|electrocution|machine volante": {
             "wins": 1,
@@ -107818,9 +107918,9 @@
             "total": 2
         },
         "archeres|fantome royal|gobelin a lance": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "electrocution|machine volante|maitre mineur": {
             "wins": 1,
@@ -110873,9 +110973,9 @@
             "total": 1
         },
         "armee de squelettes|cheffe des voleuses|electro-esprit": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|cheffe des voleuses|gobelin explosif": {
             "wins": 0,
@@ -114233,9 +114333,9 @@
             "total": 1
         },
         "armee de squelettes|chevalier|fantome royal": {
-            "wins": 0,
+            "wins": 1,
             "losses": 1,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|chevalier|esprit de guerison": {
             "wins": 0,
@@ -114513,9 +114613,9 @@
             "total": 1
         },
         "barbares d'elite|fantome royal|mousquetaire": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "barbares d'elite|bombardier|fantome royal": {
             "wins": 1,
@@ -114568,9 +114668,9 @@
             "total": 1
         },
         "chevalier|fantome royal|malediction gobeline": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "chevalier|fantome royal|mousquetaire": {
             "wins": 2,
@@ -119183,14 +119283,14 @@
             "total": 1
         },
         "armee de squelettes|electro-sorcier|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "armee de squelettes|electro-esprit|electro-sorcier": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|electro-sorcier|rage": {
             "wins": 1,
@@ -119308,9 +119408,9 @@
             "total": 1
         },
         "electro-esprit|electro-sorcier|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "electro-sorcier|gardes|rage": {
             "wins": 1,
@@ -123568,9 +123668,9 @@
             "total": 1
         },
         "belier de combat|electro-esprit|electro-sorcier": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "belier de combat|electro-sorcier|tour a bombe": {
             "wins": 1,
@@ -125773,9 +125873,9 @@
             "total": 1
         },
         "electro-sorcier|geant royal|valkyrie": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "electro-sorcier|geant royal|gobelins": {
             "wins": 1,
@@ -125913,9 +126013,9 @@
             "total": 1
         },
         "archeres|fournaise|golem de glace": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fournaise|golem de glace|voleuse": {
             "wins": 1,
@@ -128763,9 +128863,9 @@
             "total": 1
         },
         "fleche|gobelin a lance|mini p.e.k.k.a": {
-            "wins": 3,
+            "wins": 4,
             "losses": 0,
-            "total": 3
+            "total": 4
         },
         "fleche|fut a gobelin|mini p.e.k.k.a": {
             "wins": 2,
@@ -129493,9 +129593,9 @@
             "total": 1
         },
         "belier de combat|dragon de l'enfer|dragon squelettes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "belier de combat|cavabeliere|dragon de l'enfer": {
             "wins": 1,
@@ -129513,9 +129613,9 @@
             "total": 1
         },
         "dragon de l'enfer|dragon squelettes|electro-esprit": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "cavabeliere|dragon de l'enfer|electro-esprit": {
             "wins": 1,
@@ -129598,9 +129698,9 @@
             "total": 1
         },
         "belier de combat|dragon squelettes|electro-esprit": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "belier de combat|cavabeliere|electro-esprit": {
             "wins": 1,
@@ -129769,8 +129869,8 @@
         },
         "electro-sorcier|gardes|squelettes": {
             "wins": 0,
-            "losses": 1,
-            "total": 1
+            "losses": 2,
+            "total": 2
         },
         "buche|chasseur|electro-sorcier": {
             "wins": 0,
@@ -132893,14 +132993,14 @@
             "total": 1
         },
         "fleche|gobelin a lance|maitre mineur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 1,
-            "total": 2
+            "total": 3
         },
         "fleche|maitre mineur|mini p.e.k.k.a": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fleche|gang de gobelin|sorcier de glace": {
             "wins": 2,
@@ -134183,9 +134283,9 @@
             "total": 1
         },
         "bouliste|electro-esprit|maitre mineur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "cimetiere|fournaise|maitre mineur": {
             "wins": 1,
@@ -136833,9 +136933,9 @@
             "total": 1
         },
         "bouliste|gobelin a lance|maitre mineur": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bouliste|maitre mineur|sorciere": {
             "wins": 1,
@@ -136933,9 +137033,9 @@
             "total": 1
         },
         "bourreau|dragon squelettes|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "bourreau|gardes|squelettes": {
             "wins": 1,
@@ -136943,9 +137043,9 @@
             "total": 1
         },
         "bourreau|gang de gobelin|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|fut a gobelin|gardes": {
             "wins": 1,
@@ -136968,9 +137068,9 @@
             "total": 1
         },
         "armee de squelettes|dragon squelettes|gardes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fut a gobelin|gardes|mineur": {
             "wins": 1,
@@ -138003,9 +138103,9 @@
             "total": 1
         },
         "chevalier|chevaucheur de cochon|fut a barbare": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "chevaucheur de cochon|fut a barbare|poison": {
             "wins": 1,
@@ -138013,9 +138113,9 @@
             "total": 1
         },
         "armee de squelettes|chevaucheur de cochon|fut a barbare": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "chevalier|fut a barbare|prince": {
             "wins": 1,
@@ -138038,9 +138138,9 @@
             "total": 1
         },
         "armee de squelettes|chevalier|fut a barbare": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "chevaucheur de cochon|dragon de l'enfer|prince": {
             "wins": 1,
@@ -138108,9 +138208,9 @@
             "total": 1
         },
         "armee de squelettes|chevalier|chevaucheur de cochon": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "armee de squelettes|chevaucheur de cochon|poison": {
             "wins": 1,
@@ -138908,9 +139008,9 @@
             "total": 1
         },
         "fleche|mini p.e.k.k.a|squelettes": {
-            "wins": 1,
+            "wins": 2,
             "losses": 0,
-            "total": 1
+            "total": 2
         },
         "fleche|sorcier de glace|squelettes": {
             "wins": 1,
@@ -140020,6 +140120,1768 @@
         "electro-esprit|fleche|gobelin a lance": {
             "wins": 0,
             "losses": 1,
+            "total": 1
+        },
+        "bourreau|gobelin a lance|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|bourreau|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bourreau|maitre mineur|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|bourreau|electro-esprit": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bourreau|electro-esprit|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bourreau|gardes|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|bourreau|gang de gobelin": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|bourreau|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|bourreau|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bourreau|gardes|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|maitre mineur|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gobelin a lance|maitre mineur|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|gang de gobelin|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|maitre mineur|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|gardes|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gang de gobelin|maitre mineur|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gardes|maitre mineur|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|electro-esprit|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|electro-esprit|gang de gobelin": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|electro-esprit|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|gobelin a lance|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|gardes|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gardes|gobelin a lance|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|gang de gobelin|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bouliste|gardes|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chasseur|fantome royal|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|chasseur|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chasseur|gardes|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chasseur|gobelin a lance|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chasseur|chevaucheur de cochon|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|chasseur|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|chasseur|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|chasseur|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|chasseur|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|chasseur|chevaucheur de cochon": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chasseur|gardes|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chasseur|chevaucheur de cochon|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chasseur|chevaucheur de cochon|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|chasseur|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|chasseur|chevaucheur de cochon": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|fantome royal|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fantome royal|gardes|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fantome royal|gobelin a lance|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fantome royal|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|fantome royal|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|gardes|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|gobelin a lance|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|chevaucheur de cochon|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|buisson suspicieux|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gardes|gobelin a lance|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|gardes|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|gardes|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|gobelin a lance|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|gobelin a lance|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|chevaucheur de cochon|roi des barbares": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|chevaucheur de cochon|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|buisson suspicieux|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fantome royal|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fantome royal|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|chevaucheur de cochon|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|chevaucheur de cochon|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buisson suspicieux|chevaucheur de cochon|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|buisson suspicieux|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|buisson suspicieux|chevaucheur de cochon": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|gardes|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "buche|chevaucheur de cochon|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fantome royal|fut a barbare|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fantome royal|fut a barbare": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|fantome royal|fut a barbare": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier|fantome royal|fut a barbare": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fantome royal|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fantome royal|malediction gobeline|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|fantome royal|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier|fantome royal|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fantome royal|mini p.e.k.k.a|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fantome royal|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|chevaucheur de cochon|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier|chevaucheur de cochon|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fantome royal|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|fantome royal|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|fantome royal|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fut a barbare|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fut a barbare|malediction gobeline|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|fut a barbare|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fut a barbare|mini p.e.k.k.a|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fut a barbare|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|fut a barbare|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|fut a barbare|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier|fut a barbare|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|malediction gobeline|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|chevaucheur de cochon|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier|chevaucheur de cochon|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevaucheur de cochon|mini p.e.k.k.a|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|malediction gobeline|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "malediction gobeline|mini p.e.k.k.a|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|chevalier|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|mini p.e.k.k.a|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier|mini p.e.k.k.a|mortier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|chevaucheur de cochon|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|chevalier|malediction gobeline": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|malediction gobeline|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|chevalier|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|bourreau|cheffe des voleuses": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|bourreau|cheffe des voleuses": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bourreau|cheffe des voleuses|dragon de l'enfer": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bourreau|cheffe des voleuses|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|bourreau|dragon squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bourreau|dragon de l'enfer|dragon squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "bourreau|dragon squelettes|electro-esprit": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|cheffe des voleuses": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|cheffe des voleuses|dragon de l'enfer": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|cheffe des voleuses|dragon squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|cheffe des voleuses|dragon de l'enfer": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|cheffe des voleuses|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|cheffe des voleuses|dragon squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "cheffe des voleuses|dragon de l'enfer|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "cheffe des voleuses|dragon de l'enfer|dragon squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "cheffe des voleuses|dragon de l'enfer|electro-esprit": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "cheffe des voleuses|dragon squelettes|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "cheffe des voleuses|dragon squelettes|electro-esprit": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|dragon squelettes|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|dragon de l'enfer|dragon squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|dragon squelettes|electro-esprit": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "dragon de l'enfer|dragon squelettes|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|fournaise|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fournaise|gobelin a lance|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fournaise|golem de glace|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|fournaise|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fournaise|maitre mineur|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fournaise|maitre mineur|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|fournaise|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|fleche|fournaise": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fournaise|gobelin a lance|golem de glace": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|fournaise|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fournaise|gobelin a lance|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|fournaise|golem de glace": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fournaise|golem de glace|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fournaise|golem de glace|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|fournaise|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|fournaise|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|golem de glace|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|fleche|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|maitre mineur|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|maitre mineur|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gobelin a lance|golem de glace|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gobelin a lance|maitre mineur|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|golem de glace|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "golem de glace|maitre mineur|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "golem de glace|maitre mineur|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|maitre mineur|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "maitre mineur|mini p.e.k.k.a|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|gobelin a lance|golem de glace": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|fleche|golem de glace": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|golem de glace|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|golem de glace|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|gobelin a lance|golem de glace": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gobelin a lance|golem de glace|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gobelin a lance|golem de glace|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|golem de glace|mini p.e.k.k.a": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fleche|golem de glace|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "golem de glace|mini p.e.k.k.a|squelettes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier d'or|dragon de l'enfer|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|chevalier d'or|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier d'or|gobelin a lance|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier d'or|fantome royal|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|chevalier d'or|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "dragon de l'enfer|fut a barbare|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fut a barbare|gobelin a lance|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fantome royal|fut a barbare|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|fut a barbare|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|dragon de l'enfer|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "dragon de l'enfer|gobelin a lance|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "dragon de l'enfer|fantome royal|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|dragon de l'enfer|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|gobelin a lance|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|barbares d'elite|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|gobelin a lance|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|fantome royal|mousquetaire": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier d'or|fut a barbare|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier d'or|fantome royal|fut a barbare": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|chevalier d'or|dragon de l'enfer": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier d'or|dragon de l'enfer|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "chevalier d'or|dragon de l'enfer|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|chevalier d'or|dragon de l'enfer": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|chevalier d'or|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|chevalier d'or|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|dragon de l'enfer|fut a barbare": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "dragon de l'enfer|fut a barbare|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "dragon de l'enfer|fantome royal|fut a barbare": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|dragon de l'enfer|fut a barbare": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|fut a barbare|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|fantome royal|fut a barbare": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "fantome royal|fut a barbare|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|fut a barbare|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|fantome royal|fut a barbare": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|dragon de l'enfer|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "barbares d'elite|dragon de l'enfer|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|barbares d'elite|dragon de l'enfer": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "dragon de l'enfer|fantome royal|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|dragon de l'enfer|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|dragon de l'enfer|fantome royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "archeres|barbares d'elite|gobelin a lance": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|fut a squelettes|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|fut a squelettes|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "fut a squelettes|mamie sorciere|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "fut a squelettes|gardes|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|electro-sorcier|fut a squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|fut a squelettes|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|fut a squelettes|gardes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|fut a squelettes|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|chevaucheur de cochon|fut a squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "fut a squelettes|mamie sorciere|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "fut a squelettes|gardes|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|electro-sorcier|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|mamie sorciere|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|roi squelette|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|gardes|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|mamie sorciere|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|chevaucheur de cochon|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|roi squelette|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|gardes|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|mamie sorciere|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "mamie sorciere|roi squelette|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "gardes|mamie sorciere|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|gardes|roi squelette": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "gardes|roi squelette|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|electro-sorcier|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|chevaucheur de cochon|electro-sorcier": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|electro-sorcier|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|electro-sorcier|gardes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|mamie sorciere|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "electro-sorcier|gardes|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|gardes": {
+            "wins": 1,
+            "losses": 1,
+            "total": 2
+        },
+        "belier de combat|chevaucheur de cochon|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|mamie sorciere|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "chevaucheur de cochon|gardes|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|chevaucheur de cochon|gardes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|mamie sorciere|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "belier de combat|gardes|mamie sorciere": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "gardes|mamie sorciere|squelettes": {
+            "wins": 0,
+            "losses": 1,
+            "total": 1
+        },
+        "armee de squelettes|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-sorcier|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-sorcier|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-sorcier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-sorcier|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "geant royal|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gardes|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gardes|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|gardes|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gardes|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        }
+    },
+    "Quadruplets": {
+        "armee de squelettes|belier de combat|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|geant royal|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-sorcier|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|gardes|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-esprit|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-sorcier|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|gardes|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-sorcier|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|gardes|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|electro-sorcier|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|gardes|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-sorcier|gardes|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-esprit|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-sorcier|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-sorcier|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|gardes|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|electro-sorcier|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-sorcier|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-esprit|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-sorcier|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-esprit|electro-sorcier": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-esprit|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|belier de combat|electro-sorcier|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|electro-sorcier|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-sorcier|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "armee de squelettes|electro-esprit|electro-sorcier|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|geant royal|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|gardes|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|geant royal|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|geant royal|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "gardes|geant royal|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|gardes|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|gardes|maitre mineur|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|gardes|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|electro-sorcier|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|gardes|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|gardes|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|gardes|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|gardes|geant royal|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|gardes|maitre mineur": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|gardes|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|electro-sorcier|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|gardes|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-sorcier|gardes|geant royal|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|gardes|valkyrie": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|electro-sorcier|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-sorcier|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "belier de combat|electro-esprit|electro-sorcier|gardes": {
+            "wins": 1,
+            "losses": 0,
+            "total": 1
+        },
+        "electro-esprit|electro-sorcier|gardes|geant royal": {
+            "wins": 1,
+            "losses": 0,
             "total": 1
         }
     }
