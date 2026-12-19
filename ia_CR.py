@@ -29,7 +29,7 @@ class Main:
         self.setting.set_main(self, self.local)
         self.db = ""
         self.preset_name = ""
-        self.synergy = Synergies()
+        self.synergies = SynergiesJson()
         self.battlelog = None
         self.preset = Config("./global/presets.json")
     
@@ -50,13 +50,11 @@ class Main:
         bdd = load_bdd(self.db)
         bdd = sync_preset(self, bdd)
         self.collection.update(bdd)
-        load_synergy(self.synergy, self.collection)
-        self.synergy.rebuild_index()
         modes = {"1" : tirage_aleatoire, "2" : triple_draft_mode, "3" : suggest_deck}
         while True:
             menu = input("Would you like to generate a deck, play triple draft mode, deck suggester or go to the settings ? (1, 2, 3 or 4)\n")
             if menu in "123":
-                deck = modes[menu](self.collection, self.setting, self.synergy)
+                deck = modes[menu](self.collection, self.setting, self.synergies)
                 self.collection.reset_final_ratio()
                 auto_evo_hero(deck)
                 deck.affiche()
@@ -74,13 +72,11 @@ class Main:
                     score = win - (loose * (1 - 0.1 * win ))
                 else:
                     score = win - loose
-                TRIPLETS.deck_score(deck, score)
                 deck.gagne(score, self.collection.avg_score())
-                deck.update_deck_synergy(score, self.synergy)
+                self.synergies.update_synergies(deck, score)
             elif menu == "4" :
                 self.setting.settings()
             save_bdd(self.collection, self.db)
-            save_synergy(self.synergy)
 
     def load_preset(self):
         name = ""
